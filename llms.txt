@@ -1,6 +1,6 @@
 # GOATs — the greatest athletes of all time in every sport
 
-> GOATs names the greatest athlete of all time (GOAT) in 322 sports and esports, with legends, stars, other greats and prospects for each, a short explanation of why, the sources used and a fact-check level. The site is bilingual (Brazilian Portuguese first, English at /en/). Last updated 2026-11-14.
+> GOATs names the greatest athlete of all time (GOAT) in 322 sports and esports, with legends, stars, other greats and prospects for each, a short explanation of why, the sources used and a fact-check level. The site is bilingual (Brazilian Portuguese first, English at /en/). Last updated 2026-12-23.
 
 How to read the lists:
 - Each sport has one or more GOATs, then four tiers: Legends, Stars, Other greats and Prospects (2751 athlete entries in total). Some sports have no consensus GOAT and say so.

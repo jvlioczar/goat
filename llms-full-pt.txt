@@ -1,6 +1,6 @@
 # GOATs — os maiores atletas de todos os tempos em cada esporte
 
-> Lista completa das 322 modalidades do site https://goat.biblioverse.org/ com GOAT, Lendas, Estrelas, Outros grandes nomes, Promessas, a explicação de cada escolha, o nível de checagem e as fontes. Atualizado em 2026-11-14. Países entre parênteses (códigos ISO). Esportes que envolvem exploração animal não são incluídos. Licença: CC BY 4.0 — crédito "GOATs, por Julio Cesar Prava (goat.biblioverse.org)".
+> Lista completa das 322 modalidades do site https://goat.biblioverse.org/ com GOAT, Lendas, Estrelas, Outros grandes nomes, Promessas, a explicação de cada escolha, o nível de checagem e as fontes. Atualizado em 2026-12-23. Países entre parênteses (códigos ISO). Esportes que envolvem exploração animal não são incluídos. Licença: CC BY 4.0 — crédito "GOATs, por Julio Cesar Prava (goat.biblioverse.org)".
 
 ## Coletivos
 
@@ -311,7 +311,7 @@ Página: https://goat.biblioverse.org/#m/futebol-feminino
 - Promessas: Linda Caicedo (CO)
 - Checagem: alta
 
-Marta é amplamente considerada a maior jogadora de todos os tempos e encabeça os rankings históricos da ESPN e da FourFourTwo: foi eleita seis vezes a melhor do mundo pela FIFA (2006–2010 e 2018), é a maior artilheira da seleção brasileira e detém o recorde de 17 gols em Copas do Mundo, somando homens e mulheres. Aos 39 anos, saiu do banco para marcar os dois gols do Brasil na final da Copa América de 2025 e foi eleita a melhor do torneio. Mia Hamm (duas Copas e dois ouros olímpicos) e Birgit Prinz (três prêmios seguidos de melhor do mundo e duas Copas) dominaram as primeiras eras; Christine Sinclair é a maior artilheira da história das seleções, entre homens e mulheres, com 190 gols; e Aitana Bonmatí tornou-se em 2025 a primeira mulher tricampeã da Bola de Ouro, todas seguidas, depois de vencer a Copa de 2023 com a Espanha. Em 2026, Alexia Putellas igualou a marca ao conquistar sua terceira Bola de Ouro.
+Marta é amplamente considerada a maior jogadora de todos os tempos e encabeça os rankings históricos da ESPN e da FourFourTwo: foi eleita seis vezes a melhor do mundo pela FIFA (2006–2010 e 2018), é a maior artilheira da seleção brasileira e detém o recorde de gols da Copa do Mundo Feminina, com 17. Aos 39 anos, saiu do banco para marcar os dois gols do Brasil na final da Copa América de 2025 e foi eleita a melhor do torneio. Mia Hamm (duas Copas e dois ouros olímpicos) e Birgit Prinz (três prêmios seguidos de melhor do mundo e duas Copas) dominaram as primeiras eras; Christine Sinclair é a maior artilheira da história das seleções, entre homens e mulheres, com 190 gols; e Aitana Bonmatí tornou-se em 2025 a primeira mulher tricampeã da Bola de Ouro, todas seguidas, depois de vencer a Copa de 2023 com a Espanha. Em 2026, Alexia Putellas igualou a marca ao conquistar sua terceira Bola de Ouro.
 
 Fontes:
 - [Wikipédia (EN): The Best FIFA Women's Player](https://en.wikipedia.org/wiki/The_Best_FIFA_Women%27s_Player)
@@ -330,6 +330,7 @@ Fontes:
 - [Wikipédia (EN): final da Champions feminina de 2026](https://en.wikipedia.org/wiki/2026_UEFA_Women%27s_Champions_League_final)
 - [Catalan News — terceira Bola de Ouro de Alexia Putellas](https://www.catalannews.com/sports/item/alexia-putellas-wins-historic-third-ballon-dor)
 - [Wikipédia (EN): Bola de Ouro de 2026](https://en.wikipedia.org/wiki/2026_Ballon_d%27Or)
+- [The Star (Reuters) — maiores artilheiros das Copas](https://www.thestar.com.my/sport/football/2026/07/19/factbox-soccer-list-of-all-time-top-scorers-at-world-cup)
 
 ### Futebol Gaélico feminino
 Página: https://goat.biblioverse.org/#m/futebol-gaelico-feminino
@@ -407,10 +408,10 @@ Página: https://goat.biblioverse.org/#m/futevolei-masculino
 - Lendas: Anderson Águia (BR)
 - Checagem: baixa
 
-Bello soma nove títulos mundiais de futevôlei, o maior número entre os homens. O esporte nasceu nas praias do Rio de Janeiro.
+Bello soma nove títulos mundiais de futevôlei, segundo a imprensa esportiva. O esporte nasceu nas praias do Rio de Janeiro.
 
 Fontes:
-- [Lance! (cópia arquivada)](https://web.archive.org/web/20230313124839/https://www.lance.com.br/mais-esportes/brasileiros-da-formula-e-jogam-futevolei-com-campeoes-mundiais.html)
+- [Terra: Bello, dono de nove títulos mundiais](https://www.terra.com.br/esportes/automobilismo/formula-e-pilotos-brasileiros-jogam-futevolei-com-campeao-mundial-da-modalidade,24a03c8527c16af9500807e92d194474yncoz670.html)
 - [Wikipédia (EN): Footvolley](https://en.wikipedia.org/wiki/Footvolley)
 
 ### Futsal feminino
@@ -545,7 +546,7 @@ Página: https://goat.biblioverse.org/#m/hoquei-no-gelo-masculino
 - Outros grandes nomes: Dominik Hašek (CZ), Tommy Salo (SE), Andrei Vasilevskiy (RU), Ivan Tregubov (RU), František Tikal (CZ), František Kučera (CZ), Vladimir Krutov (RU), Kevin Fiala (CH), Juho Olkinuora (FI), Patrik Laine (FI), Pekka Rinne (FI), Roman Josi (CH), Evgeni Malkin (RU), Viktor Fasth (SE), Dennis Endras (DE), Ilya Kovalchuk (RU), Dany Heatley (CA), Niklas Kronwall (SE), Mats Sundin (SE), Maurice Richard (CA), Sidney Crosby (CA)
 - Checagem: alta
 
-Wayne Gretzky, “The Great One”, é o maior jogador de hóquei de todos os tempos e lidera quase todas as estatísticas ofensivas da NHL, como assistências e pontos. Em 2025, Alexander Ovechkin passou seus 894 gols e se tornou o maior goleador da história da liga; com 929 gols, anunciou que 2026–27 será sua última temporada. Em Milão-Cortina 2026, os EUA ganharam o primeiro ouro olímpico desde 1980.
+Wayne Gretzky, “The Great One”, é o maior jogador de hóquei de todos os tempos e lidera quase todas as estatísticas ofensivas da NHL, como assistências e pontos. Em 2025, Alexander Ovechkin passou seus 894 gols e se tornou o maior goleador da história da liga; com 932 gols até 21 de dezembro de 2026, anunciou que 2026–27 será sua última temporada. Em Milão-Cortina 2026, os EUA ganharam o primeiro ouro olímpico desde 1980.
 
 Fontes:
 - [Wikipédia (EN): List of IIHF World Championship directorate award winners](https://en.wikipedia.org/wiki/List_of_IIHF_World_Championship_directorate_award_winners)
@@ -555,6 +556,7 @@ Fontes:
 - [Wikipédia (EN): James Norris Memorial Trophy](https://en.wikipedia.org/wiki/James_Norris_Memorial_Trophy)
 - [Wikipédia (EN): List of NHL records (individual)](https://en.wikipedia.org/wiki/List_of_NHL_records_(individual))
 - [NHL — Ovechkin anuncia a última temporada](https://www.nhl.com/capitals/news/alex-ovechkin-announces-2026-27-will-be-his-final-nhl-season)
+- [NHL — o 932º gol de Ovechkin](https://nhl.com/news/washington-capitals-dallas-stars-game-recap-december-15-2026)
 
 ### Hóquei sobre Grama feminino
 Página: https://goat.biblioverse.org/#m/hoquei-sobre-grama-feminino
@@ -3039,11 +3041,13 @@ Página: https://goat.biblioverse.org/#m/motogp
 - Outros grandes nomes: Umberto Masetti (IT), Phil Read (GB), Barry Sheene (GB), Freddie Spencer (US), Casey Stoner (AU), Francesco Bagnaia (IT), Jorge Martín (ES)
 - Checagem: alta
 
-Giacomo Agostini é o maior campeão da história do motociclismo de velocidade: 15 títulos mundiais — 8 na categoria principal — e 122 vitórias em Grandes Prêmios nas décadas de 1960 e 1970. Valentino Rossi e Marc Márquez têm 7 títulos na categoria principal cada; Márquez chegou ao sétimo em 2025 e soma 9 títulos mundiais no total.
+Giacomo Agostini é o maior campeão da história do motociclismo de velocidade: 15 títulos mundiais — 8 na categoria principal — e 122 vitórias em Grandes Prêmios nas décadas de 1960 e 1970. Marc Márquez igualou os 8 títulos de Agostini na categoria principal em 2026, chegou a 10 títulos mundiais no total e se aposentou no fim da temporada. Valentino Rossi tem 7 títulos na categoria principal e 9 no total.
 
 Fontes:
 - [Wikipédia (PT): MotoGP](https://pt.wikipedia.org/wiki/MotoGP)
 - [Crash.net — Márquez campeão de 2025](https://www.crash.net/motogp/news/1082820/1/2025-japanese-motogp-marc-marquez-wins-2025-world-championship-motegi)
+- [MotoGP — carreira, títulos e recordes de Márquez](https://www.motogp.com/en/blog-articles/marc-marquez-career-titles-records/1270833)
+- [MotoGP — Márquez anuncia a aposentadoria](https://www.motogp.com/en/news/2026/11/27/marc-marquez-announces-retirement-from-motogp/1268528)
 
 ### NASCAR
 Página: https://goat.biblioverse.org/#m/nascar
@@ -3349,10 +3353,11 @@ Página: https://goat.biblioverse.org/#m/surfe-feminino
 - Outros grandes nomes: Tatiana Weston-Webb (BR), Molly Picklum (AU), Caitlin Simmers (US)
 - Checagem: média
 
-Stephanie Gilmore é a maior campeã da história do surfe feminino, com oito títulos mundiais. Layne Beachley venceu sete e Carissa Moore, cinco. Na nova geração, Caitlin Simmers foi campeã em 2024 e Molly Picklum em 2025.
+Stephanie Gilmore é a maior campeã da história do surfe feminino, com oito títulos mundiais. Layne Beachley venceu sete e Carissa Moore, cinco. Na nova geração, Caitlin Simmers foi campeã em 2024 e Molly Picklum é bicampeã (2025 e 2026).
 
 Fontes:
 - [SurferToday — Dora e Picklum campeões de 2025](https://www.surfertoday.com/surfing/yago-dora-and-molly-picklum-crowned-2025-wsl-world-champions)
+- [WSL — Medina e Picklum campeões de 2026](https://www.worldsurfleague.com/posts/564548/molly-picklum-and-gabriel-medina-claim-world-titles-picklum-and-leonardo-fioravanti-win-lexus-pipe-masters)
 
 ### Surfe masculino
 Página: https://goat.biblioverse.org/#m/surfe-masculino
@@ -3362,10 +3367,11 @@ Página: https://goat.biblioverse.org/#m/surfe-masculino
 - Outros grandes nomes: Italo Ferreira (BR), Filipe Toledo (BR), Yago Dora (BR)
 - Checagem: média
 
-Kelly Slater conquistou 11 títulos mundiais, sendo o mais jovem e o mais velho campeão da história do surfe profissional. Gabriel Medina e John John Florence são tricampeões mundiais, e Yago Dora deu ao Brasil o oitavo título mundial em 2025.
+Kelly Slater conquistou 11 títulos mundiais, sendo o mais jovem e o mais velho campeão da história do surfe profissional. Gabriel Medina chegou ao tetracampeonato em dezembro de 2026, em Pipeline, e igualou os quatro títulos de Mark Richards; foi o nono título mundial do Brasil, depois do de Yago Dora em 2025. John John Florence é tricampeão.
 
 Fontes:
 - [SurferToday — Dora e Picklum campeões de 2025](https://www.surfertoday.com/surfing/yago-dora-and-molly-picklum-crowned-2025-wsl-world-champions)
+- [WSL — Medina e Picklum campeões de 2026](https://www.worldsurfleague.com/posts/564548/molly-picklum-and-gabriel-medina-claim-world-titles-picklum-and-leonardo-fioravanti-win-lexus-pipe-masters)
 
 ### Wakeboard feminino
 Página: https://goat.biblioverse.org/#m/wakeboard-feminino
@@ -3469,10 +3475,10 @@ Página: https://goat.biblioverse.org/#m/curling-feminino
 - Estrelas: Sandra Schmirler (CA), Colleen Jones (CA), Silvana Tirinzoni (CH), Rachel Homan (CA)
 - Checagem: baixa
 
-Jennifer Jones é campeã olímpica invicta (2014), campeã mundial e recordista de títulos canadenses, citada pelas próprias rivais como uma das maiores de todos os tempos. Anna Hasselborg foi bicampeã olímpica (2018 e 2026).
+Jennifer Jones foi campeã olímpica invicta em 2014, bicampeã mundial (2008 e 2018) e hexacampeã canadense. Em 2019, um painel da TSN a elegeu a maior curler canadense da história. Anna Hasselborg foi bicampeã olímpica (2018 e 2026).
 
 Fontes:
-- [Nippon.com (Reuters) (cópia arquivada)](https://web.archive.org/web/20260420043514/https://www.nippon.com/en/news/reu20220212KBN2KH068/)
+- [The Canadian Encyclopedia: Jennifer Jones](https://www.thecanadianencyclopedia.ca/en/article/jennifer-jones)
 - [Wikipédia (EN): medalhistas de 2026](https://en.wikipedia.org/wiki/List_of_2026_Winter_Olympics_medal_winners)
 - [Wikipédia (EN): Jennifer Jones](https://en.wikipedia.org/wiki/Jennifer_Jones_(curler))
 - [Wikipédia (EN): Anna Hasselborg](https://en.wikipedia.org/wiki/Anna_Hasselborg)
@@ -4177,7 +4183,7 @@ Página: https://goat.biblioverse.org/#m/damas-masculino
 - Promessas: Jitse Slump (NL)
 - Checagem: média
 
-O russo Alexei Chizhov é o maior campeão da história das damas internacionais (tabuleiro 10×10): venceu dez Mundiais, de 1988 a 2005, e em 1996 quebrou o recorde de sete títulos do francês Isidore Weiss, que durava 87 anos. O holandês Ton Sijbrands, campeão em 1972, foi seu grande rival. O atual campeão é o holandês Jan Groenendijk, que venceu o match de 2024 contra Yuri Anikeev e o Mundial de 2025, em Iaundé (Camarões), à frente de Jitse Slump, seu desafiante em 2026.
+O russo Alexei Chizhov é o maior campeão da história das damas internacionais (tabuleiro 10×10): venceu dez Mundiais, de 1988 a 2005, e em 1996 quebrou o recorde de sete títulos do francês Isidore Weiss, que durava 87 anos. O holandês Ton Sijbrands, campeão em 1972, foi seu grande rival. O atual campeão é o holandês Jan Groenendijk, que venceu o match de 2024 contra Yuri Anikeev e o Mundial de 2025, em Iaundé (Camarões), à frente de Jitse Slump.
 
 Fontes:
 - [Wikipédia (EN): Alexei Chizhov](https://en.wikipedia.org/wiki/Alexei_Chizhov)
@@ -4351,12 +4357,13 @@ Página: https://goat.biblioverse.org/#m/xadrez-masculino
 - Promessas: Gukesh Dommaraju (IN), Javokhir Sindarov (UZ)
 - Checagem: média
 
-Garry Kasparov foi campeão mundial por 15 anos (1985–2000), nº 1 do ranking por quase duas décadas e é eleito o maior de todos em painéis de especialistas. Magnus Carlsen divide o posto: é nº 1 do mundo desde julho de 2011 — o reinado mais longo da história —, alcançou o maior rating já registrado (2882), foi pentacampeão mundial clássico e soma 6 títulos mundiais de rápido e 9 de blitz (os mais recentes em Doha, 2025), além de vencer o primeiro Mundial de Freestyle (2026). O título clássico será disputado entre Gukesh e Javokhir Sindarov no fim de 2026.
+Garry Kasparov foi campeão mundial por 15 anos (1985–2000), nº 1 do ranking por quase duas décadas e é eleito o maior de todos em painéis de especialistas. Magnus Carlsen divide o posto: é nº 1 do mundo desde julho de 2011 — o reinado mais longo da história —, alcançou o maior rating já registrado (2882), foi pentacampeão mundial clássico e soma 6 títulos mundiais de rápido e 9 de blitz (os mais recentes em Doha, 2025), além de vencer o primeiro Mundial de Freestyle (2026). O atual campeão mundial clássico é Javokhir Sindarov, que venceu Gukesh em dezembro de 2026.
 
 Fontes:
 - [Wikipedia](https://en.wikipedia.org/wiki/World_Chess_Championship_2026)
 - [Wikipédia (EN): Magnus Carlsen](https://en.wikipedia.org/wiki/Magnus_Carlsen)
 - [The Sun — 20º título mundial de Carlsen](https://thesun.my/sports/magnus-carlsen-clinches-20th-world-chess-title/)
+- [FIDE — Sindarov é o novo campeão mundial](https://www.fide.com/javokhir-sindarov-is-the-new-world-champion/)
 
 ## eSports
 

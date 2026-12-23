@@ -1,6 +1,6 @@
 # GOATs — the greatest athletes of all time in every sport
 
-> Complete list of the 322 sports on https://goat.biblioverse.org/en/ with the GOAT, Legends, Stars, Other greats and Prospects, the reasoning behind each pick, the fact-check level and the sources. Updated 2026-11-14. Countries in brackets (ISO codes). Sports involving animal exploitation are excluded. License: CC BY 4.0 — credit "GOATs, by Julio Cesar Prava (goat.biblioverse.org)".
+> Complete list of the 322 sports on https://goat.biblioverse.org/en/ with the GOAT, Legends, Stars, Other greats and Prospects, the reasoning behind each pick, the fact-check level and the sources. Updated 2026-12-23. Countries in brackets (ISO codes). Sports involving animal exploitation are excluded. License: CC BY 4.0 — credit "GOATs, by Julio Cesar Prava (goat.biblioverse.org)".
 
 ## Team sports
 
@@ -401,7 +401,7 @@ Page: https://goat.biblioverse.org/en/#m/futebol-feminino
 - Prospects: Linda Caicedo (CO)
 - Fact-check: high
 
-Marta is widely considered the greatest female player of all time and tops the all-time rankings of ESPN and FourFourTwo: she was named FIFA World Player of the Year six times (2006–2010 and 2018), is Brazil’s all-time top scorer and holds the record of 17 World Cup goals, men and women combined. At 39, she came off the bench to score both of Brazil’s goals in the 2025 Copa América final and was named player of the tournament. Mia Hamm (two World Cups and two Olympic golds) and Birgit Prinz (three straight world player awards and two World Cups) dominated the early eras; Christine Sinclair is the all-time top international scorer, men and women combined, with 190 goals; and Aitana Bonmatí became in 2025 the first woman to win three Ballon d’Or awards, all in a row, after winning the 2023 World Cup with Spain. In 2026, Alexia Putellas matched that mark with her third Ballon d’Or.
+Marta is widely considered the greatest female player of all time and tops the all-time rankings of ESPN and FourFourTwo: she was named FIFA World Player of the Year six times (2006–2010 and 2018), is Brazil’s all-time top scorer and holds the Women’s World Cup scoring record, with 17 goals. At 39, she came off the bench to score both of Brazil’s goals in the 2025 Copa América final and was named player of the tournament. Mia Hamm (two World Cups and two Olympic golds) and Birgit Prinz (three straight world player awards and two World Cups) dominated the early eras; Christine Sinclair is the all-time top international scorer, men and women combined, with 190 goals; and Aitana Bonmatí became in 2025 the first woman to win three Ballon d’Or awards, all in a row, after winning the 2023 World Cup with Spain. In 2026, Alexia Putellas matched that mark with her third Ballon d’Or.
 
 Sources:
 - [Wikipédia (EN): The Best FIFA Women's Player](https://en.wikipedia.org/wiki/The_Best_FIFA_Women%27s_Player)
@@ -420,6 +420,7 @@ Sources:
 - [Wikipédia (EN): final da Champions feminina de 2026](https://en.wikipedia.org/wiki/2026_UEFA_Women%27s_Champions_League_final)
 - [Catalan News — terceira Bola de Ouro de Alexia Putellas](https://www.catalannews.com/sports/item/alexia-putellas-wins-historic-third-ballon-dor)
 - [Wikipédia (EN): Bola de Ouro de 2026](https://en.wikipedia.org/wiki/2026_Ballon_d%27Or)
+- [The Star (Reuters) — maiores artilheiros das Copas](https://www.thestar.com.my/sport/football/2026/07/19/factbox-soccer-list-of-all-time-top-scorers-at-world-cup)
 
 ### Men’s Football
 Page: https://goat.biblioverse.org/en/#m/futebol-masculino
@@ -472,10 +473,10 @@ Page: https://goat.biblioverse.org/en/#m/futevolei-masculino
 - Legends: Anderson Águia (BR)
 - Fact-check: low
 
-Bello has nine footvolley world titles, the most among men. The sport was born on the beaches of Rio de Janeiro.
+Bello has nine footvolley world titles, according to the sports press. The sport was born on the beaches of Rio de Janeiro.
 
 Sources:
-- [Lance! (cópia arquivada)](https://web.archive.org/web/20230313124839/https://www.lance.com.br/mais-esportes/brasileiros-da-formula-e-jogam-futevolei-com-campeoes-mundiais.html)
+- [Terra: Bello, dono de nove títulos mundiais](https://www.terra.com.br/esportes/automobilismo/formula-e-pilotos-brasileiros-jogam-futevolei-com-campeao-mundial-da-modalidade,24a03c8527c16af9500807e92d194474yncoz670.html)
 - [Wikipédia (EN): Footvolley](https://en.wikipedia.org/wiki/Footvolley)
 
 ### Women’s Futsal
@@ -608,7 +609,7 @@ Page: https://goat.biblioverse.org/en/#m/hoquei-no-gelo-masculino
 - Other greats: Dominik Hašek (CZ), Tommy Salo (SE), Andrei Vasilevskiy (RU), Ivan Tregubov (RU), František Tikal (CZ), František Kučera (CZ), Vladimir Krutov (RU), Kevin Fiala (CH), Juho Olkinuora (FI), Patrik Laine (FI), Pekka Rinne (FI), Roman Josi (CH), Evgeni Malkin (RU), Viktor Fasth (SE), Dennis Endras (DE), Ilya Kovalchuk (RU), Dany Heatley (CA), Niklas Kronwall (SE), Mats Sundin (SE), Maurice Richard (CA), Sidney Crosby (CA)
 - Fact-check: high
 
-Wayne Gretzky, “The Great One”, is the greatest hockey player of all time and leads nearly every offensive NHL statistic, such as assists and points. In 2025 Alexander Ovechkin passed his 894 goals to become the league’s all-time leading goal scorer; with 929 goals, he has announced that 2026–27 will be his final season. At Milan-Cortina 2026, the US won its first Olympic gold since 1980.
+Wayne Gretzky, “The Great One”, is the greatest hockey player of all time and leads nearly every offensive NHL statistic, such as assists and points. In 2025 Alexander Ovechkin passed his 894 goals to become the league’s all-time leading goal scorer; with 932 goals as of December 21, 2026, he has announced that 2026–27 will be his final season. At Milan-Cortina 2026, the US won its first Olympic gold since 1980.
 
 Sources:
 - [Wikipédia (EN): List of IIHF World Championship directorate award winners](https://en.wikipedia.org/wiki/List_of_IIHF_World_Championship_directorate_award_winners)
@@ -618,6 +619,7 @@ Sources:
 - [Wikipédia (EN): James Norris Memorial Trophy](https://en.wikipedia.org/wiki/James_Norris_Memorial_Trophy)
 - [Wikipédia (EN): List of NHL records (individual)](https://en.wikipedia.org/wiki/List_of_NHL_records_(individual))
 - [NHL — Ovechkin anuncia a última temporada](https://www.nhl.com/capitals/news/alex-ovechkin-announces-2026-27-will-be-his-final-nhl-season)
+- [NHL — o 932º gol de Ovechkin](https://nhl.com/news/washington-capitals-dallas-stars-game-recap-december-15-2026)
 
 ### Men’s Kabaddi
 Page: https://goat.biblioverse.org/en/#m/kabaddi-masculino
@@ -3053,11 +3055,13 @@ Page: https://goat.biblioverse.org/en/#m/motogp
 - Other greats: Umberto Masetti (IT), Phil Read (GB), Barry Sheene (GB), Freddie Spencer (US), Casey Stoner (AU), Francesco Bagnaia (IT), Jorge Martín (ES)
 - Fact-check: high
 
-Giacomo Agostini is the most successful champion in motorcycle road racing history: 15 world titles — 8 in the premier class — and 122 Grand Prix wins in the 1960s and 1970s. Valentino Rossi and Marc Márquez have 7 premier-class titles each; Márquez reached his seventh in 2025 and has 9 world titles in total.
+Giacomo Agostini is the most successful champion in motorcycle road racing history: 15 world titles — 8 in the premier class — and 122 Grand Prix wins in the 1960s and 1970s. Marc Márquez matched Agostini’s 8 premier-class titles in 2026, reached 10 world titles in total and retired at the end of the season. Valentino Rossi has 7 premier-class titles and 9 in total.
 
 Sources:
 - [Wikipédia (PT): MotoGP](https://pt.wikipedia.org/wiki/MotoGP)
 - [Crash.net — Márquez campeão de 2025](https://www.crash.net/motogp/news/1082820/1/2025-japanese-motogp-marc-marquez-wins-2025-world-championship-motegi)
+- [MotoGP — carreira, títulos e recordes de Márquez](https://www.motogp.com/en/blog-articles/marc-marquez-career-titles-records/1270833)
+- [MotoGP — Márquez anuncia a aposentadoria](https://www.motogp.com/en/news/2026/11/27/marc-marquez-announces-retirement-from-motogp/1268528)
 
 ### Motorcycle Trials
 Page: https://goat.biblioverse.org/en/#m/moto-trial
@@ -3322,10 +3326,11 @@ Page: https://goat.biblioverse.org/en/#m/surfe-feminino
 - Other greats: Tatiana Weston-Webb (BR), Molly Picklum (AU), Caitlin Simmers (US)
 - Fact-check: medium
 
-Stephanie Gilmore is the most successful champion in women’s surfing history, with eight world titles. Layne Beachley won seven and Carissa Moore five. In the new generation, Caitlin Simmers was champion in 2024 and Molly Picklum in 2025.
+Stephanie Gilmore is the most successful champion in women’s surfing history, with eight world titles. Layne Beachley won seven and Carissa Moore five. In the new generation, Caitlin Simmers was champion in 2024 and Molly Picklum won back-to-back titles (2025 and 2026).
 
 Sources:
 - [SurferToday — Dora e Picklum campeões de 2025](https://www.surfertoday.com/surfing/yago-dora-and-molly-picklum-crowned-2025-wsl-world-champions)
+- [WSL — Medina e Picklum campeões de 2026](https://www.worldsurfleague.com/posts/564548/molly-picklum-and-gabriel-medina-claim-world-titles-picklum-and-leonardo-fioravanti-win-lexus-pipe-masters)
 
 ### Men’s Surfing
 Page: https://goat.biblioverse.org/en/#m/surfe-masculino
@@ -3335,10 +3340,11 @@ Page: https://goat.biblioverse.org/en/#m/surfe-masculino
 - Other greats: Italo Ferreira (BR), Filipe Toledo (BR), Yago Dora (BR)
 - Fact-check: medium
 
-Kelly Slater won 11 world titles and is both the youngest and the oldest champion in pro surfing history. Gabriel Medina and John John Florence are three-time world champions, and Yago Dora gave Brazil its eighth world title in 2025.
+Kelly Slater won 11 world titles and is both the youngest and the oldest champion in pro surfing history. Gabriel Medina won his fourth world title in December 2026, at Pipeline, matching Mark Richards; it was Brazil’s ninth, after Yago Dora’s in 2025. John John Florence is a three-time champion.
 
 Sources:
 - [SurferToday — Dora e Picklum campeões de 2025](https://www.surfertoday.com/surfing/yago-dora-and-molly-picklum-crowned-2025-wsl-world-champions)
+- [WSL — Medina e Picklum campeões de 2026](https://www.worldsurfleague.com/posts/564548/molly-picklum-and-gabriel-medina-claim-world-titles-picklum-and-leonardo-fioravanti-win-lexus-pipe-masters)
 
 ### Women’s Track Cycling
 Page: https://goat.biblioverse.org/en/#m/ciclismo-de-pista-feminino
@@ -3508,10 +3514,10 @@ Page: https://goat.biblioverse.org/en/#m/curling-feminino
 - Stars: Sandra Schmirler (CA), Colleen Jones (CA), Silvana Tirinzoni (CH), Rachel Homan (CA)
 - Fact-check: low
 
-Jennifer Jones is an unbeaten Olympic champion (2014), world champion and record holder for Canadian titles, cited by her own rivals as one of the greatest of all time. Anna Hasselborg won her second Olympic title in 2026 (after 2018).
+Jennifer Jones was an unbeaten Olympic champion in 2014, a two-time world champion (2008 and 2018) and a six-time Canadian champion. In 2019, a TSN panel voted her the greatest Canadian women’s curler in history. Anna Hasselborg won her second Olympic title in 2026 (after 2018).
 
 Sources:
-- [Nippon.com (Reuters) (cópia arquivada)](https://web.archive.org/web/20260420043514/https://www.nippon.com/en/news/reu20220212KBN2KH068/)
+- [The Canadian Encyclopedia: Jennifer Jones](https://www.thecanadianencyclopedia.ca/en/article/jennifer-jones)
 - [Wikipédia (EN): medalhistas de 2026](https://en.wikipedia.org/wiki/List_of_2026_Winter_Olympics_medal_winners)
 - [Wikipédia (EN): Jennifer Jones](https://en.wikipedia.org/wiki/Jennifer_Jones_(curler))
 - [Wikipédia (EN): Anna Hasselborg](https://en.wikipedia.org/wiki/Anna_Hasselborg)
@@ -4172,12 +4178,13 @@ Page: https://goat.biblioverse.org/en/#m/xadrez-masculino
 - Prospects: Gukesh Dommaraju (IN), Javokhir Sindarov (UZ)
 - Fact-check: medium
 
-Garry Kasparov was world champion for 15 years (1985–2000), world No. 1 for almost two decades and is voted the greatest of all by expert panels. Magnus Carlsen shares the top spot: he has been world No. 1 since July 2011 — the longest reign in history — reached the highest rating ever recorded (2882), was five-time classical world champion and has 6 world rapid and 9 world blitz titles (the latest in Doha, 2025), plus winning the first Freestyle World Championship (2026). The classical title will be contested between Gukesh and Javokhir Sindarov in late 2026.
+Garry Kasparov was world champion for 15 years (1985–2000), world No. 1 for almost two decades and is voted the greatest of all by expert panels. Magnus Carlsen shares the top spot: he has been world No. 1 since July 2011 — the longest reign in history — reached the highest rating ever recorded (2882), was five-time classical world champion and has 6 world rapid and 9 world blitz titles (the latest in Doha, 2025), plus winning the first Freestyle World Championship (2026). The current classical world champion is Javokhir Sindarov, who beat Gukesh in December 2026.
 
 Sources:
 - [Wikipedia](https://en.wikipedia.org/wiki/World_Chess_Championship_2026)
 - [Wikipédia (EN): Magnus Carlsen](https://en.wikipedia.org/wiki/Magnus_Carlsen)
 - [The Sun — 20º título mundial de Carlsen](https://thesun.my/sports/magnus-carlsen-clinches-20th-world-chess-title/)
+- [FIDE — Sindarov é o novo campeão mundial](https://www.fide.com/javokhir-sindarov-is-the-new-world-champion/)
 
 ### Chinese Chess (Xiangqi)
 Page: https://goat.biblioverse.org/en/#m/xadrez-chines-xiangqi
@@ -4246,7 +4253,7 @@ Page: https://goat.biblioverse.org/en/#m/damas-masculino
 - Prospects: Jitse Slump (NL)
 - Fact-check: medium
 
-Russia’s Alexei Chizhov is the greatest champion in the history of international draughts (10×10 board): he won ten World Championships, from 1988 to 2005, and in 1996 broke the record of seven titles held by France’s Isidore Weiss, which had stood for 87 years. The Netherlands’ Ton Sijbrands, champion in 1972, was his great rival. The current champion is the Netherlands’ Jan Groenendijk, who won the 2024 match against Yuri Anikeev and the 2025 World Championship in Yaoundé (Cameroon), ahead of Jitse Slump, his 2026 challenger.
+Russia’s Alexei Chizhov is the greatest champion in the history of international draughts (10×10 board): he won ten World Championships, from 1988 to 2005, and in 1996 broke the record of seven titles held by France’s Isidore Weiss, which had stood for 87 years. The Netherlands’ Ton Sijbrands, champion in 1972, was his great rival. The current champion is the Netherlands’ Jan Groenendijk, who won the 2024 match against Yuri Anikeev and the 2025 World Championship in Yaoundé (Cameroon), ahead of Jitse Slump.
 
 Sources:
 - [Wikipédia (EN): Alexei Chizhov](https://en.wikipedia.org/wiki/Alexei_Chizhov)

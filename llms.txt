@@ -3,7 +3,7 @@
 > GOATs names the greatest athlete of all time (GOAT) in 322 sports and esports, with legends, stars, other greats and prospects for each, a short explanation of why, the sources used and a fact-check level. The site is bilingual (Brazilian Portuguese first, English at /en/). Last updated 2026-12-23.
 
 How to read the lists:
-- Each sport has one or more GOATs, then four tiers: Legends, Stars, Other greats and Prospects (2751 athlete entries in total). Some sports have no consensus GOAT and say so.
+- Each sport has one or more GOATs, then four tiers: Legends, Stars, Other greats and Prospects (3410 athlete entries in total). Some sports have no consensus GOAT and say so.
 - Athletes are judged by how much they dominated their own era, not by comparing eras directly.
 - Fact-check level: high (high-impact sources, cited and verified), medium (lower-impact sources, cited and verified), low (quick research across a few sources, not cited).
 - Flags show the country the athlete represented; Soviet athletes use the successor country's flag.
@@ -74,7 +74,7 @@ Format: sport — GOAT(s). Links open that sport on the site.
 - [Men’s Rugby League](https://goat.biblioverse.org/en/#m/rugby-league-masculino): Andrew Johns, Cameron Smith
 - [Women’s Rugby Union](https://goat.biblioverse.org/en/#m/rugby-feminino): Portia Woodman
 - [Men’s Rugby Union](https://goat.biblioverse.org/en/#m/rugby-masculino): Jonah Lomu
-- [Men’s Sepak Takraw](https://goat.biblioverse.org/en/#m/sepak-takraw-masculino): Suebsak Pansueb
+- [Men’s Sepak Takraw](https://goat.biblioverse.org/en/#m/sepak-takraw-masculino): Pornchai Kaokaew
 - [Women’s Softball](https://goat.biblioverse.org/en/#m/softbol-feminino): Lisa Fernandez
 - [Teqball](https://goat.biblioverse.org/en/#m/teqball): Ádám Blázsovics
 - [Men’s Ultimate Frisbee](https://goat.biblioverse.org/en/#m/ultimate-frisbee-masculino): Beau Kittredge
@@ -106,7 +106,7 @@ Format: sport — GOAT(s). Links open that sport on the site.
 - [Men’s 400 m](https://goat.biblioverse.org/en/#m/corrida-de-400-m-masculino): Michael Johnson
 - [Men’s Decathlon](https://goat.biblioverse.org/en/#m/decatlo-masculino): Ashton Eaton
 - [Women’s Discus Throw](https://goat.biblioverse.org/en/#m/lancamento-de-disco-feminino): Sandra Perković
-- [Men’s Discus Throw](https://goat.biblioverse.org/en/#m/lancamento-de-disco-masculino): Virgilijus Alekna
+- [Men’s Discus Throw](https://goat.biblioverse.org/en/#m/lancamento-de-disco-masculino): Al Oerter
 - [Women’s Hammer Throw](https://goat.biblioverse.org/en/#m/lancamento-de-martelo-feminino): Anita Włodarczyk
 - [Men’s Hammer Throw](https://goat.biblioverse.org/en/#m/lancamento-de-martelo-masculino): Yuriy Sedykh
 - [Women’s Heptathlon](https://goat.biblioverse.org/en/#m/heptatlo-feminino): Jackie Joyner-Kersee, Nafissatou Thiam
@@ -126,7 +126,7 @@ Format: sport — GOAT(s). Links open that sport on the site.
 - [Men’s Pole Vault](https://goat.biblioverse.org/en/#m/salto-com-vara-masculino): Armand Duplantis
 - [Women’s Race Walking](https://goat.biblioverse.org/en/#m/marcha-atletica-feminino): Liu Hong, María Pérez
 - [Men’s Race Walking](https://goat.biblioverse.org/en/#m/marcha-atletica-masculino): Robert Korzeniowski
-- [Women’s Shot Put](https://goat.biblioverse.org/en/#m/arremesso-de-peso-feminino): Natalya Lisovskaya
+- [Women’s Shot Put](https://goat.biblioverse.org/en/#m/arremesso-de-peso-feminino): Valerie Adams
 - [Men’s Shot Put](https://goat.biblioverse.org/en/#m/arremesso-de-peso-masculino): Ryan Crouser
 - [Women’s Sprinting](https://goat.biblioverse.org/en/#m/corrida-de-velocidade-feminino): Florence Griffith-Joyner
 - [Men’s Sprinting](https://goat.biblioverse.org/en/#m/corrida-de-velocidade-masculino): Usain Bolt
@@ -178,7 +178,7 @@ Format: sport — GOAT(s). Links open that sport on the site.
 - [Men’s Taekwondo](https://goat.biblioverse.org/en/#m/taekwondo-masculino): Steven López
 
 ### Strength
-- [Women’s Arm Wrestling](https://goat.biblioverse.org/en/#m/queda-de-braco-feminino): Sarah Bäckman
+- [Women’s Arm Wrestling](https://goat.biblioverse.org/en/#m/queda-de-braco-feminino): Gabriela Vasconcelos
 - [Men’s Arm Wrestling](https://goat.biblioverse.org/en/#m/queda-de-braco-masculino): John Brzenk
 - [Women’s Bodybuilding](https://goat.biblioverse.org/en/#m/fisiculturismo-feminino): Iris Kyle
 - [Men’s Bodybuilding](https://goat.biblioverse.org/en/#m/fisiculturismo-masculino): Arnold Schwarzenegger, Ronnie Coleman
@@ -228,7 +228,7 @@ Format: sport — GOAT(s). Links open that sport on the site.
 - [Breaking](https://goat.biblioverse.org/en/#m/breaking): Menno van Gorp
 - [Women’s Diving](https://goat.biblioverse.org/en/#m/saltos-ornamentais-feminino): Fu Mingxia
 - [Men’s Diving](https://goat.biblioverse.org/en/#m/saltos-ornamentais-masculino): Greg Louganis
-- [Freestyle Football](https://goat.biblioverse.org/en/#m/futebol-freestyle): Séan Garnier
+- [Freestyle Football](https://goat.biblioverse.org/en/#m/futebol-freestyle): Erlend Fagerli
 - [Parkour](https://goat.biblioverse.org/en/#m/parkour): David Belle
 - [Women’s Rhythmic Gymnastics](https://goat.biblioverse.org/en/#m/ginastica-ritmica-feminino): Yevgeniya Kanayeva
 - [Women’s Trampoline](https://goat.biblioverse.org/en/#m/trampolim-feminino): Rosie MacLennan
@@ -332,7 +332,7 @@ Format: sport — GOAT(s). Links open that sport on the site.
 - [Men’s Wheelchair Tennis](https://goat.biblioverse.org/en/#m/tenis-em-cadeira-de-rodas-masculino): Shingo Kunieda
 
 ### Mind
-- [Bridge](https://goat.biblioverse.org/en/#m/bridge): Bob Hamman
+- [Bridge](https://goat.biblioverse.org/en/#m/bridge): Bob Hamman, Giorgio Belladonna
 - [Checkers (English Draughts)](https://goat.biblioverse.org/en/#m/damas-inglesas-checkers): Marion Tinsley
 - [Women’s Chess](https://goat.biblioverse.org/en/#m/xadrez-feminino): Judit Polgar
 - [Men’s Chess](https://goat.biblioverse.org/en/#m/xadrez-masculino): Garry Kasparov, Magnus Carlsen
@@ -358,7 +358,7 @@ Format: sport — GOAT(s). Links open that sport on the site.
 - [CrossFire](https://goat.biblioverse.org/en/#m/crossfire): Wang “N9” Hao
 - [Women’s Dota 2](https://goat.biblioverse.org/en/#m/dota-2-feminino): no consensus yet
 - [Men’s Dota 2](https://goat.biblioverse.org/en/#m/dota-2-masculino): Johan “N0tail” Sundstein
-- [Dragon Ball FighterZ](https://goat.biblioverse.org/en/#m/dragon-ball-fighterz): Goichi “GO1” Kishida
+- [Dragon Ball FighterZ](https://goat.biblioverse.org/en/#m/dragon-ball-fighterz): Goichi “GO1” Kishida, Jo'siah “Hikari” Miller
 - [EA Sports FC](https://goat.biblioverse.org/en/#m/ea-sports-fc): no consensus yet
 - [Fortnite](https://goat.biblioverse.org/en/#m/fortnite): Kyle “Bugha” Giersdorf
 - [Free Fire](https://goat.biblioverse.org/en/#m/free-fire): no consensus yet

@@ -449,6 +449,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
   .d-head h2 { font-size: 28px; }
   .crow { grid-template-columns: 22px 26px 1fr auto; padding: 12px; }
 }
+@media (max-width: 359px) { .toolbar-row > .seg.small button { padding: 9px 4px; font-size: 13px; } }   /* 320 px sem rolagem lateral */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
   html { scroll-behavior: auto; }

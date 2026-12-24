@@ -151,7 +151,7 @@
   };
 
   const flags = (cs) => cs && cs.length ? `<span class="flags">${cs.map((c) => `<span class="fi fi-${c.toLowerCase()}" title="${esc(cname(c))}" role="img" aria-label="${esc(cname(c))}"></span>`).join('')}</span>` : '';
-  const meter = (v) => `<span class="meter" data-v="${v}" title="${T.check[v]}" aria-label="${T.check[v]}"><i></i><i></i><i></i></span>`;
+  const meter = (v) => `<span class="meter" role="img" data-v="${v}" title="${T.check[v]}" aria-label="${T.check[v]}"><i></i><i></i><i></i></span>`;
   const plural = (n, [one, many]) => `<strong>${nf.format(n)}</strong> ${n === 1 ? one : many}`;
   const tokens = () => norm(state.q).split(/\s+/).filter(Boolean);
 

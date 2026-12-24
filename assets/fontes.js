@@ -47,7 +47,7 @@
       : `<p class="muted src-note">${esc(EN ? T.general : (s.sourcesNote || T.general))}</p>`;
     return `<article class="src-card" id="${s.id}" style="--fc:var(--f-${s.family})">
       <header><span class="dot"></span><h3><a href="${T.home}#m/${s.id}">${esc(s.sport)}</a></h3><span class="gtag">${esc(tag)}</span>
-        <span class="meter" data-v="${s.status}" title="${T.check[s.status]}" aria-label="${T.check[s.status]}"><i></i><i></i><i></i></span></header>
+        <span class="meter" role="img" data-v="${s.status}" title="${T.check[s.status]}" aria-label="${T.check[s.status]}"><i></i><i></i><i></i></span></header>
       ${links}</article>`;
   };
 
@@ -68,7 +68,8 @@
     total.innerHTML = `<strong>${nf.format(shown)}</strong> ${T.sports} · <strong>${nf.format(nLinks)}</strong> links`;
   }
   q.addEventListener('input', render);
-  render();
+  // a lista já vem pronta no HTML (goats-tools/build_site.py); só redesenha quando há filtro
+  if (q.value || !list.firstElementChild) render();
 
   const focusHash = () => {
     const el = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));

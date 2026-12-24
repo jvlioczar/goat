@@ -1,6 +1,6 @@
 # GOATs — os maiores atletas de todos os tempos em cada esporte
 
-> Lista completa das 322 modalidades do site https://goat.biblioverse.org/ com GOAT, Lendas, Estrelas, Outros grandes nomes, Promessas, a explicação de cada escolha, o nível de checagem e as fontes. Atualizado em 2026-12-23. Países entre parênteses (códigos ISO). Esportes que envolvem exploração animal não são incluídos. Licença: CC BY 4.0 — crédito "GOATs, por Julio Cesar Prava (goat.biblioverse.org)".
+> Lista completa das 322 modalidades do site https://goat.biblioverse.org/ com GOAT, Lendas, Estrelas, Outros grandes nomes, Promessas, a explicação de cada escolha, o nível de checagem e as fontes. Atualizado em 2026-12-24. Países entre parênteses (códigos ISO). Esportes que envolvem exploração animal não são incluídos. Licença: CC BY 4.0 — crédito "GOATs, por Julio Cesar Prava (goat.biblioverse.org)".
 
 ## Coletivos
 
@@ -265,14 +265,17 @@ Fontes:
 Página: https://goat.biblioverse.org/#m/futebol-de-areia-feminino
 - GOAT: Adriele Rocha (BR)
 - Lendas: Sarah Kempson (GB), Molly Clark (GB)
-- Estrelas: Marina Fedorova (RU), Carolina González (ES), Andrea Mirón (ES)
-- Outros grandes nomes: Bárbara Colodetti (BR), Grytsje Van den Berg (NL), Leticia Villar (HU), Adriana Manau (ES)
+- Estrelas: Marina Fedorova (RU), Carolina González (ES), Andrea Mirón (ES), Lelê Lopes (BR)
+- Outros grandes nomes: Bárbara Colodetti (BR), Grytsje Van den Berg (NL), Leticia Villar (BR), Adriana Manau (ES)
 - Checagem: alta
 
-Adriele Rocha é considerada a melhor jogadora do mundo, tendo o maior número de títulos individuais de nível mundial.
+Adriele Rocha foi eleita três vezes seguidas a melhor jogadora do mundo no Beach Soccer Stars (2022, 2023 e 2024), mais do que qualquer outra. A espanhola Andrea Mirón ficou com o prêmio de 2025.
 
 Fontes:
 - [Wikipédia (EN): Beach Soccer Stars](https://en.wikipedia.org/wiki/Beach_Soccer_Stars)
+- [Rodrigo Soares and Andrea Mirón crowned Best Players 2025 (Beach Soccer Worldwide)](https://beachsoccer.com/rodrigo-soares-and-andrea-miron-crowned-best-players-at-the-2025-beach-soccer-stars-awards)
+- [Bê Martins and Adriele named 2024 Best Players (Beach Soccer Worldwide)](https://beachsoccer.com/be-martins-and-adriele-named-as-2024-best-players-at-beach-soccer-stars)
+- [BSWW: entrevista de Leticia Villar, indicada a melhor de 2017](https://beachsoccer.com/?p=37719)
 
 ### Futebol de Areia masculino
 Página: https://goat.biblioverse.org/#m/futebol-de-areia-masculino
@@ -296,7 +299,9 @@ Fontes:
 ### Futebol de Bandeira feminino
 Página: https://goat.biblioverse.org/#m/futebol-de-bandeira-feminino
 - Lendas: Diana Flores (MX), Vanita Krouch (US), Sara Parker (CA)
+- Estrelas: Ashlea Klam (US), Madison Fulford (US), Isabella Geraci (US), Victoria Chávez (MX), Silvia Contreras (MX)
 - Outros grandes nomes: Caroline Moquin-Joubert (CA)
+- Promessas: Akemi Higa (US)
 - GOAT: sem consenso ainda
 - Checagem: média
 
@@ -307,19 +312,24 @@ Fontes:
 - [Wikipédia (EN): Diana Flores](https://en.wikipedia.org/wiki/Diana_Flores)
 - [Concordia Stingers: Sara Parker, MVP do Mundial de 2026](https://www.concordia.ca/stingers/news/2026/parker-named-mvp-as-three-stingers-help-canada-capture-ifaf-world-cham.html)
 - [Wikipédia (EN): Mundial de flag football](https://en.wikipedia.org/wiki/IFAF_Flag_Football_World_Championship)
+- [Team USA earns silver at The World Games 2025 (USA Football)](https://usafootball.com/media-center/team-usa-football-earns-silver-medal-in-the-world-games-2025)
+- [Flag football gold: 5 Tec athletes triumph with Mexico (Conecta Tec)](https://conecta.tec.mx/en/news/santa-fe/sports/flag-football-gold-5-tec-athletes-triumph-mexico-world-games)
+- [US men win gold, women claim silver in 2026 (USA Football)](https://usafootball.com/media-center/team-usa-football-s-men-s-national-team-wins-gold-women-claim-silver-at-2026-ifaf-flag-football-world-championships)
 
 ### Futebol de Bandeira masculino
 Página: https://goat.biblioverse.org/#m/futebol-de-bandeira-masculino
 - GOAT: Darrell “Housh” Doucette (US)
-- Estrelas: Aamir Brown (US)
-- Outros grandes nomes: Tyler Davis (US)
+- Estrelas: Aamir Brown (US), Tyler Davis (US), Nico Casares (US), Velton Brown Jr. (US), Shawn Theard Jr. (US), Luke Zahradka (IT), Jordan Bouah (IT)
 - Checagem: média
 
-Darrell “Housh” Doucette é o quarterback da seleção dos EUA tricampeã mundial em 2021, 2024 e 2026. Ele também venceu os Jogos Mundiais de 2022 e foi eleito o melhor jogador da final de 2026, com quatro touchdowns contra a Itália. Foi o sexto título mundial seguido dos EUA. O flag football entra no programa olímpico em Los Angeles 2028.
+Darrell “Housh” Doucette é o quarterback da seleção dos EUA campeã mundial em 2021, 2024 e 2026. Também venceu os Jogos Mundiais de 2022 e foi eleito o melhor jogador do Mundial de 2026, com quatro touchdowns na final contra a Itália, dois em passes e dois correndo. Foi o sexto título mundial seguido dos EUA. O flag football entra no programa olímpico em Los Angeles 2028.
 
 Fontes:
 - [USA Football — Mundial de 2026](https://usafootball.com/media-center/team-usa-football-s-men-s-national-team-wins-gold-women-claim-silver-at-2026-ifaf-flag-football-world-championships)
 - [Wikipédia (EN): Mundial de flag football](https://en.wikipedia.org/wiki/IFAF_Flag_Football_World_Championship)
+- [Italy fall to USA in world final (American Football International)](https://www.americanfootballinternational.com/italy-fall-to-usa-in-world-final-but-punch-historic-ticket-to-la28/)
+- [Flag football world championship: USA v Italy (NBC Sports)](https://www.nbcsports.com/olympics/news/flag-football-world-championship-usa-italy-ifaf)
+- [Darrell Doucette (Wikipedia)](https://en.wikipedia.org/wiki/Darrell_Doucette)
 
 ### Futebol feminino
 Página: https://goat.biblioverse.org/#m/futebol-feminino
@@ -354,7 +364,9 @@ Fontes:
 ### Futebol Gaélico feminino
 Página: https://goat.biblioverse.org/#m/futebol-gaelico-feminino
 - GOAT: Cora Staunton (IE)
-- Lendas: Mary Jo Curran (IE), Áine Wall (IE), Briege Corkery (IE)
+- Lendas: Mary Jo Curran (IE), Áine Wall (IE), Briege Corkery (IE), Sue Ramsbottom (IE), Juliet Murphy (IE)
+- Estrelas: Síofra O'Shea (IE), Aimee Mackin (IE), Hannah Tyrrell (IE)
+- Outros grandes nomes: Rena Buckley (IE), Valerie Mulcahy (IE), Sinéad Goldrick (IE), Sinéad Aherne (IE)
 - Checagem: média
 
 Cora Staunton, de Mayo, divide com Mary Jo Curran o recorde de 11 prêmios All Star e lidera o ranking do Irish Independent das maiores jogadoras da história.
@@ -362,6 +374,9 @@ Cora Staunton, de Mayo, divide com Mary Jo Curran o recorde de 11 prêmios All S
 Fontes:
 - [Wikipédia (EN): All Stars do futebol gaélico feminino](https://en.wikipedia.org/wiki/Ladies%27_Gaelic_Football_All_Stars_Awards)
 - [Wikipédia (EN): Cora Staunton](https://en.wikipedia.org/wiki/Cora_Staunton)
+- [Goldrick claims eighth award as Dubs lead All Stars (RTÉ)](https://www.rte.ie/sport/womens-football/2025/1116/1544220-goldrick-claims-eighth-award-as-dubs-lead-all-stars)
+- [Armagh’s Aimee Mackin wins fourth career All-Star (Irish News)](https://www.irishnews.com/gaa/gaelic-football/armaghs-aimee-mackin-wins-fourth-career-all-star-IJ3BCH7KFZAZFE54ZOOD7NKLOY/)
+- [Juliet Murphy is simply the best Cork ladies footballer (Southern Star)](https://www.southernstar.ie/sport/juliet-murphy-is-simply-the-best-cork-ladies-footballer-of-all-time-4118493)
 
 ### Futebol Gaélico masculino
 Página: https://goat.biblioverse.org/#m/futebol-gaelico-masculino
@@ -837,16 +852,20 @@ Fontes:
 
 ### Teqball
 Página: https://goat.biblioverse.org/#m/teqball
-- GOAT: Ádám Blázsovics (HU)
-- Lendas: Csaba Bányik (HU), Apor Györgydeák (RO)
-- Estrelas: Nikola Mitro (RS)
+- GOAT: Apor Györgydeák (RO)
+- Lendas: Csaba Bányik (HU), Ádám Blázsovics (HU)
+- Estrelas: Nikola Mitro (RS), Jutatip Kuntatong (TH), Suphawadi Wongkhamchan (TH), Phakpong Dejaroen (TH), Rafaella Fontes (BR)
+- Outros grandes nomes: Natalia Guitler (BR), Bogdan Marojević (RS), Adrian Duszak (PL)
 - Checagem: média
 
-Ádám Blázsovics foi o primeiro tetracampeão mundial do teqball, esporte criado na Hungria em 2014 que mistura futebol e tênis de mesa.
+O romeno Apor Györgydeák tem quatro títulos mundiais de simples (2022, 2024, 2025 e 2026), recorde no masculino, e venceu as duplas mistas em 2025. O húngaro Ádám Blázsovics dominou as primeiras edições, com três títulos de simples (2017, 2019 e 2021) e o de duplas de 2019. O teqball foi criado na Hungria em 2014 e mistura futebol e tênis de mesa.
 
 Fontes:
 - [Wikipedia](https://en.wikipedia.org/wiki/Teqball_World_Championships)
 - [FITEQ](https://fiteq.org/news/159)
+- [WTCH 24: countless historical results (PR Newswire, FITEQ)](https://www.prnewswire.com/in/news-releases/wtch-24---countless-historical-results-and-a-new-superpower-emerged-302325583.html)
+- [Teqball World Championships: Thailand (UNI)](https://www.uniindia.com/sports/sports-teqball-world-championships-thailand-07spd16/269362)
+- [Jutatip Kuntatong (Wikipedia)](https://en.wikipedia.org/wiki/Jutatip_Kuntatong)
 
 ### Ultimate Frisbee masculino
 Página: https://goat.biblioverse.org/#m/ultimate-frisbee-masculino
@@ -1796,27 +1815,38 @@ Fontes:
 ### Canoagem feminino
 Página: https://goat.biblioverse.org/#m/canoagem-feminino
 - GOAT: Birgit Fischer (DE), Lisa Carrington (NZ)
-- Lendas: Danuta Kozák (HU)
+- Lendas: Danuta Kozák (HU), Jessica Fox (AU), Katalin Kovács (HU)
+- Estrelas: Sun Mengya (CN), Tamara Csipes (HU), Ana Sátila (BR)
+- Outros grandes nomes: Natasa Dusev-Janics (HU), Lyudmila Pinayeva (RU), Agneta Andersson (SE), Josefa Idem (IT), Štěpánka Hilgertová (CZ)
 - Checagem: média
 
 Birgit Fischer conquistou 8 ouros olímpicos ao longo de 24 anos (1980–2004). Lisa Carrington igualou o recorde em Paris 2024, onde venceu as provas de K1, K2 e K4 500 m, chegando também a oito ouros olímpicos.
 
 Fontes:
 - [Paddle Daily — Carrington iguala Fischer](https://paddledaily.com/2024/08/12/the-goat-strikes-again-womens-k1-olympics-recap/)
+- [Comitê Olímpico Australiano: quinto título mundial de K1 de Jessica Fox](https://www.olympics.com.au/news/jessica-fox-wins-fifth-k1-world-championship-title-in-flawless-style-at-the-la-2028-olympic-venue)
+- [Wikipédia (EN): Jessica Fox](https://en.wikipedia.org/wiki/Jessica_Fox_(canoeist))
+- [Wikipédia (EN): Birgit Fischer](https://en.wikipedia.org/wiki/Birgit_Fischer)
+- [Wikipédia (EN): Katalin Kovács](https://en.wikipedia.org/wiki/Katalin_Kov%C3%A1cs)
 
 ### Canoagem masculino
 Página: https://goat.biblioverse.org/#m/canoagem-masculino
-- GOAT: Tony Estanguet (FR), Sebastian Brendel (DE)
-- Lendas: Isaquias Queiroz (BR)
-- Estrelas: David Cal (ES)
+- GOAT: Tony Estanguet (FR), Gert Fredriksson (SE)
+- Lendas: Isaquias Queiroz (BR), Michal Martikán (SK), Sebastian Brendel (DE)
+- Estrelas: Fernando Pimenta (PT), Nicolas Gestin (FR)
+- Outros grandes nomes: David Cal (ES), Ivan Patzaichin (RO), Andreas Dittmer (DE), Knut Holmann (NO), Rüdiger Helm (DE)
 - Checagem: média
 
-Tony Estanguet é tricampeão olímpico na canoagem slalom. Sebastian Brendel é tricampeão olímpico na canoagem de velocidade (C1).
+O sueco Gert Fredriksson é o canoísta mais premiado dos Jogos, com seis ouros e oito medalhas entre 1948 e 1960, além de sete títulos mundiais. Venceu o K1 1000 m em três Olimpíadas seguidas. Tony Estanguet é tricampeão olímpico do C1 no slalom (2000, 2004 e 2012). Sebastian Brendel tem três ouros na velocidade: C1 1000 m em 2012 e 2016 e C2 1000 m em 2016. Isaquias Queiroz soma cinco medalhas olímpicas.
 
 Fontes:
 - [Wikipédia (EN): Tony Estanguet](https://en.wikipedia.org/wiki/Tony_Estanguet)
 - [Wikipédia (EN): Sebastian Brendel](https://en.wikipedia.org/wiki/Sebastian_Brendel)
 - [Wikipédia (EN): Isaquias Queiroz](https://en.wikipedia.org/wiki/Isaquias_Queiroz)
+- [Olympedia: Gert Fredriksson](https://www.olympedia.org/athletes/10762)
+- [Wikipédia (EN): Gert Fredriksson](https://en.wikipedia.org/wiki/Gert_Fredriksson)
+- [Wikipédia (EN): Michal Martikán](https://en.wikipedia.org/wiki/Michal_Martik%C3%A1n)
+- [Gert Fredriksson (Comitê Olímpico Sueco)](https://sok.se/idrottare/idrottare/g/gert-fredriksson.html)
 
 ### Kitesurf feminino
 Página: https://goat.biblioverse.org/#m/kitesurf-feminino
@@ -1941,15 +1971,19 @@ Fontes:
 ### Remo masculino
 Página: https://goat.biblioverse.org/#m/remo-masculino
 - GOAT: Steve Redgrave (GB)
-- Lendas: Matthew Pinsent (GB), Pertti Karppinen (FI)
-- Estrelas: Mahé Drysdale (NZ), Valent Sinković (HR), Martin Sinković (HR)
-- Outros grandes nomes: Hamish Bond (NZ), Eric Murray (NZ), Drew Ginn (AU)
+- Lendas: Matthew Pinsent (GB), Pertti Karppinen (FI), Vyacheslav Ivanov (RU)
+- Estrelas: Valent Sinković (HR), Martin Sinković (HR), Oliver Zeidler (DE)
+- Outros grandes nomes: Hamish Bond (NZ), Eric Murray (NZ), Drew Ginn (AU), Mahé Drysdale (NZ), James Tomkins (AU), Giuseppe Abbagnale (IT), Carmine Abbagnale (IT), Jack Beresford (GB)
 - Checagem: média
 
-Steve Redgrave conquistou ouros em cinco Olimpíadas consecutivas (1984–2000), sendo o remador masculino mais bem colocado em qualquer ranking histórico.
+Steve Redgrave ganhou ouro em cinco Olimpíadas seguidas (1984 a 2000), único remador homem com cinco ouros, e soma nove títulos mundiais. Matthew Pinsent vem depois, com quatro ouros. Os irmãos Sinković venceram em três Olimpíadas seguidas, de 2016 a 2024.
 
 Fontes:
 - [Topend Sports](https://www.topendsports.com/events/summer/medal-tally/rankings-sports-rowing.htm)
+- [Olympedia: remo](https://www.olympedia.org/sports/ROW)
+- [Sky Sports: Sir Steve Redgrave](https://www.skysports.com/olympics/news/15233/7046008/sir-steve-redgrave)
+- [Wikipédia (EN): Steve Redgrave](https://en.wikipedia.org/wiki/Steve_Redgrave)
+- [Wikipédia (EN): Vyacheslav Ivanov](https://en.wikipedia.org/wiki/Vyacheslav_Ivanov_(rower))
 
 ### Saltos de Penhasco feminino
 Página: https://goat.biblioverse.org/#m/saltos-de-penhasco-feminino
@@ -1988,14 +2022,18 @@ Fontes:
 ### Vela feminino
 Página: https://goat.biblioverse.org/#m/vela-feminino
 - GOAT: Marit Bouwmeester (NL)
-- Lendas: Alessandra Sensini (IT)
-- Estrelas: Hannah Mills (GB)
+- Lendas: Alessandra Sensini (IT), Hannah Mills (GB), Martine Grael (BR), Kahena Kunze (BR), Theresa Zabell (ES)
+- Estrelas: Anne-Marie Rindom (DK), Annette Duetz (NL), Odile van Aanholt (NL)
+- Outros grandes nomes: Shirley Robertson (GB), Sarah Ayton (GB), Ellen MacArthur (GB), Tracy Edwards (GB)
 - Checagem: média
 
 Marit Bouwmeester tornou-se em Paris 2024 a velejadora mais vitoriosa da história olímpica, com dois ouros (2016 e 2024), uma prata e um bronze. Alessandra Sensini conquistou medalhas em quatro Olimpíadas seguidas na prancha à vela, incluindo o ouro em 2000.
 
 Fontes:
 - [Yachts & Yachting — ouro de Bouwmeester](https://yachtsandyachting.com/news/278043/Marit-Bouwmeester-finally-gets-her-hands-on-gold)
+- [World Sailing: Marit Bouwmeester deixa a carreira olímpica](https://www.sailing.org/2025/11/06/marit-bouwmeester-the-most-successful-female-olympic-sailor-calls-time-on-a-glittering-olympic-career)
+- [Olympedia: vela](https://www.olympedia.org/sports/SAL)
+- [Wikipédia (EN): Martine Grael](https://en.wikipedia.org/wiki/Martine_Grael)
 
 ### Vela masculino
 Página: https://goat.biblioverse.org/#m/vela-masculino
@@ -2015,25 +2053,37 @@ Fontes:
 ### Windsurf feminino
 Página: https://goat.biblioverse.org/#m/windsurf-feminino
 - GOAT: Sarah-Quita Offringa (AW)
-- Lendas: Alessandra Sensini (IT)
+- Lendas: Alessandra Sensini (IT), Daida Ruano Moreno (ES), Iballa Ruano Moreno (ES), Charline Picon (FR)
+- Estrelas: Marta Maggetti (IT), Emma Wilson (GB), Sharon Kantor (IL), Justine Lemeteyer (FR)
+- Outros grandes nomes: Karin Jaggi (CH), Barbara Kendall (NZ), Lee Lai-shan (HK), Marina Alabau (ES)
 - Checagem: média
 
-Sarah-Quita Offringa, de Aruba, tem 28 títulos mundiais da PWA, o maior número da história entre homens e mulheres. Alessandra Sensini foi medalhista em quatro Olimpíadas seguidas na prancha à vela, com o ouro em 2000.
+Sarah-Quita Offringa, de Aruba, chegou a 28 títulos mundiais da PWA em 2025, em modalidades como freestyle, slalom e ondas, e venceu de novo o freestyle em 2026. Alessandra Sensini foi medalhista em quatro Olimpíadas seguidas na prancha à vela, com o ouro em 2000.
 
 Fontes:
 - [PWA World Tour](https://www.pwaworldtour.com/news/detail/unpacking-the-boardbags-5/)
+- [Surf Magazin: campeões mundiais de 2026](https://www.surf-magazin.de/en/windsurfing/scene-and-events/wave-freestyle-foil-slalom-x-these-are-the-2026-world-champions/)
+- [Sail-World: Offringa vence em Gran Canaria, 2024](https://www.sail-world.com/news/276620/Gran-Canaria-Gloria-Windsurf-World-Cup-2024-finals)
+- [Windsurf Magazine: Daida e Iballa Moreno](https://www.windsurf.co.uk/?p=83270)
+- [Wikipédia (EN): Charline Picon](https://en.wikipedia.org/wiki/Charline_Picon)
 
 ### Windsurf masculino
 Página: https://goat.biblioverse.org/#m/windsurf-masculino
-- GOAT: Robby Naish (US), Antoine Albeau (FR)
-- Estrelas: Dorian van Rijsselberghe (NL)
+- GOAT: Robby Naish (US), Björn Dunkerbeck (ES)
+- Lendas: Antoine Albeau (FR)
+- Estrelas: Tom Reuveny (IL), Marcilio Browne (BR), Philip Köster (DE), Marc Paré (ES), Matteo Iachino (IT)
+- Outros grandes nomes: Dorian van Rijsselberghe (NL), Nick Dempsey (GB), Kiran Badloe (NL), Gal Fridman (IL), Nikolaos Kaklamanakis (GR), Stephan van den Berg (NL)
 - Checagem: média
 
-Robby Naish venceu todos os títulos mundiais entre 1983 e 1991, somando 24, e é o rosto do esporte. Antoine Albeau chegou a 25 títulos mundiais em 30 anos de carreira. Dorian van Rijsselberghe é bicampeão olímpico (2012 e 2016).
+Björn Dunkerbeck é o recordista de títulos mundiais, com 42, e foi campeão geral da PWA por 12 anos seguidos, de 1988 a 1999. Robby Naish ganhou o primeiro título mundial aos 13 anos, em 1976, chegou a 24 e foi o rosto do esporte antes dele. Antoine Albeau soma 25 em várias modalidades. Dorian van Rijsselberghe é bicampeão olímpico (2012 e 2016).
 
 Fontes:
 - [Surfer Today — Robby Naish](https://www.surfertoday.com/windsurfing/robby-naish-the-ultimate-windsurfer-and-water-sports-icon)
 - [Surfer Today — Antoine Albeau](https://www.surfertoday.com/windsurfing/antoine-albeau-retires-from-pwa-world-tour)
+- [Guinness World Records: mais títulos mundiais de windsurf](https://www.guinnessworldrecords.com/world-records/most-pwa-windsurfing-world-championship-titles)
+- [PWA: Björn Dunkerbeck](https://www.pwaworldtour.com/athletes/dunkerbeck-bjoern-esp-11/)
+- [Surf Magazin: campeões mundiais de 2026](https://www.surf-magazin.de/en/windsurfing/scene-and-events/wave-freestyle-foil-slalom-x-these-are-the-2026-world-champions/)
+- [Surf Magazin: Marcilio Browne](https://www.surf-magazin.de/en/windsurfing/scene-and-events/pwa-interview-shaping-the-champion-marcilio-browne-on-his-career-and-material-development/)
 
 ## Combate
 
@@ -2076,15 +2126,18 @@ Fontes:
 ### Caratê feminino
 Página: https://goat.biblioverse.org/#m/carate-feminino
 - GOAT: Sandra Sánchez (ES)
-- Lendas: Kiyou Shimizu (JP)
-- Estrelas: Alexandra Recchia (FR)
-- Outros grandes nomes: Feryal Abdelaziz (EG)
+- Lendas: Kiyou Shimizu (JP), Atsuko Wakai (JP), Yuki Mimura (JP)
+- Estrelas: Irina Zaretska (AZ), Miho Miyahara (JP), Grace Lau (HK), Maho Ono (JP)
+- Outros grandes nomes: Feryal Abdelaziz (EG), Alexandra Recchia (FR), Guusje van Mourik (NL), Rika Usami (JP), Jovana Preković (RS), Ivet Goranova (BG), Lucélia Ribeiro (BR), Valéria Kumizaki (BR)
+- Promessas: Atousa Golshadnejad (IR)
 - Checagem: média
 
 Sandra Sánchez foi a primeira campeã olímpica do kata (Tóquio 2020), bicampeã mundial e heptacampeã europeia seguida, além de recordista de medalhas na Premier League.
 
 Fontes:
 - [Wikipedia](https://en.wikipedia.org/wiki/Sandra_S%C3%A1nchez)
+- [Guinness World Records: mais títulos mundiais de kata feminino](https://www.guinnessworldrecords.com/world-records/63955-most-wins-of-the-wkf-world-karate-championships-kata-class-female)
+- [Wikipédia (EN): Caratê nos Jogos Asiáticos de 2026](https://en.wikipedia.org/wiki/Karate_at_the_2026_Asian_Games)
 
 ### Caratê masculino
 Página: https://goat.biblioverse.org/#m/carate-masculino
@@ -2209,26 +2262,35 @@ Fontes:
 ### Kickboxing feminino
 Página: https://goat.biblioverse.org/#m/kickboxing-feminino
 - GOAT: Anissa Meksen (FR)
-- Lendas: Tiffany van Soest (US), Denise Kielholtz (NL)
+- Lendas: Tiffany van Soest (US), Lucia Rijker (NL), Germaine de Randamie (NL)
+- Estrelas: Phetjeeja Lukjaoporongtom (TH), Jackie Buntan (US), Kana Morimoto (JP), Saho Yoshino (JP)
+- Outros grandes nomes: Denise Kielholtz (NL), Jorina Baars (NL), Janet Todd (US), Kathy Long (US), Rena Kubota (JP)
 - Checagem: média
 
-Anissa Meksen é considerada a melhor kickboxer peso por peso do planeta, com cartel de 103-5 e títulos no Glory, incluindo vitórias sobre Tiffany van Soest.
+Anissa Meksen foi duas vezes campeã supergalo do Glory e defendeu o cinturão contra Tiffany van Soest em 2019. Tem cartel de 104 vitórias e 7 derrotas. Em novembro de 2024, perdeu para Jackie Buntan a disputa do título peso-palha de kickboxing do ONE.
 
 Fontes:
 - [Glory Kickboxing](https://www.glorykickboxing.com/fighters/anissa-meksen)
 - [Wikipedia](https://en.wikipedia.org/wiki/Anissa_Meksen)
+- [Wikipédia (EN): Glory](https://en.wikipedia.org/wiki/Glory_(kickboxing))
+- [Combat Press: ranking de fevereiro de 2026](https://combatpress.com/2026/02/combat-press-kickboxing-rankings-february-2026/)
+- [Beyond Kickboxing: ranking de setembro de 2026](https://beyondkick.com/opinion/kickboxing-rankings-september-2026/)
 
 ### Kickboxing masculino
 Página: https://goat.biblioverse.org/#m/kickboxing-masculino
 - GOAT: Semmy Schilt (NL), Ernesto Hoost (NL)
 - Lendas: Peter Aerts (NL), Rico Verhoeven (NL), Giorgio Petrosyan (IT)
-- Estrelas: Andy Hug (CH), Remy Bonjasky (NL), Badr Hari (MA)
+- Estrelas: Alex Pereira (BR), Superbon Singha Mawynn (TH)
+- Outros grandes nomes: Andy Hug (CH), Remy Bonjasky (NL), Badr Hari (MA), Masato (JP), Rob Kaman (NL), Benny Urquidez (US), Don Wilson (US)
 - Checagem: média
 
-Semmy Schilt e Ernesto Hoost venceram quatro vezes o K-1 World Grand Prix cada um. Rico Verhoeven dominou a era Glory com mais de dez defesas de cinturão.
+Semmy Schilt e Ernesto Hoost venceram quatro vezes o K-1 World Grand Prix cada um, e Schilt é o único com três seguidos. Rico Verhoeven foi campeão peso-pesado do Glory por mais de 11 anos, com 13 defesas, e deixou o cinturão em novembro de 2025.
 
 Fontes:
 - [Lowkick MMA](https://www.lowkickmma.com/best-kickboxers-of-all-time-updated-2025/)
+- [Wikipédia (EN): Semmy Schilt](https://en.wikipedia.org/wiki/Semmy_Schilt)
+- [Wikipédia (EN): Ernesto Hoost](https://en.wikipedia.org/wiki/Ernesto_Hoost)
+- [Wikipédia (EN): Rico Verhoeven](https://en.wikipedia.org/wiki/Rico_Verhoeven)
 
 ### Luta Greco-Romana masculino
 Página: https://goat.biblioverse.org/#m/luta-greco-romana-masculino
@@ -2344,15 +2406,17 @@ Fontes:
 ### Muay Thai masculino
 Página: https://goat.biblioverse.org/#m/muay-thai-masculino
 - GOAT: Samart Payakaroon (TH)
-- Lendas: Buakaw Banchamek (TH), Saenchai (TH)
-- Estrelas: Dieselnoi Chor Thanasukarn (TH), Karuhat Sor Supawan (TH), Namkabuan Nongkeepahuyuth (TH)
-- Outros grandes nomes: Yodsanklai Fairtex (TH), Rodtang Jitmuangnon (TH)
+- Lendas: Buakaw Banchamek (TH), Saenchai (TH), Dieselnoi Chor Thanasukarn (TH), Apidej Sit-Hirun (TH)
+- Estrelas: Rodtang Jitmuangnon (TH), Superlek Kiatmuu9 (TH), Nong-O Hama (TH)
+- Outros grandes nomes: Yodsanklai Fairtex (TH), Karuhat Sor Supawan (TH), Namkabuan Nongkeepahuyuth (TH), Somrak Kamsing (TH), Ramon Dekkers (NL)
 - Checagem: média
 
-Samart Payakaroon é continuamente apontado como o maior lutador da história da “arte das oito armas” e ainda foi campeão mundial de boxe.
+Samart Payakaroon foi campeão do Lumpinee em quatro categorias e lutador do ano em 1981 e 1988. Também foi campeão mundial de boxe pelo WBC, em 1986, no peso supergalo. Dieselnoi, que o venceu em 1982, abandonou a carreira por falta de desafiantes.
 
 Fontes:
 - [Fighters Vault](https://fightersvault.com/best-muay-thai-fighters/)
+- [Wikipédia (EN): Samart Payakaroon](https://en.wikipedia.org/wiki/Samart_Payakaroon)
+- [Rajadamnern: maiores lutadores de muay thai](https://rajadamnern.com/blog/best-muay-thai-fighters/)
 
 ### Sumô masculino
 Página: https://goat.biblioverse.org/#m/sumo-masculino
@@ -2541,15 +2605,18 @@ Fontes:
 ### Strongman feminino
 Página: https://goat.biblioverse.org/#m/strongman-feminino
 - GOAT: Aneta Florczyk (PL)
-- Lendas: Donna Moore (GB)
-- Estrelas: Rebecca Roberts (GB), Jill Mills (US)
-- Outros grandes nomes: Olga Liashchuk (UA), Kati Luoto (FI), Nina Geria (UA), Heini Koivuniemi (FI), Anna Rosen (SE)
+- Lendas: Donna Moore (GB), Olga Liashchuk (UA)
+- Estrelas: Rebecca Roberts (GB), Andrea Thompson (GB), Sarah Rainbow (AU), Inez Carrasquillo (US)
+- Outros grandes nomes: Kati Luoto (FI), Nina Geria (UA), Heini Koivuniemi (FI), Anna Rosen (SE), Jill Mills (US), Kristin Rhodes (US)
 - Checagem: alta
 
-Aneta Florczyk é considerada a maior no esporte de strongwoman, sendo uma das competidoras mais vitoriosas de todos os tempos. Ela conquistou o título de World’s Strongest Woman quatro vezes, um recorde que a coloca como a melhor em sua modalidade.
+Aneta Florczyk é a única mulher com quatro títulos do World's Strongest Woman (2003, 2005, 2006 e 2008). Donna Moore (2016, 2017 e 2019) e Rebecca Roberts (2021, 2023 e 2024) têm três cada. A australiana Sarah Rainbow venceu a edição de 2026.
 
 Fontes:
 - [Wikipédia (EN): World's Strongest Woman](https://en.wikipedia.org/wiki/World%27s_Strongest_Woman)
+- [FitnessVolt: resultados do World's Strongest Woman 2026](https://fitnessvolt.com/2026-worlds-strongest-woman-results/)
+- [Generation Iron: resultados do World's Strongest Woman 2025](https://generationiron.com/2025-worlds-strongest-woman-full-results/)
+- [FitnessVolt: resultados do World's Strongest Woman 2025](https://fitnessvolt.com/2025-worlds-strongest-woman-results/)
 
 ### Strongman masculino
 Página: https://goat.biblioverse.org/#m/strongman-masculino
@@ -2584,14 +2651,17 @@ Fontes:
 Página: https://goat.biblioverse.org/#m/crossfit-masculino
 - GOAT: Mat Fraser (US)
 - Lendas: Rich Froning (US)
-- Estrelas: Justin Medeiros (US), Jeffrey Adler (CA), Ben Smith (US), Jayson Hopper (US)
-- Outros grandes nomes: Brent Fikowski (CA)
+- Estrelas: Justin Medeiros (US), Jeffrey Adler (CA), Jayson Hopper (US), James Sprague (US)
+- Outros grandes nomes: Brent Fikowski (CA), Ben Smith (US), Patrick Vellner (CA), Jason Khalipa (US), Mikko Salo (FI), James FitzGerald (CA)
 - Checagem: média
 
-Mat Fraser foi o primeiro pentacampeão dos CrossFit Games (2016–2020), com as maiores margens de vitória da história. Rich Froning venceu quatro vezes seguidas. Jayson Hopper foi o campeão de 2025.
+Mat Fraser foi o primeiro pentacampeão dos CrossFit Games (2016 a 2020) e tem a maior margem de vitória, 545 pontos em 2020. Rich Froning venceu quatro vezes seguidas (2011 a 2014) e depois ganhou seis títulos por equipe. James Sprague foi campeão em 2024 e 2026, e Jayson Hopper, em 2025.
 
 Fontes:
 - [Morning Chalk Up](https://morningchalkup.com/2022/08/07/is-tia-clair-toomey-the-greatest-crossfit-athlete-of-all-time/)
+- [Wikipédia (EN): CrossFit Games](https://en.wikipedia.org/wiki/CrossFit_Games)
+- [Wikipédia (EN): Mat Fraser](https://en.wikipedia.org/wiki/Mat_Fraser_(athlete))
+- [Morning Chalk Up: campeões dos CrossFit Games de 2026](https://morningchalkup.com/2026/07/26/aimee-cringle-james-sprague-crowned-20th-crossfit-games-champions/)
 
 ### Hyrox feminino
 Página: https://goat.biblioverse.org/#m/hyrox-feminino
@@ -2625,28 +2695,34 @@ Fontes:
 ### Orientação feminino
 Página: https://goat.biblioverse.org/#m/orientacao-feminino
 - GOAT: Simone Niggli-Luder (CH), Tove Alexandersson (SE)
-- Lendas: Maja Alm (DK)
+- Lendas: Maja Alm (DK), Minna Kauppi (FI), Annichen Kringstad (SE)
+- Estrelas: Simona Aebersold (CH), Natalia Gemperle (RU/CH)
+- Outros grandes nomes: Marita Skogum (SE), Judith Wyder (CH), Hanne Staff (NO), Helena Bergman (SE)
 - Checagem: média
 
-Simone Niggli-Luder e Tove Alexandersson dividem o recorde de 23 ouros em Mundiais de orientação. Alexandersson venceu as cinco provas do Mundial de 2021 e também é campeã mundial de esqui-orientação e corrida de montanha.
+Simone Niggli-Luder e Tove Alexandersson dividem o recorde de 23 ouros em Mundiais de orientação. Alexandersson venceu as cinco provas do Mundial de 2021 e soma 36 medalhas, contra 31 de Niggli-Luder. Também foi campeã mundial de esqui-orientação, skyrunning, trail e esqui de montanha.
 
 Fontes:
 - [Wikipédia (EN): Mundial de Orientação](https://en.wikipedia.org/wiki/World_Orienteering_Championships)
 - [IOF — 22º ouro de Alexandersson](https://orienteering.sport/woc-middle-first-gold-for-langedal-breivik-22nd-for-alexandersson)
 - [Guinness World Records](https://www.guinnessworldrecords.com/world-records/716868-most-consecutive-gold-medals-at-the-world-orienteering-championships)
+- [Wikipédia (EN): Tove Alexandersson](https://en.wikipedia.org/wiki/Tove_Alexandersson)
+- [IOF: Fosser e Aebersold vencem o sprint do Mundial de 2026](https://orienteering.sport/?p=84581)
 
 ### Orientação masculino
 Página: https://goat.biblioverse.org/#m/orientacao-masculino
 - GOAT: Thierry Gueorgiou (FR)
-- Lendas: Daniel Hubmann (CH), Matthias Kyburz (CH)
-- Estrelas: Øyvin Thon (NO)
-- Promessas: Kasper Harlem Fosser (NO)
+- Lendas: Daniel Hubmann (CH), Matthias Kyburz (CH), Olav Lundanes (NO)
+- Estrelas: Kasper Harlem Fosser (NO), Gustav Bergman (SE), Emil Svensk (SE)
+- Outros grandes nomes: Øyvin Thon (NO), Andrey Khramov (RU), Petter Thoresen (NO), Åge Hadler (NO), Jörgen Mårtensson (SE), Valentin Novikov (RU)
 - Checagem: média
 
-Thierry Gueorgiou tem 14 ouros em Mundiais de orientação, recorde masculino, e é admirado como o mais completo orientista da história.
+Thierry Gueorgiou tem 14 ouros em Mundiais de orientação, recorde masculino, conquistados entre 2003 e 2017. Olav Lundanes tem dez. Daniel Hubmann tem nove, além do recorde masculino de medalhas, 29. Kasper Harlem Fosser venceu o sprint do Mundial de 2026.
 
 Fontes:
 - [Wikipédia (EN): Mundial de Orientação](https://en.wikipedia.org/wiki/World_Orienteering_Championships)
+- [Wikipédia (EN): Thierry Gueorgiou](https://en.wikipedia.org/wiki/Thierry_Gueorgiou)
+- [IOF: Fosser e Aebersold vencem o sprint do Mundial de 2026](https://orienteering.sport/?p=84581)
 
 ### Pentatlo Moderno feminino
 Página: https://goat.biblioverse.org/#m/pentatlo-moderno-feminino
@@ -2871,16 +2947,19 @@ Fontes:
 ### Pebolim
 Página: https://goat.biblioverse.org/#m/pebolim
 - GOAT: Frédéric Collignon (BE)
-- Lendas: Todd Loffredo (US)
-- Estrelas: Tony Spredeman (US)
+- Lendas: Todd Loffredo (US), Cindy Head (US)
+- Estrelas: Tony Spredeman (US), Ryan Moore (US), My Linh Tran (DE), Marina Tabakovic (AT)
+- Outros grandes nomes: Billy Pappas (US), Johnny Horton (US), Yannick Correia (LU), Kevin Hundstorfer (AT), Verena Rohrer (AT)
 - Checagem: média
 
-Frédéric Collignon tem mais títulos mundiais em mais mesas do que qualquer outro jogador: venceu sete vezes o Mundial multimesas da ITSF e cinco vezes o Mundial na mesa Tornado entre 1997 e 2012, e foi o único europeu a dominar também nos EUA. O próprio Collignon aponta seu parceiro de duplas, Todd Loffredo, como o maior de todos. Tony Spredeman é um dos principais nomes da era atual.
+Frédéric Collignon foi o jogador dominante entre 1997 e 2012: venceu o Mundial multimesas da ITSF e o Mundial da mesa Tornado várias vezes, em simples e em duplas. Ele próprio aponta o parceiro Todd Loffredo como o maior de todos. Entre as mulheres, Cindy Head marcou época na mesa Tornado. Tony Spredeman tem dez títulos mundiais de simples, o último em 2026.
 
 Fontes:
 - [Wikipédia (EN): Frédéric Collignon](https://en.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Collignon)
 - [Wikipédia (EN): campeões mundiais de pebolim](https://en.wikipedia.org/wiki/List_of_world_table_football_champions)
 - [Wikipédia (EN): Tony Spredeman](https://en.wikipedia.org/wiki/Tony_Spredeman)
+- [Wikipédia (EN): Billy Pappas](https://en.wikipedia.org/wiki/Billy_Pappas)
+- [Wikipédia (EN): Todd Loffredo](https://en.wikipedia.org/wiki/Todd_Loffredo)
 
 ### Sinuca (Snooker) feminino
 Página: https://goat.biblioverse.org/#m/sinuca-snooker-feminino
@@ -2919,14 +2998,20 @@ Fontes:
 ### Tiro com Arco feminino
 Página: https://goat.biblioverse.org/#m/tiro-com-arco-feminino
 - GOAT: Kim Soo-nyung (KR)
-- Estrelas: An San (KR), Lim Si-hyeon (KR)
+- Lendas: Park Sung-hyun (KR), Ki Bo-bae (KR)
+- Estrelas: An San (KR), Lim Si-hyeon (KR), Kang Chae-young (KR), Sara López (CO)
+- Outros grandes nomes: Yun Mi-jin (KR), Kim Jin-ho (KR), Seo Hyang-soon (KR), Doreen Wilber (US), Natalya Butuzova (RU)
 - Checagem: média
 
-Kim Soo-nyung conquistou quatro ouros olímpicos e vários títulos mundiais, liderando a hegemonia sul-coreana no tiro com arco. Em Paris 2024, Lim Si-hyeon ganhou os três ouros possíveis (individual, equipe e misto), e a Coreia do Sul venceu as cinco provas da modalidade.
+Kim Soo-nyung tem quatro ouros, uma prata e um bronze olímpicos e foi campeã mundial em 1989 e 1991. A World Archery a colocou em primeiro lugar entre os arqueiros olímpicos. An San, em Tóquio 2020, e Lim Si-hyeon, em Paris 2024, ganharam três ouros em uma só edição.
 
 Fontes:
 - [Korea Times — Kim Woo-jin e Lim Si-hyeon](https://www.koreatimes.co.kr/www/sports/2024/08/600_379871.html)
 - [NBC Olympics — arco em Paris 2024](https://nbcolympics.com/news/olympic-archery-paris-2024-biggest-stories-replays-medal-results-top-athletes-highlights)
+- [World Archery: os melhores arqueiros olímpicos, nº 1 Kim Soo-nyung](https://www.worldarchery.sport/news/142020/)
+- [Wikipédia (EN): Kim Soo-nyung](https://en.wikipedia.org/wiki/Kim_Soo-nyung)
+- [Wikipédia (EN): Ki Bo-bae](https://en.wikipedia.org/wiki/Ki_Bo-bae)
+- [Wikipédia (EN): Sara López](https://en.wikipedia.org/wiki/Sara_L%C3%B3pez)
 
 ### Tiro com Arco masculino
 Página: https://goat.biblioverse.org/#m/tiro-com-arco-masculino
@@ -2945,15 +3030,19 @@ Fontes:
 ### Tiro Esportivo feminino
 Página: https://goat.biblioverse.org/#m/tiro-esportivo-feminino
 - GOAT: Kim Rhode (US)
-- Lendas: Renata Mauer (PL)
-- Estrelas: Guo Wenjun (CN), Maria Grozdeva (BG)
-- Outros grandes nomes: Diana Bacosi (IT), Zhang Shan (CN)
+- Lendas: Renata Mauer (PL), Jasna Šekarić (RS), Marina Logvinenko (RU)
+- Estrelas: Vitalina Batsarashkina (RU), Yang Ji-in (KR)
+- Outros grandes nomes: Diana Bacosi (IT), Zhang Shan (CN), Guo Wenjun (CN), Maria Grozdeva (BG), Nino Salukvadze (GE), Margaret Murdock (US), Zuzana Rehák-Štefečeková (SK)
 - Checagem: alta
 
-Kim Rhode é uma das atletas mais consistentes da história olímpica. Ela se destacou na modalidade de tiro ao prato, competindo em skeet e fossa olímpica. Rhode fez história ao se tornar a primeira atleta dos EUA a conquistar medalhas em seis Olimpíadas consecutivas (de 1996 a 2016), incluindo três ouros, uma prata e dois bronzes.
+Kim Rhode ganhou medalha individual em seis Olimpíadas seguidas, de 1996 a 2016, feito único nos Jogos de Verão. Foram três ouros (fossa double em 1996 e 2004, skeet em 2012), uma prata e dois bronzes.
 
 Fontes:
 - [Wikipédia (EN): List of Olympic medalists in shooting](https://en.wikipedia.org/wiki/List_of_Olympic_medalists_in_shooting)
+- [Olympedia: Kim Rhode](https://www.olympedia.org/athletes/44586)
+- [Team USA: Kim Rhode](https://teamusa.com/profiles/kim-rhode)
+- [Korea JoongAng Daily: Yang Ji-in defende o título mundial em 2026](https://www.koreajoongangdaily.com/sports/shooter-yang-jiin-defends-title-with-world-record-atnbsp2026-issf-championship/12969426)
+- [Wikipédia (EN): Jasna Šekarić](https://en.wikipedia.org/wiki/Jasna_%C5%A0ekari%C4%87)
 
 ### Tiro Esportivo masculino
 Página: https://goat.biblioverse.org/#m/tiro-esportivo-masculino
@@ -3071,15 +3160,21 @@ Fontes:
 
 ### Nado Artístico masculino
 Página: https://goat.biblioverse.org/#m/nado-artistico-masculino
-- GOAT: Bill May (US)
-- Lendas: Giorgio Minisini (IT), Aleksandr Maltsev (RU)
-- Estrelas: Dennis González (ES)
+- GOAT: Aleksandr Maltsev (RU)
+- Lendas: Giorgio Minisini (IT), Bill May (US)
+- Estrelas: Dennis González (ES), Shi Haoyu (CN), Yotaro Sato (JP), Eduard Kim (KZ), Fernando Díaz del Río (ES), Ranjuo Tomblin (GB)
+- Outros grandes nomes: Pau Ribes (ES)
+- Promessas: Filippo Pelati (IT), Guo Muye (CN)
 - Checagem: média
 
-Bill May é o pioneiro masculino do nado artístico e foi campeão mundial nos duetos mistos, abrindo caminho para a inclusão dos homens no esporte. Giorgio Minisini foi campeão mundial do solo em 2024 antes de se aposentar, e Aleksandr Maltsev venceu os dois solos no Mundial de 2025.
+O russo Aleksandr Maltsev é o homem mais premiado do nado artístico: sete ouros mundiais entre 2015 e 2025, incluindo os dois solos de 2025, e seis títulos europeus no dueto misto. O americano Bill May foi o primeiro homem campeão mundial, no dueto misto técnico de 2015, e abriu caminho para os homens no esporte. O italiano Giorgio Minisini tem quatro títulos mundiais, o último no solo livre de 2024.
 
 Fontes:
 - [World Aquatics — Maltsev vence o solo livre](https://www.worldaquatics.com/news/4319239/aleksandr-maltsev-wins-mens-solo-free)
+- [World Aquatics: entrevista com Bill May](https://www.worldaquatics.com/news/2651001/one-on-one-with-the-og-of-artistic-swimming-bill-may)
+- [World Aquatics: Maltsev, atleta do ano de 2025](https://www.worldaquatics.com/news/4417528/tio-casas-and-maltsev-named-2025-world-aquatics-artistic-swimming-athletes-of-the-year)
+- [Wikipédia (EN): Aleksandr Maltsev](https://en.wikipedia.org/wiki/Aleksandr_Maltsev_(synchronised_swimmer))
+- [Wikipédia (EN): Giorgio Minisini](https://en.wikipedia.org/wiki/Giorgio_Minisini)
 
 ### Parkour
 Página: https://goat.biblioverse.org/#m/parkour
@@ -3102,28 +3197,36 @@ Fontes:
 ### Saltos Ornamentais feminino
 Página: https://goat.biblioverse.org/#m/saltos-ornamentais-feminino
 - GOAT: Fu Mingxia (CN)
-- Lendas: Guo Jingjing (CN), Ingrid Krämer (DE), Pat McCormick (US), Quan Hongchan (CN)
-- Estrelas: Chen Ruolin (CN), Laura Wilkinson (US), Chen Yiwen (CN)
-- Outros grandes nomes: Zhou Jihong (CN), Lesley Bush (US)
+- Lendas: Guo Jingjing (CN), Ingrid Krämer (DE), Pat McCormick (US), Quan Hongchan (CN), Chen Ruolin (CN), Wu Minxia (CN), Shi Tingmao (CN), Gao Min (CN)
+- Estrelas: Chen Yiwen (CN), Chen Yuxi (CN)
+- Outros grandes nomes: Zhou Jihong (CN), Lesley Bush (US), Laura Wilkinson (US)
 - Checagem: média
 
-Fu Mingxia conquistou quatro ouros olímpicos e foi campeã mundial ainda adolescente, dominando trampolim e plataforma. Quan Hongchan, campeã da plataforma em Tóquio 2020 e Paris 2024, já soma três ouros olímpicos, e Chen Yiwen ganhou dois em Paris.
+Fu Mingxia conquistou quatro ouros olímpicos entre 1992 e 2000, no trampolim e na plataforma, e foi campeã mundial aos 12 anos. O recorde de ouros é de Wu Minxia e Chen Ruolin, com cinco cada, contando as provas sincronizadas. Quan Hongchan já soma três e Chen Yiwen, dois.
 
 Fontes:
 - [NBC Olympics — China vence todos os saltos em Paris](https://www.nbcolympics.com/news/olympic-diving-paris-2024-china-sweeps-golds-plus-biggest-stories-replays-medal-results-and)
+- [Guinness World Records: mais ouros olímpicos nos saltos (feminino)](https://www.guinnessworldrecords.com/world-records/439134-most-gold-medals-won-at-the-olympics-for-diving-female)
+- [Olympedia: saltos ornamentais](https://www.olympedia.org/sports/DIV)
+- [Wikipédia (EN): Wu Minxia](https://en.wikipedia.org/wiki/Wu_Minxia)
+- [Wikipédia (EN): Fu Mingxia](https://en.wikipedia.org/wiki/Fu_Mingxia)
 
 ### Saltos Ornamentais masculino
 Página: https://goat.biblioverse.org/#m/saltos-ornamentais-masculino
 - GOAT: Greg Louganis (US)
-- Lendas: Dmitry Sautin (RU), Chen Aisen (CN), Cao Yuan (CN)
-- Estrelas: Tian Liang (CN), Matthew Mitcham (AU)
-- Outros grandes nomes: Tom Daley (GB)
+- Lendas: Dmitry Sautin (RU), Chen Aisen (CN), Cao Yuan (CN), Klaus Dibiasi (IT)
+- Estrelas: Xie Siyi (CN), Wang Zongyuan (CN)
+- Outros grandes nomes: Tom Daley (GB), Tian Liang (CN), Matthew Mitcham (AU), Xiong Ni (CN), Sammy Lee (US)
 - Checagem: média
 
-Greg Louganis foi bicampeão olímpico no trampolim e na plataforma (1984 e 1988), feito considerado o auge da modalidade. Cao Yuan conquistou quatro ouros olímpicos em três provas diferentes, o último em Paris 2024, quando a China venceu as oito provas de saltos — algo inédito.
+Greg Louganis é o único homem que venceu trampolim e plataforma em duas Olimpíadas seguidas (1984 e 1988). Cao Yuan igualou os quatro ouros dele, em três provas diferentes, entre 2012 e 2024. Em Paris 2024 a China venceu as oito provas de saltos.
 
 Fontes:
 - [NBC Olympics — China vence todos os saltos em Paris](https://www.nbcolympics.com/news/olympic-diving-paris-2024-china-sweeps-golds-plus-biggest-stories-replays-medal-results-and)
+- [International Swimming Hall of Fame: Greg Louganis](https://ishof.org/?p=7597)
+- [Olympedia: saltos ornamentais](https://www.olympedia.org/sports/DIV)
+- [Wikipédia (EN): Cao Yuan](https://en.wikipedia.org/wiki/Cao_Yuan)
+- [Wikipédia (EN): Klaus Dibiasi](https://en.wikipedia.org/wiki/Klaus_Dibiasi)
 
 ### Trampolim feminino
 Página: https://goat.biblioverse.org/#m/trampolim-feminino
@@ -3142,13 +3245,18 @@ Fontes:
 Página: https://goat.biblioverse.org/#m/trampolim-masculino
 - GOAT: Dong Dong (CN), Ivan Litvinovich (BY)
 - Lendas: Alexander Moskalenko (RU)
-- Estrelas: Yuri Nikitin (UA)
+- Estrelas: Wang Zisai (CN), Yan Langyu (CN)
+- Outros grandes nomes: Yuri Nikitin (UA), Uladzislau Hancharou (BY), Lu Chunlong (CN), Henrik Stehlik (DE), David Jacobs (US)
 - Checagem: média
 
-Dong Dong conquistou quatro medalhas olímpicas seguidas (ouro em 2012) e vários títulos mundiais, sendo o trampolinista mais regular da história. Ivan Litvinovich é o único homem bicampeão olímpico do trampolim (2020 e 2024).
+Dong Dong tem quatro medalhas olímpicas seguidas (2008 a 2020), com o ouro de 2012, e três títulos mundiais individuais. Ivan Litvinovich é o único homem bicampeão olímpico do trampolim (2020 e 2024) e venceu o Mundial individual em 2026. Alexander Moskalenko foi o primeiro campeão olímpico, em 2000, e tem cinco títulos mundiais individuais.
 
 Fontes:
 - [NBC Olympics — trampolim em Paris 2024](https://nbcolympics.com/post/297441)
+- [Wikipédia (EN): 2026 Trampoline Gymnastics World Championships](https://en.wikipedia.org/wiki/2026_Trampoline_Gymnastics_World_Championships)
+- [USA Gymnastics: Mundial de 2025](https://usagym.org/padilla-earns-first-mens-trampoline-silver-in-51-years-to-conclude-2025-tt-world-championships/)
+- [CGTN: finais por equipe do Mundial de 2026](https://news.cgtn.com/news/2026-11-08/China-retains-women-s-trampoline-team-world-title-in-Nanjing-1RTHJuAjm48/p.html)
+- [Wikipédia (EN): Alexander Moskalenko](https://en.wikipedia.org/wiki/Alexander_Moskalenko)
 
 ## Motor
 
@@ -3156,14 +3264,16 @@ Fontes:
 Página: https://goat.biblioverse.org/#m/drag-racing
 - GOAT: John Force (US)
 - Lendas: Don Garlits (US), Shirley Muldowney (US)
-- Estrelas: Tony Schumacher (US), Bob Glidden (US)
-- Outros grandes nomes: Brittany Force (US)
+- Estrelas: Tony Schumacher (US), Greg Anderson (US), Erica Enders (US), Antron Brown (US), Steve Torrence (US), Matt Smith (US), Doug Kalitta (US), Gaige Herrera (US)
+- Outros grandes nomes: Brittany Force (US), Bob Glidden (US), Don Prudhomme (US), Kenny Bernstein (US), Warren Johnson (US), Joe Amato (US), Angelle Sampey (US), Andrew Hines (US)
 - Checagem: média
 
 John Force, chamado pela própria NHRA de GOAT, tem os recordes de 16 títulos e 157 vitórias; aposentou-se como piloto em 2025.
 
 Fontes:
 - [NHRA](https://nhra.com/news/2025/salute-john-force-nhra-s-goat)
+- [Wikipédia (EN): John Force](https://en.wikipedia.org/wiki/John_Force)
+- [Wikipédia (EN): campeões da NHRA](https://en.wikipedia.org/wiki/NHRA_Mission_Foods_Drag_Racing_Series)
 
 ### Drift
 Página: https://goat.biblioverse.org/#m/drift
@@ -3185,14 +3295,16 @@ Fontes:
 Página: https://goat.biblioverse.org/#m/endurance-le-mans
 - GOAT: Tom Kristensen (DK)
 - Lendas: Jacky Ickx (BE), Derek Bell (GB)
-- Estrelas: Allan McNish (GB), André Lotterer (DE), Emanuele Pirro (IT)
-- Outros grandes nomes: Henri Pescarolo (FR), Sébastien Buemi (CH)
+- Estrelas: André Lotterer (DE), Sébastien Buemi (CH), Brendon Hartley (NZ), Kamui Kobayashi (JP)
+- Outros grandes nomes: Henri Pescarolo (FR), Allan McNish (GB), Emanuele Pirro (IT), Frank Biela (DE), Olivier Gendebien (BE), Yannick Dalmas (FR), Hurley Haywood (US)
 - Checagem: média
 
 Tom Kristensen, o “Mr. Le Mans”, venceu as 24 Horas de Le Mans nove vezes, seis delas consecutivas (2000–2005).
 
 Fontes:
 - [Wikipedia](https://www.wikipedia.com/wiki/Tom_Kristensen)
+- [Wikipédia (EN): vencedores das 24 Horas de Le Mans](https://en.wikipedia.org/wiki/List_of_24_Hours_of_Le_Mans_winners)
+- [Guinness World Records: mais vitórias em Le Mans](https://www.guinnessworldrecords.com/world-records/69193-most-wins-of-the-le-mans-24-hours-individual)
 
 ### Fórmula 1
 Página: https://goat.biblioverse.org/#m/formula-1
@@ -3349,7 +3461,9 @@ Fontes:
 ### Speedway
 Página: https://goat.biblioverse.org/#m/speedway
 - GOAT: Ivan Mauger (NZ), Tony Rickardsson (SE), Bartosz Zmarzlik (PL)
-- Outros grandes nomes: Robert Lambert (GB)
+- Lendas: Ove Fundin (SE), Hans Nielsen (DK), Barry Briggs (NZ)
+- Estrelas: Robert Lambert (GB), Brady Kurtz (AU)
+- Outros grandes nomes: Greg Hancock (US), Ole Olsen (DK), Erik Gundersen (DK), Jason Crump (AU), Nicki Pedersen (DK), Tai Woffinden (GB)
 - Checagem: média
 
 Ivan Mauger, Tony Rickardsson e Bartosz Zmarzlik dividem o recorde de seis títulos mundiais do speedway, a corrida de motos sem freio em pista oval de terra. Mauger é tradicionalmente apontado como o maior da história; Zmarzlik chegou ao sexto título em 2025 e quase o sétimo em 2026, quando o britânico Robert Lambert foi campeão pela primeira vez.
@@ -3358,6 +3472,7 @@ Fontes:
 - [Wikipédia (EN): Ivan Mauger](https://en.wikipedia.org/wiki/Ivan_Mauger)
 - [Wikipédia (EN): Bartosz Zmarzlik](https://en.wikipedia.org/wiki/Bartosz_Zmarzlik)
 - [Wikipédia (EN): Speedway Grand Prix 2026](https://en.wikipedia.org/wiki/2026_Speedway_Grand_Prix)
+- [Wikipédia (EN): Campeonato Mundial de Speedway](https://en.wikipedia.org/wiki/Speedway_World_Championship)
 
 ### Superbike
 Página: https://goat.biblioverse.org/#m/superbike
@@ -3377,8 +3492,9 @@ Fontes:
 ### TT da Ilha de Man
 Página: https://goat.biblioverse.org/#m/tt-da-ilha-de-man
 - GOAT: Michael Dunlop (GB)
-- Lendas: Joey Dunlop (GB)
-- Estrelas: John McGuinness (GB)
+- Lendas: Joey Dunlop (GB), Mike Hailwood (GB)
+- Estrelas: Peter Hickman (GB), Dean Harrison (GB)
+- Outros grandes nomes: John McGuinness (GB), Dave Molyneux (GB), Ian Hutchinson (GB), Ben Birchall (GB), Tom Birchall (GB), Steve Hislop (GB), Phillip McCallen (GB), Giacomo Agostini (IT), Stanley Woods (IE)
 - Checagem: média
 
 Michael Dunlop tem o recorde de 36 vitórias no TT da Ilha de Man, a corrida de motos em estradas públicas mais famosa e perigosa do mundo, e venceu as dez últimas provas da Supersport até 2026. Ele superou as 26 vitórias de seu tio, Joey Dunlop, a lenda histórica da prova.
@@ -3386,6 +3502,7 @@ Michael Dunlop tem o recorde de 36 vitórias no TT da Ilha de Man, a corrida de 
 Fontes:
 - [Wikipédia (EN): Michael Dunlop](https://en.wikipedia.org/wiki/Michael_Dunlop)
 - [News Letter — Dunlop chega a 36 vitórias](https://www.newsletter.co.uk/sport/motorcycling/tt-2026-the-career-has-been-good-around-here-michael-dunlop-reflects-on-latest-success-after-extending-record-tally-to-36-victories-8663807)
+- [Wikipédia (EN): TT da Ilha de Man](https://en.wikipedia.org/wiki/Isle_of_Man_TT)
 
 ## Radicais & ciclismo
 
@@ -3393,14 +3510,16 @@ Fontes:
 Página: https://goat.biblioverse.org/#m/bike-trial-feminino
 - GOAT: Karin Moor (CH)
 - Lendas: Nina Reichenbach (DE)
-- Estrelas: Gemma Abant (ES), Tatiana Janíčková (SK), Janine Jungfels (AU), Vera Barón (ES)
+- Estrelas: Gemma Abant (ES), Tatiana Janíčková (SK), Janine Jungfels (AU), Vera Barón (ES), Alba Riera (ES)
 - Outros grandes nomes: Ann-Christin Bettenhausen (DE), Manon Basseville (FR), Floriane Combé (FR), Mireia Abant (ES), Julie Pesenti (FR)
 - Checagem: alta
 
-Karin Moor é considerada a melhor atleta de Bike Trial no mundo. Ela conquistou 11 medalhas nos Campeonatos Mundiais na modalidade e e 6 medalhas nos Campeonatos Europeus.
+Karin Moor tem nove títulos mundiais de trial (2001 a 2007, 2009 e 2011), recorde feminino, e mais duas pratas. Nina Reichenbach soma seis. A espanhola Alba Riera venceu os Mundiais de 2024 e 2025.
 
 Fontes:
 - [Wikipédia (EN): UCI Trials World Championships – Women's trials](https://en.wikipedia.org/wiki/UCI_Trials_World_Championships_%E2%80%93_Women%27s_trials)
+- [UCI: Riera campeã mundial em Abu Dhabi, 2024](https://uci.org/article/riera-montalvo-and-carthy-crowned-uci-world-champions-in-trials-in-abu-dhabi/2Rs5URxYb0zJLsVeI97JXi)
+- [UCI: Riera vence a Copa do Mundo de 2026](https://www.uci.org/article/uci-trials-world-cup-riera-montalvo-and-rolls-win-final-round-to-secure-2026-titles/3lcREej5wLB7mVrEVTBJ65)
 
 ### Bike Trial masculino
 Página: https://goat.biblioverse.org/#m/bike-trial-masculino
@@ -3543,15 +3662,19 @@ Fontes:
 ### Escalada feminino
 Página: https://goat.biblioverse.org/#m/escalada-feminino
 - GOAT: Janja Garnbret (SI)
-- Lendas: Lynn Hill (US), Angela Eiter (AT)
-- Estrelas: Ashima Shiraishi (US), Miho Nonaka (JP)
-- Outros grandes nomes: Shauna Coxsey (GB), Margo Hayes (US)
+- Lendas: Lynn Hill (US), Angela Eiter (AT), Kim Ja-in (KR), Aleksandra Mirosław (PL)
+- Estrelas: Miho Nonaka (JP), Natalia Grossman (US), Brooke Raboutou (US)
+- Outros grandes nomes: Shauna Coxsey (GB), Margo Hayes (US), Ashima Shiraishi (US), Akiyo Noguchi (JP), Anna Stöhr (AT), Muriel Sarkany (BE), Sandrine Levet (FR)
 - Checagem: média
 
-Janja Garnbret é bicampeã olímpica (2020 e 2024) e a atleta mais vitoriosa da história da Copa do Mundo de escalada.
+Janja Garnbret é bicampeã olímpica (2020 e 2024), tem dez títulos mundiais, dois deles em Seul 2025, e mais de 50 vitórias em etapas da Copa do Mundo, o recorde da escalada.
 
 Fontes:
 - [Wikipédia (EN): Janja Garnbret](https://en.wikipedia.org/wiki/Janja_Garnbret)
+- [World Climbing: Garnbret chega ao décimo título mundial](https://www.ifsc-climbing.org/events/ifsc-climbing-world-championships-seoul-2025/news/garnbret-adds-boulder-gold-to-ever-growing-number-of-world-titles)
+- [World Climbing: Lee e Garnbret campeões de lead em Seul](https://www.worldclimbing.com/news/lee-and-garnbret-take-lead-world-titles)
+- [Wikipédia (EN): Aleksandra Mirosław](https://en.wikipedia.org/wiki/Aleksandra_Miros%C5%82aw)
+- [Wikipédia (EN): Jain Kim](https://en.wikipedia.org/wiki/Jain_Kim)
 
 ### Escalada masculino
 Página: https://goat.biblioverse.org/#m/escalada-masculino
@@ -3569,16 +3692,20 @@ Fontes:
 
 ### Mountain Bike feminino
 Página: https://goat.biblioverse.org/#m/mountain-bike-feminino
-- GOAT: Gunn-Rita Dahle Flesjå (NO)
-- Lendas: Pauline Ferrand-Prévot (FR)
-- Estrelas: Jolanda Neff (CH), Rachel Atherton (GB), Anne-Caroline Chausson (FR)
-- Outros grandes nomes: Loana Lecomte (FR)
+- GOAT: Gunn-Rita Dahle Flesjå (NO), Anne-Caroline Chausson (FR)
+- Lendas: Pauline Ferrand-Prévot (FR), Valentina Höll (AT), Paola Pezzo (IT)
+- Estrelas: Jolanda Neff (CH), Rachel Atherton (GB), Jenny Rissveds (SE), Sina Frei (CH), Puck Pieterse (NL)
+- Outros grandes nomes: Loana Lecomte (FR), Sabine Spitz (DE), Julie Bresset (FR), Annika Langvad (DK)
 - Checagem: média
 
-Gunn-Rita Dahle Flesjå é a maior campeã mundial do cross-country feminino, com quatro títulos no XCO e seis na maratona. Pauline Ferrand-Prévot é campeã olímpica (2024) e mundial em várias modalidades.
+Gunn-Rita Dahle Flesjå foi campeã olímpica em 2004 e tem dez títulos mundiais, quatro no cross-country e seis na maratona. Anne-Caroline Chausson dominou o downhill, com oito títulos mundiais seguidos (1996 a 2003) e um nono em 2005. Com as provas de dual e four-cross, soma 13 na elite. O recorde do cross-country é de Pauline Ferrand-Prévot, com cinco títulos (2015, 2019, 2020, 2022 e 2023), além do ouro em Paris 2024.
 
 Fontes:
 - [UCI](https://www.uci.org/mountain-bike/news/2019/whos-the-greatest-mountain-bike-uci-world-champion-of-all-time)
+- [Guinness World Records: mais títulos mundiais de cross-country (feminino)](https://www.guinnessworldrecords.com/world-records/72043-most-wins-of-the-mountain-biking-world-championships-for-cross-country-female)
+- [UCI: Höll campeã mundial de downhill em 2026](https://www.uci.org/article/uci-mountain-bike-world-championships-hoell-and-goldstone-retain-downhill-titles-in-devastating-fashion/4f9QsRTm02r2iOwmXGs1W9)
+- [UCI: Frei campeã mundial de cross-country em 2026](https://www.uci.org/article/uci-mountain-bike-world-championships-frei-and-pidcock-win-elite-cross-country-olympic-gold/1HSe1D8uO5xNiqAXRTjNRH)
+- [Anne-Caroline Chausson (Wikipedia)](https://en.wikipedia.org/wiki/Anne-Caroline_Chausson)
 
 ### Mountain Bike masculino
 Página: https://goat.biblioverse.org/#m/mountain-bike-masculino
@@ -3598,27 +3725,34 @@ Fontes:
 Página: https://goat.biblioverse.org/#m/skate-feminino
 - GOAT: Rayssa Leal (BR)
 - Lendas: Letícia Bufoni (BR)
-- Estrelas: Aori Nishimura (JP), Pâmela Rosa (BR), Coco Yoshizawa (JP), Arisa Trew (AU)
-- Outros grandes nomes: Leo Baker (US), Marissa Dal Santo (US), Lizzie Armanto (US/FI)
+- Estrelas: Aori Nishimura (JP), Pâmela Rosa (BR), Coco Yoshizawa (JP), Arisa Trew (AU), Sky Brown (GB), Momiji Nishiya (JP), Sakura Yosozumi (JP), Cocona Hiraki (JP), Yumeka Oda (JP), Chloe Covell (AU)
+- Outros grandes nomes: Leo Baker (US), Marissa Dal Santo (US), Lizzie Armanto (US/FI), Elissa Steamer (US), Cara-Beth Burnside (US)
+- Promessas: Raicca Ventura (BR), Mizuho Hasegawa (JP)
 - Checagem: média
 
-Rayssa Leal, a “Fadinha”, ganhou prata olímpica aos 13 anos e bronze em Paris 2024, além de dois títulos da SLS Super Crown. Em Paris 2024, Coco Yoshizawa venceu o street e Arisa Trew, o park, ambas aos 14 anos.
+Rayssa Leal, a "Fadinha", venceu o SLS Super Crown quatro vezes seguidas (2022 a 2025), recorde do street. Foi prata em Tóquio 2020, aos 13 anos, e bronze em Paris 2024. Em 2026 terminou em quarto no Super Crown, vencido por Yumeka Oda. Em Paris, Coco Yoshizawa venceu o street e Arisa Trew, o park, ambas aos 14 anos.
 
 Fontes:
 - [SLS — street feminino em Paris 2024](https://www.streetleague.com/post/sls-skaters-dominate-olympic-street-skating-finals-claiming-5-medals-in-paris)
+- [Lance!: Rayssa Leal é tetracampeã do Super Crown](https://www.lance.com.br/mais-esportes/rayssa-leal-e-tetracampea-do-super-crown-sls.html)
+- [Jornal do Comércio: Rayssa Leal em quarto no Super Crown 2026](https://www.jornaldocomercio.com/esportes/2026/12/1273887-rayssa-leal-compete-lesionada-e-termina-em-quarto-lugar-no-sls-super-crown.html)
+- [Wikipédia (EN): Rayssa Leal](https://en.wikipedia.org/wiki/Rayssa_Leal)
 
 ### Skate masculino
 Página: https://goat.biblioverse.org/#m/skate-masculino
 - GOAT: Nyjah Huston (US), Bob Burnquist (BR)
-- Lendas: Rodney Mullen (US), Tony Hawk (US), Yuto Horigome (JP)
-- Estrelas: Daewon Song (US), Paul Rodriguez (US), Pedro Barros (BR), Keegan Palmer (AU)
+- Lendas: Rodney Mullen (US), Tony Hawk (US), Yuto Horigome (JP), Danny Way (US)
+- Estrelas: Daewon Song (US), Paul Rodriguez (US), Pedro Barros (BR), Keegan Palmer (AU), Gui Khury (BR), Toa Sasaki (JP), Ginwoo Onodera (JP)
 - Outros grandes nomes: Tom Schaar (US)
 - Checagem: média
 
-Nyjah Huston é o maior vencedor da história do street (X Games, SLS e Mundiais). Bob Burnquist é o maior medalhista da história dos X Games e lenda do vert. Nas Olimpíadas, Yuto Horigome foi bicampeão do street (2020 e 2024) e Keegan Palmer, do park.
+Nyjah Huston tem seis títulos mundiais de street e 15 ouros nos X Games. Bob Burnquist é o recordista de medalhas dos X Games de verão, com 30, 14 delas de ouro. Nas Olimpíadas, Yuto Horigome (street) e Keegan Palmer (park) foram campeões em 2020 e 2024.
 
 Fontes:
 - [SuperSport — skate em Paris 2024](https://supersport.com/olympic%20games%20paris%202024/general/news/ccb4e5ab-9eb8-4020-a7c5-32c501c31025/japan-and-australia-extend-dominance-at-paris-games)
+- [Guinness World Records: mais medalhas nos X Games de verão](https://www.guinnessworldrecords.com/world-records/most-medals-won-by-an-individual-x-games-%28summer%29)
+- [SurferToday: recordes nos X Games Ventura 2024](https://www.surfertoday.com/skateboarding/historic-records-broken-at-x-games-ventura-2024/amp)
+- [Wikipédia (EN): Nyjah Huston](https://en.wikipedia.org/wiki/Nyjah_Huston)
 
 ### Surfe feminino
 Página: https://goat.biblioverse.org/#m/surfe-feminino
@@ -3650,27 +3784,41 @@ Fontes:
 
 ### Wakeboard feminino
 Página: https://goat.biblioverse.org/#m/wakeboard-feminino
-- GOAT: Raimi Merritt (US), Julia Rick (DE)
-- Lendas: Dallas Friday (US)
+- GOAT: Julia Rick (DE), Meagan Ethell (US)
+- Lendas: Dallas Friday (US), Raimi Merritt (US)
+- Estrelas: Zahra Kell (AU), Eugenia de Armas (AR)
+- Outros grandes nomes: Tara Hamilton (US)
+- Promessas: Xu Lu (CN)
 - Checagem: média
 
-Raimi Merritt e Julia Rick somam 10 títulos mundiais cada; Rick tem o recorde do Guinness, e Merritt, o de vitórias em Copas do Mundo.
+Meagan Ethell é o maior nome do wakeboard atrás do barco, com oito títulos mundiais da WWA até 2024 e o título geral do Pro Wakeboard Tour em 2026. Julia Rick tem o recorde do Guinness, com dez títulos mundiais até 2019. Raimi Merritt venceu dez vezes a Copa do Mundo, recorde feminino, e foi campeã mundial da IWWF em 2011.
 
 Fontes:
 - [Guinness World Records](https://www.guinnessworldrecords.com/world-records/72073-most-wakeboarding-world-titles-women)
 - [Wikipédia (EN): Raimi Merritt](https://en.wikipedia.org/wiki/Raimi_Merritt)
+- [Wakeboarding Magazine: oitavo título mundial de Ethell](https://www.wakeboardingmag.com/?p=59136)
+- [Nautique: Zahra Kell campeã mundial de 2025](https://nautique-boat.com/press/the-super-air-nautique-g23-pulls-the-2025-nautique-wwa-wakeboard-world-championships)
+- [Pro Wakeboard Tour: campeãs de todas as temporadas](https://prowakeboardtour.com/athletes/past-pwt-winners/)
+- [People's Daily: Xu Lu vence os World Games de 2025](https://en.people.cn/n3/2025/0811/c90000-20351199.html)
+- [Wakeboarding Magazine: Pro Wakeboard Tour 2026](https://www.wakeboardingmag.com/?p=60962)
 
 ### Wakeboard masculino
 Página: https://goat.biblioverse.org/#m/wakeboard-masculino
-- GOAT: Darin Shapiro (US)
-- Lendas: Parks Bonifay (US), Shaun Murray (US)
+- GOAT: Darin Shapiro (US), Harley Clifford (AU)
+- Lendas: Parks Bonifay (US), Shaun Murray (US), Phillip Soven (US)
+- Estrelas: Nic Rapa (AU), Cory Teunissen (AU)
+- Outros grandes nomes: Danny Harf (US), Marcelo Giardi (BR)
 - Checagem: média
 
-Darin Shapiro tem 12 títulos mundiais e o maior número de vitórias da história do wakeboard. Parks Bonifay é um dos riders mais influentes do esporte.
+Darin Shapiro foi o primeiro grande nome do wakeboard: seis vezes campeão do Pro Wakeboard Tour entre 1992 e 2000 e três vezes campeão mundial (1999, 2001 e 2002), recorde masculino segundo o Guinness. O australiano Harley Clifford dominou a década de 2010, com oito títulos mundiais e cinco do circuito entre 2009 e 2017. Os títulos mundiais dos dois vêm de contagens diferentes. Parks Bonifay, cinco vezes campeão do circuito, foi o primeiro a acertar um 1080. Nic Rapa é o nome da fase atual.
 
 Fontes:
 - [Wikipédia (EN): Darin Shapiro](https://en.wikipedia.org/wiki/Darin_Shapiro)
 - [USA Water Ski — Parks Bonifay](https://www.usa-wwf.org/Hall-of-Fame/parks-bonifay)
+- [Pro Wakeboard Tour: campeões de todas as temporadas](https://prowakeboardtour.com/athletes/past-pwt-winners/)
+- [Guinness World Records: mais títulos mundiais de wakeboard (masculino)](https://www.guinnessworldrecords.com/world-records/72069-most-wakeboarding-world-titles-male)
+- [Dometic: a trajetória de Harley Clifford](https://www.dometic.com/en-us/article/marinejournal-riding-the-waves-the-journey-of-harley-clifford)
+- [Wakeboarding Magazine: Rapa campeão mundial de 2025](https://www.wakeboardingmag.com/?p=60219)
 
 ## Inverno
 
@@ -3705,15 +3853,16 @@ Fontes:
 ### Bobsled feminino
 Página: https://goat.biblioverse.org/#m/bobsled-feminino
 - GOAT: Kaillie Humphries (CA/US)
-- Lendas: Laura Nolte (DE), Elana Meyers Taylor (US)
-- Estrelas: Sandra Kiriasis (DE), Mariama Jamanka (DE)
-- Outros grandes nomes: Lisa Buckwitz (DE)
+- Lendas: Laura Nolte (DE), Elana Meyers Taylor (US), Sandra Kiriasis (DE)
+- Estrelas: Lisa Buckwitz (DE), Deborah Levi (DE), Kaysha Love (US)
+- Outros grandes nomes: Mariama Jamanka (DE), Heather Moyse (CA), Jill Bakken (US), Vonetta Flowers (US)
 - Checagem: média
 
-Kaillie Humphries tem três ouros olímpicos (dois pelo Canadá e um pelos EUA) e chegou a seis medalhas com o bronze de 2026. Laura Nolte é bicampeã olímpica (2022 e 2026).
+Kaillie Humphries tem três ouros olímpicos, dois pelo Canadá e um pelos EUA, e chegou a seis medalhas com os dois bronzes de 2026. Laura Nolte é bicampeã olímpica no trenó de duas (2022 e 2026). Elana Meyers Taylor também tem seis medalhas e venceu o monobob em 2026, aos 41 anos.
 
 Fontes:
 - [NBC Olympics](https://www.nbcolympics.com/news/olympic-bobsled-milan-cortina-2026-biggest-stories-highlights-replays-medal-results-and-top-athletes)
+- [Wikipédia (EN): medalhistas olímpicos do bobsled](https://en.wikipedia.org/wiki/List_of_Olympic_medalists_in_bobsleigh)
 
 ### Bobsled masculino
 Página: https://goat.biblioverse.org/#m/bobsled-masculino
@@ -3843,28 +3992,31 @@ Fontes:
 ### Esqui Cross-Country feminino
 Página: https://goat.biblioverse.org/#m/esqui-cross-country-feminino
 - GOAT: Marit Bjørgen (NO)
-- Lendas: Therese Johaug (NO), Raisa Smetanina (RU), Lyubov Yegorova (RU)
-- Estrelas: Justyna Kowalczyk (PL), Jessie Diggins (US), Frida Karlsson (SE)
-- Outros grandes nomes: Charlotte Kalla (SE), Ebba Andersson (SE)
+- Lendas: Therese Johaug (NO), Raisa Smetanina (RU), Lyubov Yegorova (RU), Yelena Välbe (RU), Galina Kulakova (RU)
+- Estrelas: Jessie Diggins (US), Frida Karlsson (SE), Ebba Andersson (SE), Jonna Sundling (SE)
+- Outros grandes nomes: Charlotte Kalla (SE), Justyna Kowalczyk (PL), Marja-Liisa Kirvesniemi (FI), Stefania Belmondo (IT), Bente Skari (NO)
 - Checagem: média
 
 Marit Bjørgen tem 15 medalhas olímpicas (8 de ouro) e 114 vitórias individuais na Copa do Mundo, sendo a maior esquiadora da história.
 
 Fontes:
 - [Britannica](https://www.britannica.com/biography/Marit-Bjorgen)
+- [Wikipédia (EN): Marit Bjørgen](https://en.wikipedia.org/wiki/Marit_Bj%C3%B8rgen)
+- [Wikipédia (EN): Yelena Välbe](https://en.wikipedia.org/wiki/Yelena_V%C3%A4lbe)
 
 ### Esqui Cross-Country masculino
 Página: https://goat.biblioverse.org/#m/esqui-cross-country-masculino
 - GOAT: Johannes Høsflot Klæbo (NO)
-- Lendas: Bjørn Dæhlie (NO), Petter Northug (NO)
-- Estrelas: Gunde Svan (SE), Alexander Bolshunov (RU), Thomas Wassberg (SE)
-- Outros grandes nomes: Dario Cologna (CH), Vegard Ulvang (NO)
+- Lendas: Bjørn Dæhlie (NO), Petter Northug (NO), Sixten Jernberg (SE)
+- Estrelas: Alexander Bolshunov (RU), Harald Østberg Amundsen (NO), Iivo Niskanen (FI)
+- Outros grandes nomes: Dario Cologna (CH), Vegard Ulvang (NO), Gunde Svan (SE), Thomas Wassberg (SE), Nikolay Zimyatov (RU), Eero Mäntyranta (FI)
 - Checagem: média
 
-Johannes Høsflot Klæbo venceu as seis provas que disputou em Milão-Cortina 2026 e chegou a 11 ouros olímpicos, recorde absoluto dos Jogos de Inverno — só atrás de Michael Phelps entre todos os olímpicos.
+Johannes Høsflot Klæbo venceu as seis provas de Milão-Cortina 2026 e chegou a 11 ouros olímpicos, recorde dos Jogos de Inverno. Entre todos os atletas olímpicos, só Michael Phelps tem mais. No Mundial de 2025, também venceu as seis provas.
 
 Fontes:
 - [NBC Olympics](https://www.nbcnewyork.com/olympics/2026-milan-cortina/winter-olympians-most-medals-history/)
+- [Wikipédia (EN): Johannes Høsflot Klæbo](https://en.wikipedia.org/wiki/Johannes_H%C3%B8sflot_Kl%C3%A6bo)
 
 ### Esqui de Montanha feminino
 Página: https://goat.biblioverse.org/#m/esqui-de-montanha-feminino
@@ -3908,14 +4060,15 @@ Fontes:
 Página: https://goat.biblioverse.org/#m/esqui-freestyle-feminino
 - GOAT: Eileen Gu (CN)
 - Lendas: Hannah Kearney (US), Mathilde Gremaud (CH)
-- Estrelas: Perrine Laffont (FR), Kelly Sildaru (EE), Jakara Anthony (AU), Xu Mengtao (CN)
-- Outros grandes nomes: Donna Weinbrecht (US)
+- Estrelas: Perrine Laffont (FR), Kelly Sildaru (EE), Jakara Anthony (AU), Xu Mengtao (CN), Sandra Näslund (SE)
+- Outros grandes nomes: Donna Weinbrecht (US), Kari Traa (NO), Lina Cheryazova (UZ), Sarah Burke (CA), Li Nina (CN)
 - Checagem: média
 
 Eileen Gu chegou a três ouros e três pratas olímpicas com o halfpipe de Milão-Cortina 2026, tornando-se a esquiadora freestyle mais condecorada da história dos Jogos.
 
 Fontes:
 - [Flashscore](https://www.flashscore.com/news/eileen-gu-becomes-most-decorated-woman-in-freestyle-skiing-history-at-winter-olympics/E5FQgUwP)
+- [Wikipédia (EN): medalhistas olímpicos do esqui freestyle](https://en.wikipedia.org/wiki/List_of_Olympic_medalists_in_freestyle_skiing)
 
 ### Esqui Freestyle masculino
 Página: https://goat.biblioverse.org/#m/esqui-freestyle-masculino
@@ -4200,20 +4353,27 @@ Fontes:
 ### Badminton Paralímpico (Paralímpico)
 Página: https://goat.biblioverse.org/#m/badminton-paralimpico
 - GOAT: Cheah Liek Hou (MY)
-- Estrelas: Leani Ratri Oktila (ID)
+- Lendas: Leani Ratri Oktila (ID), Qu Zimo (CN)
+- Estrelas: Liu Yutong (CN), Sarina Satomi (JP), Lucas Mazur (FR), Daiki Kajiwara (JP), Pramod Bhagat (IN), Vitor Tavares (BR)
+- Outros grandes nomes: Lee Sam-seop (KR)
 - Checagem: média
 
-O malaio Cheah Liek Hou é o maior nome do badminton paralímpico, que estreou nos Jogos em Tóquio 2020: venceu o individual SU5 em Tóquio e em Paris 2024 e é oito vezes campeão mundial de simples. A indonésia Leani Ratri Oktila foi uma das estrelas da estreia da modalidade, em Tóquio.
+O malaio Cheah Liek Hou é o maior nome do badminton paralímpico, que estreou nos Jogos em Tóquio 2020: venceu o individual SU5 em Tóquio e em Paris 2024 e chegou em 2026 ao nono título mundial de simples. O chinês Qu Zimo tem quatro ouros paralímpicos, e a indonésia Leani Ratri Oktila, três.
 
 Fontes:
 - [Malay Mail — ouro de Cheah em Paris 2024](https://www.malaymail.com/news/sports/2024/09/03/our-champion-paralympian-badminton-player-liek-hou-wins-malaysias-maiden-gold-in-paris/149028)
 - [Bernama — Cheah Liek Hou](https://bernama.com/en/news.php?id=2354578)
 - [Wikipédia (EN): Cheah Liek Hou](https://en.wikipedia.org/wiki/Cheah_Liek_Hou)
+- [Para shuttler Liek Hou: record ninth world title (New Straits Times)](https://www.nst.com.my/amp/sports/badminton/2026/02/1377978/para-shuttler-liek-hou-overtakes-nicol-record-ninth-world-title)
+- [2026 BWF Para-Badminton World Championships (Wikipedia)](https://en.wikipedia.org/wiki/2026_BWF_Para-Badminton_World_Championships)
+- [Badminton at the 2024 Summer Paralympics (Wikipedia)](https://en.wikipedia.org/wiki/Badminton_at_the_2024_Summer_Paralympics)
 
 ### Basquete em Cadeira de Rodas feminino
 Página: https://goat.biblioverse.org/#m/basquete-em-cadeira-de-rodas-feminino
 - GOAT: Chantal Benoit (CA)
-- Estrelas: Mareike Miller (DE), Janet McLachlan (CA)
+- Lendas: Marni Abbott-Peter (CA), Mariska Beijer (NL)
+- Estrelas: Mareike Miller (DE), Janet McLachlan (CA), Rose Hollermann (US), Bo Kramer (NL), Lindsey Zurbrugg (US), Courtney Ryan (US)
+- Outros grandes nomes: Jennifer Krempien (CA), Kendra Ohama (CA), Annika Zeyen (DE)
 - Checagem: média
 
 Chantal Benoit disputou sete Paralimpíadas e foi tricampeã paralímpica (1992, 1996 e 2000); o Hall da Fama de Ottawa a descreve como a melhor jogadora de todos os tempos. Na era atual, a Holanda foi bicampeã paralímpica seguida (2020 e 2024).
@@ -4221,12 +4381,16 @@ Chantal Benoit disputou sete Paralimpíadas e foi tricampeã paralímpica (1992,
 Fontes:
 - [Ottawa Sport Hall of Fame](https://ottawasporthall.ca/2023/12/30/chantal-benoit/)
 - [NBC Olympics — último dia de Paris 2024](https://www.nbcolympics.com/post/299416)
+- [Australia and USA win wheelchair basketball world titles (Paralympic.org)](https://www.paralympic.org/news/ottawa-2026-australia-and-usa-win-wheelchair-basketball-world-titles)
+- [Marni Abbott-Peter (Wikipedia)](https://en.wikipedia.org/wiki/Marni_Abbott-Peter)
+- [Mariska Beijer (Wikipedia)](https://en.wikipedia.org/wiki/Mariska_Beijer)
 
 ### Basquete em Cadeira de Rodas masculino
 Página: https://goat.biblioverse.org/#m/basquete-em-cadeira-de-rodas-masculino
 - GOAT: Patrick Anderson (CA)
-- Lendas: Henk Makkenze (NL)
-- Estrelas: Gregg Warburton (GB)
+- Lendas: Henk Makkenze (NL), Troy Sachs (AU), Steve Serio (US)
+- Estrelas: Gregg Warburton (GB), Trevon Jenifer (US), Tom O'Neill-Thorne (AU), Jaylen Brown (AU)
+- Outros grandes nomes: Joey Johnson (CA), Brad Ness (AU), Terry Bywater (GB)
 - Checagem: média
 
 Patrick Anderson é amplamente reconhecido como o maior jogador da história: tricampeão paralímpico (2000, 2004 e 2012) e campeão mundial em 2006.
@@ -4234,6 +4398,10 @@ Patrick Anderson é amplamente reconhecido como o maior jogador da história: tr
 Fontes:
 - [NPR](https://www.npr.org/2024/09/16/1257825197/paralympic-games-wheelchair-basketball-patrick-anderson-paris)
 - [Laureus](https://laureus.com/world-sports-awards/2013/laureus-world-sportsperson-of-the-year-with-a-disability/patrick-anderson)
+- [Australia and USA win wheelchair basketball world titles (Paralympic.org)](https://www.paralympic.org/news/ottawa-2026-australia-and-usa-win-wheelchair-basketball-world-titles)
+- [Throwback Thursday: Australia’s Troy Sachs (Paralympic.org)](https://www.paralympic.org/news/throwback-thursday-australia-s-troy-sachs)
+- [Paralympic Movement mourns passing of Henk Makkenze (Paralympic.org)](https://www.paralympic.org/news/paralympic-movement-mourns-passing-henk-makkenze)
+- [Steve Serio (Wikipedia)](https://en.wikipedia.org/wiki/Steve_Serio)
 
 ### Bocha Paralímpica (Paralímpico)
 Página: https://goat.biblioverse.org/#m/bocha-paralimpica
@@ -4256,7 +4424,9 @@ Fontes:
 ### Canoagem Paralímpica (Paralímpico)
 Página: https://goat.biblioverse.org/#m/canoagem-paralimpica
 - GOAT: Curtis McGrath (AU)
-- Lendas: Emma Wiggs (GB)
+- Lendas: Emma Wiggs (GB), Charlotte Henshaw (GB)
+- Estrelas: Péter Pál Kiss (HU), Fernando Rufino (BR), Luis Carlos Cardoso (BR), Serhii Yemelianov (GE), Katherinne Wollermann (CL), Laura Sugar (GB), Hope Gordon (GB)
+- Outros grandes nomes: Jeanette Chippington (GB)
 - Checagem: média
 
 O australiano Curtis McGrath é o canoísta mais condecorado da história paralímpica: venceu o K1 200 m KL2 no Rio 2016, em Tóquio 2020 e em Paris 2024 e também ganhou no va’a. A britânica Emma Wiggs é a maior campeã entre as mulheres, com mais um ouro no va’a VL2 em Paris 2024.
@@ -4265,50 +4435,77 @@ Fontes:
 - [Comitê Paralímpico Internacional — o legado de ouro de McGrath](https://www.paralympic.org/paris-2024/news/australian-curtis-mcgrath-continues-golden-legacy)
 - [Wikipédia (EN): Curtis McGrath](https://en.wikipedia.org/wiki/Curtis_McGrath)
 - [Wikipédia (EN): Emma Wiggs](https://en.wikipedia.org/wiki/Emma_Wiggs)
+- [Lucky 13 for Emma Wiggs and Curtis McGrath (Paralympic.org)](https://www.paralympic.org/news/lucky-13-wiggs-mcgrath)
+- [Canoe at the 2024 Summer Paralympics (Wikipedia)](https://en.wikipedia.org/wiki/Canoe_at_the_2024_Summer_Paralympics)
 
 ### Ciclismo Paralímpico (Paralímpico)
 Página: https://goat.biblioverse.org/#m/ciclismo-paralimpico
 - GOAT: Sarah Storey (GB)
-- Lendas: Alessandro Zanardi (IT)
-- Estrelas: Jody Cundy (GB)
+- Lendas: Alessandro Zanardi (IT), Jiří Ježek (CZ), Darren Kenny (GB)
+- Estrelas: Jody Cundy (GB), Alexandre Léauté (FR), Oksana Masters (US), Kadeena Cox (GB), Mitch Valize (NL), Tristan Bangma (NL), Lauro Chaman (BR)
+- Outros grandes nomes: Michael Teuber (DE), Christopher Scott (AU)
 - Checagem: média
 
-Sarah Storey é a atleta britânica mais vitoriosa da história paralímpica: chegou a 19 ouros e 30 medalhas em Paris 2024 — cinco ouros na natação e 14 no ciclismo —, em nove Paralimpíadas.
+Sarah Storey é a atleta britânica mais vitoriosa da história paralímpica: 19 ouros e 30 medalhas em nove Jogos, com cinco ouros na natação e 14 no ciclismo. Encerrou a carreira em julho de 2026.
 
 Fontes:
 - [UCI — 19º ouro paralímpico de Sarah Storey](https://uci.org/article/paralympic-games-paris-2024-sarah-storey-wins-19th-paralympic-gold-of-her/49MXH1okltiUFXEPD1l9Ki)
 - [ParalympicsGB](https://paralympics.org.uk/athletes/sarah-storey)
 - [Outlook India](https://www.outlookindia.com/amp/story/sports/others/who-is-sarah-storey-the-most-decorated-british-paralympian-with-28-medals-including-18-golds)
+- [Dame Sarah Storey calls time on competitive career (Paralympic.org)](https://www.paralympic.org/news/dame-sarah-storey-calls-time-competitive-career)
+- [French Para cyclists top medals table in Huntsville (Paralympic.org)](https://www.paralympic.org/news/french-para-cyclists-top-medals-table-huntsville)
+- [Boddington ends Cundy’s 20-year reign (Paralympic.org)](https://www.paralympic.org/news/boddington-ends-cundy-20-year-reign-worlds)
+- [Alex Zanardi dies aged 59 (Al Jazeera)](https://www.aljazeera.com/sports/2026/5/2/ex-formula-one-driver-turned-paralympic-champion-alex-zanardi-dies-aged-59)
+- [Jiří Ježek (Wikipedia)](https://en.wikipedia.org/wiki/Ji%C5%99%C3%AD_Je%C5%BEek)
 
 ### Esgrima em Cadeira de Rodas (Paralímpico)
 Página: https://goat.biblioverse.org/#m/esgrima-em-cadeira-de-rodas
-- GOAT: Beatrice “Bebe” Vio (IT), Yu Chui Yee (HK)
-- Lendas: Pál Szekeres (HU)
+- GOAT: Yu Chui Yee (HK), Sun Gang (CN)
+- Lendas: Pál Szekeres (HU), Hu Daoliang (CN), Beatrice “Bebe” Vio (IT)
+- Estrelas: Saysunee Jana (TH), Dimitri Coutya (GB), Piers Gilliver (GB), Jovane Guissone (BR)
+- Outros grandes nomes: Ye Ruyi (CN), Fung Ying Ki (HK), Roberto Marson (IT), Robert Citerne (FR)
 - Checagem: média
 
-Bebe Vio é o maior nome da esgrima paralímpica: bicampeã no florete categoria B (Rio 2016 e Tóquio 2020), bicampeã mundial e europeia, voltou ao pódio com dois bronzes em Paris 2024. A honconguesa Yu Chui Yee ganhou quatro ouros logo na estreia, em Atenas 2004, e mais três entre Pequim 2008 e Rio 2016. O húngaro Pál Szekeres é o único esgrimista com medalhas olímpica e paralímpica.
+O chinês Sun Gang soma oito ouros paralímpicos entre 2016 e 2024, quatro deles em provas individuais e quatro em Paris 2024. Yu Chui Yee, de Hong Kong, tem sete: quatro na estreia, em Atenas 2004, um em Pequim 2008 e dois em Londres 2012. A italiana Bebe Vio, o nome mais conhecido da modalidade, foi bicampeã no florete categoria B (Rio 2016 e Tóquio 2020) e bicampeã mundial. Depois de Paris 2024, trocou a esgrima pelo atletismo. O húngaro Pál Szekeres foi o primeiro atleta a ganhar medalhas olímpicas e paralímpicas.
 
 Fontes:
 - [Comitê Paralímpico Internacional — segundo ouro de Bebe Vio](https://www.paralympic.org/news/bebe-vio-makes-history-second-paralympic-gold-medal-wheelchair-fencing)
 - [Comitê Paralímpico Internacional — grandes momentos da esgrima em cadeira de rodas](https://www.paralympic.org/feature/sport-week-top-moments-wheelchair-fencing)
 - [ANSA — bronze de Bebe Vio em Paris 2024](https://ansa.it/english/news/2024/09/04/paris-bebe-vio-bronze-in-category-b-foil_10cbf998-6ebb-437d-813d-c2106215cb17.html)
 - [Wikipédia (EN): Beatrice Vio](https://en.wikipedia.org/wiki/Beatrice_Vio)
+- [Gang Sun (Paralympic.org)](https://www.paralympic.org/athletes/gang-sun)
+- [Three moments: wheelchair fencing (Paralympic.org)](https://www.paralympic.org/paris-2024/feature/three-moments-wheelchair-fencing)
+- [Bebe Vio, record italiano nei 100 m T62 (GreenMe)](https://www.greenme.it/?p=1420862)
+- [Saysunee Jana (Wikipedia)](https://en.wikipedia.org/wiki/Saysunee_Jana)
+- [Sun Gang (Wikipedia)](https://en.wikipedia.org/wiki/Sun_Gang)
+- [Yu Chui Yee (Wikipedia)](https://en.wikipedia.org/wiki/Yu_Chui_Yee)
 
 ### Esqui Alpino Paralímpico (Paralímpico)
 Página: https://goat.biblioverse.org/#m/esqui-alpino-paralimpico
 - GOAT: Gerd Schönfelder (DE), Reinhild Möller (DE)
+- Lendas: Rolf Heinzmann (CH), Sarah Will (US), Henrieta Farkašová (SK), Marie Bochet (FR)
+- Estrelas: Veronika Aigner (AT), Jesper Pedersen (NO), Jeroen Kampschreur (NL), Anna-Lena Forster (DE), Giacomo Bertagnolli (IT), Ebba Årsjö (SE)
+- Outros grandes nomes: Martin Braxenthaler (DE), Lauren Woolstencroft (CA), Anna Schaffelhuber (DE)
+- Promessas: Audrey Pascual Seco (ES)
 - Checagem: média
 
-Os alemães Gerd Schönfelder e Reinhild Möller dividem o recorde do esqui alpino paralímpico, com 16 ouros cada, e são os dois atletas de inverno que mais se aproximaram dos 22 ouros de Ragnhild Myklebust.
+Os alemães Gerd Schönfelder e Reinhild Möller dividem o recorde do esqui alpino paralímpico, com 16 ouros cada. Schönfelder soma 22 medalhas entre 1992 e 2010, e Möller, 19 entre 1980 e 2006. Nos Jogos de Inverno, só a esquiadora nórdica Ragnhild Myklebust tem mais ouros (22), e o canadense Brian McKeever também chegou a 16.
 
 Fontes:
 - [Comitê Paralímpico Internacional — Ragnhild Myklebust relembra a carreira](https://www.paralympic.org/news/pyeongchang-2018-ragnhild-myklebust-recalls-glory-days)
 - [Paralympics New Zealand — 30 fatos dos Jogos de Inverno](https://paralympics.org.nz/news/30-things-you-need-to-know-about-the-paralympic-winter-games/)
+- [History of Para alpine skiing (Paralympic.org)](https://www.paralympic.org/alpine-skiing/about)
+- [Milano Cortina 2026: Para alpine skiing moments (Paralympic.org)](https://www.paralympic.org/feature/milano-cortina-2026-para-alpine-skiing-moments)
+- [Para alpine skiing highlights 2026 (NBC Olympics)](https://www.nbcolympics.com/news/para-alpine-skiing-2026-milan-cortina-paralympic-games-highlights-and-medal-moments)
+- [List of Paralympic medalists in alpine skiing (Wikipedia)](https://en.wikipedia.org/wiki/List_of_Paralympic_medalists_in_alpine_skiing)
 
 ### Esqui Nórdico Paralímpico (Paralímpico)
 Página: https://goat.biblioverse.org/#m/esqui-nordico-paralimpico
 - GOAT: Ragnhild Myklebust (NO)
-- Lendas: Brian McKeever (CA), Oksana Masters (US)
+- Lendas: Brian McKeever (CA), Oksana Masters (US), Verena Bentele (DE), Frank Höfle (DE)
+- Estrelas: Jake Adicoff (US), Natalie Wilkie (CA), Oleksandra Kononova (UA), Cai Jiayun (CN), Cristian Ribera (BR)
+- Outros grandes nomes: Vitaliy Lukyanenko (UA), Tanja Kari (FI)
+- Promessas: Kim Yun-ji (KR)
 - Checagem: média
 
 A norueguesa Ragnhild Myklebust é a maior atleta da história dos Jogos Paralímpicos de Inverno: 22 ouros e 27 medalhas em cinco edições (1988 a 2002), no esqui cross-country, no biatlo e na corrida de trenó no gelo. O canadense Brian McKeever encerrou a carreira em Pequim 2022 com 16 ouros, recorde masculino nos Jogos de Inverno, e a americana Oksana Masters chegou a 24 medalhas paralímpicas em Milão-Cortina 2026, onde ganhou quatro ouros no biatlo e no cross-country.
@@ -4318,6 +4515,10 @@ Fontes:
 - [Comitê Paralímpico Canadense — despedida de Brian McKeever](https://paralympic.ca/news/canadian-paralympic-sport-awards-brian-mckeever-closes-out-legendary-career-beijing/)
 - [AP (ClickOnDetroit) — Oksana Masters em Milão-Cortina 2026](https://www.clickondetroit.com/sports/2026/03/10/oksana-masters-roars-to-paralympic-redemption-at-milan-cortina-with-11th-gold-medal/)
 - [Universidade de Illinois — 24 medalhas de Oksana Masters](https://www.ahs.illinois.edu/?p=19435)
+- [Adicoff completes clean sweep (Paralympic.org)](https://www.paralympic.org/news/milano-cortina-2026-adicoff-clean-sweep)
+- [Milano Cortina 2026: Para biathlon moments (Paralympic.org)](https://www.paralympic.org/feature/milano-cortina-2026-para-biathlon-moments)
+- [Cristian Westemaier Ribera wins Brazil’s first Winter medal (Paralympic.org)](https://www.paralympic.org/news/cristian-westemaier-ribera-brazil-winter-medal)
+- [Verena Bentele (Wikipedia)](https://en.wikipedia.org/wiki/Verena_Bentele)
 
 ### Futebol de Cegos Paralímpico
 Página: https://goat.biblioverse.org/#m/futebol-de-cegos-masculino
@@ -4353,7 +4554,9 @@ Fontes:
 ### Halterofilismo Paralímpico (Paralímpico)
 Página: https://goat.biblioverse.org/#m/halterofilismo-paralimpico
 - GOAT: Siamand Rahman (IR)
-- Lendas: Sherif Osman (EG)
+- Lendas: Sherif Osman (EG), Amalia Pérez (MX), Fatma Omar (EG), Liu Lei (CN)
+- Estrelas: Tan Yujiao (CN), Guo Lingling (CN), Folashade Oluwafemiayo (NG), Bonnie Bunyau Gustin (MY), Mariana D'Andrea (BR), Tayana Medeiros (BR), Omar Qarada (JO)
+- Outros grandes nomes: Lucy Ejike (NG)
 - Checagem: média
 
 Siamand Rahman foi o homem mais forte da história do esporte paralímpico: bicampeão em Londres 2012 e Rio 2016 na categoria acima de 107 kg, foi o primeiro a levantar 270 kg no supino paralímpico e, no Rio, cravou o recorde mundial de 310 kg. Morreu em 2020, aos 31 anos. O egípcio Sherif Osman foi tricampeão paralímpico nas categorias leves (Pequim 2008, Londres 2012 e Rio 2016) e prata em Tóquio 2020.
@@ -4363,11 +4566,16 @@ Fontes:
 - [Guinness World Records — maior levantamento paralímpico](https://www.guinnessworldrecords.com/world-records/104741-heaviest-powerlift-100-kg-male)
 - [Rudaw — morte de Siamand Rahman](https://www.rudaw.net/english/middleeast/iran/020320201-amp)
 - [Comitê Paralímpico Internacional — Sherif Osman em Paris 2024](https://www.paralympic.org/paris-2024/feature/egypt-legend-sherif-osman-la-2028-and-big-ambitions)
+- [Cairo 2025: Top eight moments (Paralympic.org)](https://www.paralympic.org/news/cairo-2025-top-eight-moments)
+- [Powerlifting at the Summer Paralympics (Wikipedia)](https://en.wikipedia.org/wiki/Powerlifting_at_the_Summer_Paralympics)
+- [2025 World Para Powerlifting Championships (Wikipedia)](https://en.wikipedia.org/wiki/2025_World_Para_Powerlifting_Championships)
 
 ### Hóquei no Gelo Paralímpico (Paralímpico)
 Página: https://goat.biblioverse.org/#m/hoquei-no-gelo-paralimpico
 - GOAT: Declan Farmer (US)
-- Lendas: Billy Bridges (CA), Josh Pauls (US)
+- Lendas: Billy Bridges (CA), Josh Pauls (US), Steve Cash (US), Greg Westlake (CA)
+- Estrelas: Brody Roybal (US), Jack Wallace (US), Tyler McGregor (CA)
+- Outros grandes nomes: Rolf Einar Pedersen (NO), Helge Bjørnstad (NO), Todd Nicholson (CA)
 - Checagem: média
 
 Declan Farmer é o maior pontuador da história do hóquei no gelo paralímpico, tendo superado o canadense Billy Bridges. Tetracampeão paralímpico (Sochi 2014, PyeongChang 2018, Pequim 2022 e Milão-Cortina 2026), foi eleito o melhor jogador de Milão-Cortina, onde bateu o recorde de pontos numa única edição. O capitão Josh Pauls esteve nos cinco ouros seguidos dos Estados Unidos, de Vancouver 2010 a 2026.
@@ -4377,18 +4585,28 @@ Fontes:
 - [Comitê Paralímpico Internacional — o legado recordista de Declan Farmer](https://www.paralympic.org/news/proud-paralympian-declan-farmer-extends-record-setting-legacy)
 - [NBC Olympics — a dinastia americana](https://www.nbcolympics.com/news/us-sled-hockey-dynasty-25-years-making-eyes-historic-fifth-straight-paralympic-gold)
 - [Wikipédia (EN): hóquei no gelo paralímpico em 2026](https://en.wikipedia.org/wiki/Para_ice_hockey_at_the_2026_Winter_Paralympics)
+- [Paralympic legend Steve Cash retires (Paralympic.org)](https://www.paralympic.org/news/paralympic-legend-steve-cash-retires)
+- [Steve Cash (Wikipedia)](https://en.wikipedia.org/wiki/Steve_Cash_(sledge_hockey))
+- [Declan Farmer (Wikipedia)](https://en.wikipedia.org/wiki/Declan_Farmer)
 
 ### Judô Paralímpico (Paralímpico)
 Página: https://goat.biblioverse.org/#m/judo-paralimpico
 - GOAT: Antônio Tenório (BR)
+- Lendas: Satoshi Fujimoto (JP), Carmen Herrera (ES), Yuan Yanping (CN)
+- Estrelas: Alana Maldonado (BR), Arthur Silva (BR), Wilians Araújo (BR), Brenda Freitas (BR), Sherzod Namozov (UZ)
+- Outros grandes nomes: Simon Jackson (GB), Ramona Brussig (DE), Ilham Zakiyev (AZ)
 - Checagem: média
 
-O brasileiro Antônio Tenório é o judoca mais vitorioso da história paralímpica: tetracampeão seguido, de Atlanta 1996 a Pequim 2008, ainda foi bronze em Londres 2012 e medalhista no Rio 2016, em seis Paralimpíadas com pódio.
+O brasileiro Antônio Tenório é o judoca mais vitorioso da história paralímpica: foi o primeiro a ganhar quatro ouros seguidos na modalidade, de Atlanta 1996 a Pequim 2008. Ainda foi bronze em Londres 2012 e prata no Rio 2016, com pódio em seis Jogos.
 
 Fontes:
 - [IBSA — história do judô paralímpico](https://ibsasport.org/sports/judo/about/history/)
 - [JudoInside — Antônio Tenório](https://www.judoinside.com/judoka/89873/Antonio_Tenorio)
 - [Comitê Paralímpico Internacional — 10 fatos sobre o judô](https://www.paralympic.org/news/sport-week-10-things-know-about-judo)
+- [Tenorio Strives for a Fifth Paralympic Gold (Paralympic.org)](https://www.paralympic.org/feature/tenorio-strives-fifth-paralympic-gold)
+- [Historic gold for Moldova at IBSA Judo World Championships (Paralympic.org)](https://www.paralympic.org/news/historic-gold-moldova-ibsa-judo-world-championships-2026)
+- [Brasil conquista três ouros no Mundial Paralímpico de Judô (Agência Brasil)](https://agenciabrasil.ebc.com.br/esportes/noticia/2026-09/brasil-conquista-tres-ouros-no-mundial-paralimpico-de-judo)
+- [List of Paralympic medalists in judo (Wikipedia)](https://en.wikipedia.org/wiki/List_of_Paralympic_medalists_in_judo)
 
 ### Natação Paralímpica (Paralímpica)
 Página: https://goat.biblioverse.org/#m/natacao-paralimpica
@@ -4424,7 +4642,10 @@ Fontes:
 ### Tiro com Arco Paralímpico (Paralímpico)
 Página: https://goat.biblioverse.org/#m/tiro-com-arco-paralimpico
 - GOAT: Zahra Nemati (IR)
-- Lendas: Matt Stutzman (US)
+- Lendas: Matt Stutzman (US), Paola Fantato (IT), Wu Chunyan (CN)
+- Estrelas: Chen Minyi (CN), Zhang Tianxin (CN), Öznur Cüre (TR), Harvinder Singh (IN)
+- Outros grandes nomes: David Drahonínský (CZ), Danielle Brown (GB), Neroli Fairhall (NZ)
+- Promessas: Sheetal Devi (IN)
 - Checagem: média
 
 A iraniana Zahra Nemati foi tricampeã paralímpica no recurvo individual (Londres 2012, Rio 2016 e Tóquio 2020) e também competiu na Olimpíada do Rio, como porta-bandeira do Irã. O americano Matt Stutzman, o “arqueiro sem braços”, que atira com os pés, ganhou o ouro no composto em Paris 2024 com 149 de 150 pontos, recorde paralímpico.
@@ -4434,46 +4655,63 @@ Fontes:
 - [World Archery — Nemati, lenda do tiro com arco paralímpico](https://www.worldarchery.sport/news/201662/)
 - [Comitê Paralímpico Internacional — ouro de Matt Stutzman](https://www.paralympic.org/index%2Ephp/es/node/345640)
 - [WOWT — Stutzman faz história em Paris](https://www.wowt.com/2024/09/03/armless-archer-matt-stutzman-makes-history-gold-medal-win-usa-paris-paralympics)
+- [Best of the Para archery World Championships in Gwangju (Paralympic.org)](https://www.paralympic.org/feature/best-para-archery-worlds-gwangju)
+- [2025 World Para Archery Championships (Wikipedia)](https://en.wikipedia.org/wiki/2025_World_Para_Archery_Championships)
+- [Paola Fantato (Wikipedia)](https://en.wikipedia.org/wiki/Paola_Fantato)
 
 ### Triatlo Paralímpico (Paralímpico)
 Página: https://goat.biblioverse.org/#m/triatlo-paralimpico
-- GOAT: Martin Schulz (DE), Grace Norman (US)
-- Lendas: Lauren Steadman (GB)
+- GOAT: Grace Norman (US), Jetze Plat (NL)
+- Lendas: Lauren Steadman (GB), Martin Schulz (DE)
+- Estrelas: Alexis Hanquinquant (FR), Susana Rodríguez (ES), Lauren Parker (AU), Hailey Danz (US), Dave Ellis (GB)
+- Outros grandes nomes: Allysa Seely (US), Stefan Daniel (CA)
 - Checagem: média
 
-O triatlo entrou nos Jogos Paralímpicos no Rio 2016. O alemão Martin Schulz venceu no Rio e em Tóquio 2020, e a americana Grace Norman ganhou o ouro no Rio e em Paris 2024, com prata em Tóquio. A britânica Lauren Steadman foi campeã em Tóquio.
+O triatlo entrou nos Jogos Paralímpicos no Rio 2016. O holandês Jetze Plat venceu as três edições (2016, 2020 e 2024) e tem sete títulos mundiais, além de quatro ouros paralímpicos no ciclismo. A americana Grace Norman ganhou o ouro no Rio e em Paris 2024, com prata em Tóquio, e sete títulos mundiais individuais. O alemão Martin Schulz foi campeão em 2016 e 2020 e bronze em 2024. A britânica Lauren Steadman foi campeã em Tóquio.
 
 Fontes:
 - [Comitê Paralímpico Internacional — Grace Norman e uma década de triatlo](https://www.paralympic.org/feature/rio-2016-grace-norman-decade-para-triathlon)
 - [World Triathlon — as rivalidades da PTS5 em Paris](https://triathlon.org/news/mouthwatering-pts5-paralympic-triathlon-rivalries-ready-to-light-up-paris)
 - [Tri247 — Lauren Steadman](https://www.tri247.com/triathletes/lauren-steadman)
+- [Unstoppable Jetze Plat reigns supreme in Paris (World Triathlon Oceania)](https://oceania.triathlon.org/news/unstoppable-jetze-plat-reigns-supreme-in-paris)
+- [Triathlon at the Summer Paralympics (Wikipedia)](https://en.wikipedia.org/wiki/Triathlon_at_the_Summer_Paralympics)
+- [Jetze Plat (Wikipedia)](https://en.wikipedia.org/wiki/Jetze_Plat)
+- [Grace Norman (Wikipedia)](https://en.wikipedia.org/wiki/Grace_Norman)
 
 ### Tênis de Mesa Paralímpico (Paralímpico)
 Página: https://goat.biblioverse.org/#m/tenis-de-mesa-paralimpico
-- GOAT: Natalia Partyka (PL)
-- Estrelas: Qian Yang (AU)
+- GOAT: Natalia Partyka (PL), Feng Panfeng (CN)
+- Lendas: Zhang Xiaoling (CN)
+- Estrelas: Qian Yang (AU), Liu Jing (CN), Kelly van Zon (NL), Laurens Devos (BE), Bruna Alexandre (BR), Rungroj Thainiyom (TH), Yoon Jiyu (KR)
+- Outros grandes nomes: Zhou Ying (CN), Lee Hae-gon (KR), Jochen Wollmert (DE)
 - Checagem: média
 
-Natalia Partyka é a mesatenista mais condecorada da história paralímpica: venceu o individual da classe 10 em quatro Jogos seguidos (2004 a 2016) e soma seis ouros. Também disputou quatro Olimpíadas, de 2008 a 2020, algo inédito no tênis de mesa. A australiana Qian Yang interrompeu a sequência em Tóquio 2020, e Partyka foi prata no individual e bronze nas duplas em Paris 2024.
+Feng Panfeng venceu o individual da classe 3 em cinco Jogos Paralímpicos seguidos, de 2008 a 2024, e soma dez ouros, recorde da modalidade. Natalia Partyka venceu o individual da classe 10 em quatro edições seguidas, de 2004 a 2016, tem seis ouros e disputou quatro Olimpíadas, de 2008 a 2020. A polonesa ainda foi prata no individual e bronze nas duplas em Paris 2024.
 
 Fontes:
 - [Wikipédia (EN): Natalia Partyka](https://en.wikipedia.org/wiki/Natalia_Partyka)
 - [ITTF — Partyka, a mais condecorada](https://ittf.com/2016/09/11/shaking-like-leaf-sense-occasion-whether-debut-decorated)
 - [ETTU — Partyka quer recuperar a coroa](https://ettu.org/en-n-news-2024-september-partyka-is-determined-to-reclaim-her-crown)
 - [Polskie Radio — medalhas da Polônia em Paris 2024](https://www.polskieradio.pl/395/7790/artykul/3420678,two-more-paralympic-medals-for-poland-sports-ministry)
+- [Aichi-Nagoya 2026: Feng unfazed by weight of expectation (Paralympic.org)](https://www.paralympic.org/feature/aichi-nagoya-2026-feng-unfazed-weight-expectation)
+- [Para table tennis: double excitement at World Championships (Paralympic.org)](https://www.paralympic.org/news/para-table-tennis-double-excitement-world-championships)
+- [Feng Panfeng (Wikipedia)](https://en.wikipedia.org/wiki/Feng_Panfeng)
 
 ### Tênis em Cadeira de Rodas feminino
 Página: https://goat.biblioverse.org/#m/tenis-em-cadeira-de-rodas-feminino
 - GOAT: Esther Vergeer (NL)
 - Lendas: Diede de Groot (NL)
-- Estrelas: Yui Kamiji (JP), Jiske Griffioen (NL)
+- Estrelas: Yui Kamiji (JP), Jiske Griffioen (NL), Wang Ziying (CN), Li Xiaohui (CN)
 - Outros grandes nomes: Aniek van Koot (NL), Chantal Vandierendonck (NL)
 - Checagem: média
 
-Esther Vergeer ficou invicta por 470 partidas, venceu 7 ouros paralímpicos e mais de 40 títulos de Grand Slam — a ITF a chama de possivelmente a maior tenista em cadeira de rodas de todos os tempos.
+Esther Vergeer ficou invicta por 470 partidas de simples, de 2003 até se aposentar, e ganhou sete ouros paralímpicos e 43 títulos de Grand Slam (21 em simples e 22 em duplas). A ITF a chama de possivelmente a maior tenista em cadeira de rodas de todos os tempos. Diede de Groot já a superou em simples, com 24 títulos de Grand Slam.
 
 Fontes:
 - [ITF](https://www.itftennis.com/en/news-and-media/articles/esther-vergeer-by-the-numbers/)
+- [Yui Kamiji completes career Golden Slam at Wimbledon (Paralympic.org)](https://www.paralympic.org/news/yui-kamiji-career-golden-slam-wimbledon)
+- [Esther Vergeer (Wikipedia)](https://en.wikipedia.org/wiki/Esther_Vergeer)
+- [Diede de Groot (Wikipedia)](https://en.wikipedia.org/wiki/Diede_de_Groot)
 
 ### Tênis em Cadeira de Rodas masculino
 Página: https://goat.biblioverse.org/#m/tenis-em-cadeira-de-rodas-masculino
@@ -4492,13 +4730,19 @@ Fontes:
 ### Vôlei Sentado Paralímpico
 Página: https://goat.biblioverse.org/#m/volei-sentado-masculino
 - GOAT: Morteza Mehrzad (IR)
+- Lendas: Safet Alibašić (BA), Sabahudin Delalić (BA), Hadi Rezaei (IR)
+- Estrelas: Davoud Alipourian (IR), Meisam Alipour (IR), Gustavo Henrique de Jesus (BR), Perdebay Namuratov (KZ)
+- Outros grandes nomes: Mirzet Duran (BA)
 - Checagem: média
 
-Morteza Mehrzad, o atleta paralímpico mais alto da história (2,46 m), é o pilar do Irã, tricampeão paralímpico seguido (2016, 2020 e 2024); foi o maior pontuador da final de 2016 e eleito o melhor jogador do mundo em 2019, 2021 e 2022.
+Morteza Mehrzad, o atleta paralímpico mais alto da história (2,46 m), é o principal jogador do Irã tricampeão paralímpico seguido (2016, 2020 e 2024). Foi o maior pontuador da final de 2016 e eleito o melhor do mundo em 2019, 2021 e 2022. Em 2026 marcou 23 pontos na final do Mundial, o nono título do Irã.
 
 Fontes:
 - [NBC Sports — Morteza Mehrzad](https://nbcsports.com/olympics/news/morteza-mehrzad-tallest-paralympian-iran-sitting-volleyball)
 - [CNN — Mehrzad em Paris 2024](https://amp.cnn.com/cnn/2024/08/30/sport/morteza-mehrzadselakjani-paralympics-spt-intl)
+- [Iran claim record ninth world title (World ParaVolley)](https://worldparavolley.org/iran-claim-record-ninth-world-title-over-rivals-bosnia-and-herzegovina-as-kazakhstan-secure-historic-bronze/)
+- [Iran crowned world champions: Hangzhou 2026 (World ParaVolley)](https://worldparavolley.org/iran-crowned-world-champions-as-hangzhou-2026-sets-the-stage-for-la28/)
+- [Safet Alibašić (Wikipedia)](https://en.wikipedia.org/wiki/Safet_Aliba%C5%A1i%C4%87)
 
 ## Mente
 
@@ -4539,13 +4783,19 @@ Fontes:
 ### Damas Inglesas (Checkers)
 Página: https://goat.biblioverse.org/#m/damas-inglesas-checkers
 - GOAT: Marion Tinsley (US)
+- Lendas: Walter Hellman (US), James Wyllie (GB), Derek Oldbury (GB)
+- Estrelas: Sergio Scarpetta (IT), Michele Borghetti (IT), Lubabalo Kondlo (ZA), Matteo Bernini (IT)
+- Outros grandes nomes: Asa Long (US), Ron King (BB), Alex Moiseyev (US), Joan Caws (GB), Amangul Berdieva (TM)
 - Checagem: média
 
-O americano Marion Tinsley é considerado o maior jogador de damas inglesas (checkers, tabuleiro 8×8) de todos os tempos: foi campeão mundial de 1955 a 1958 e de 1975 a 1991, nunca perdeu um match pelo título e, de 1950 até morrer, em 1995, perdeu apenas sete partidas — duas delas para o programa de computador Chinook, que ele venceu por 4 a 2 em 1992.
+O americano Marion Tinsley é considerado o maior jogador de damas inglesas (checkers, tabuleiro 8×8) de todos os tempos: foi campeão mundial de 1955 a 1958 e de 1975 a 1991 e nunca perdeu um match pelo título. De 1950 até morrer, em 1995, perdeu apenas sete partidas, duas delas para o programa de computador Chinook, que ele venceu por 4 a 2 em 1992.
 
 Fontes:
 - [Wikipédia (EN): Marion Tinsley](https://en.wikipedia.org/wiki/Marion_Tinsley)
 - [Wikipédia (EN): Campeonato Mundial de Checkers](https://en.wikipedia.org/wiki/World_Checkers/Draughts_Championship)
+- [Wikipédia (EN): Walter Hellman](https://en.wikipedia.org/wiki/Walter_Hellman)
+- [Wikipédia (EN): Alex Moiseyev](https://en.wikipedia.org/wiki/Alex_Moiseyev)
+- [Wikipédia (EN): Chinook](https://en.wikipedia.org/wiki/Chinook_(computer_program))
 
 ### Damas masculino
 Página: https://goat.biblioverse.org/#m/damas-masculino
@@ -4656,7 +4906,8 @@ Fontes:
 Página: https://goat.biblioverse.org/#m/scrabble
 - GOAT: Nigel Richards (NZ)
 - Lendas: Adam Logan (CA)
-- Outros grandes nomes: Benjamín Olaizola (AR)
+- Estrelas: David Eldar (AU)
+- Outros grandes nomes: Benjamín Olaizola (VE/AR), Wellington Jighere (NG), Pakorn Nemitrmansuk (TH), Panupol Sujjayakorn (TH), Joel Sherman (US), Luis Picciochi (AR), Selene Delgado (UY)
 - Checagem: média
 
 Nigel Richards é o maior campeão mundial da história em inglês e venceu os Mundiais em francês (2015 e 2018) e em espanhol (2024) sem falar nenhum dos dois idiomas. Na final do Mundial de 2025, perdeu para o canadense Adam Logan, que conquistou ali seu segundo título.
@@ -4664,19 +4915,26 @@ Nigel Richards é o maior campeão mundial da história em inglês e venceu os M
 Fontes:
 - [Wikipédia (EN): World Scrabble Championship 2025](https://en.wikipedia.org/wiki/World_Scrabble_Championship_2025)
 - [Wikipedia](https://en.wikipedia.org/wiki/Nigel_Richards)
+- [Wikipédia (EN): Campeonato Mundial de Scrabble](https://en.wikipedia.org/wiki/World_Scrabble_Championship)
+- [Wikipédia (EN): Mundial de Scrabble em espanhol](https://en.wikipedia.org/wiki/Spanish_World_Scrabble_Championship)
 
 ### Shogi
 Página: https://goat.biblioverse.org/#m/shogi
 - GOAT: Yoshiharu Habu (JP)
-- Lendas: Sōta Fujii (JP), Yasuharu Ōyama (JP)
+- Lendas: Sōta Fujii (JP), Yasuharu Ōyama (JP), Makoto Nakahara (JP)
+- Estrelas: Takumi Itō (JP), Tomoka Nishiyama (JP)
+- Outros grandes nomes: Akira Watanabe (JP), Kōji Tanigawa (JP), Toshiyuki Moriuchi (JP), Kunio Yonenaga (JP), Kōzō Masuda (JP), Ichiyo Shimizu (JP)
 - Checagem: média
 
-Yoshiharu Habu tem o recorde de 99 grandes títulos do shogi, o xadrez japonês, foi o primeiro a deter os sete títulos tradicionais ao mesmo tempo (1996) e o primeiro a conquistar os sete títulos vitalícios (2017), segundo o Guinness. Sōta Fujii tornou-se em 2023 o primeiro a deter simultaneamente os oito grandes títulos e segue acumulando recordes de precocidade.
+Yoshiharu Habu tem o recorde de 99 grandes títulos do shogi, o xadrez japonês. Foi o primeiro a deter os sete títulos tradicionais ao mesmo tempo (1996) e o primeiro a conquistar os sete títulos vitalícios (2017), segundo o Guinness. Sōta Fujii foi em 2023 o primeiro a deter os oito grandes títulos ao mesmo tempo. Em dezembro de 2026, somava 38 e detinha seis.
 
 Fontes:
 - [Wikipédia (EN): Yoshiharu Habu](https://en.wikipedia.org/wiki/Yoshiharu_Habu)
 - [Guinness World Records — sete títulos vitalícios de Habu](https://www.guinnessworldrecords.com/world-records/504434-first-shogi-player-to-win-the-seven-major-lifetime-titles-traditional-titles)
 - [Wikipédia (EN): Sōta Fujii](https://en.wikipedia.org/wiki/S%C5%8Dta_Fujii)
+- [Wikipédia (JA): Sōta Fujii](https://ja.wikipedia.org/wiki/%E8%97%A4%E4%BA%95%E8%81%A1%E5%A4%AA)
+- [News On Japan: Fujii e o título Ōi](https://newsonjapan.com/article/150721.php)
+- [Wikipédia (EN): Makoto Nakahara](https://en.wikipedia.org/wiki/Makoto_Nakahara)
 
 ### Speedcubing
 Página: https://goat.biblioverse.org/#m/speedcubing
@@ -4709,27 +4967,34 @@ Fontes:
 ### Xadrez Chinês (Xiangqi)
 Página: https://goat.biblioverse.org/#m/xadrez-chines-xiangqi
 - GOAT: Hu Ronghua (CN)
-- Lendas: Lü Qin (CN)
+- Lendas: Lü Qin (CN), Xu Yinchuan (CN), Tang Dan (CN)
+- Estrelas: Lại Lý Huynh (VN), Meng Chen (CN)
+- Outros grandes nomes: Yang Guanlin (CN), Zhao Guorong (CN), Li Laiqun (CN), Hu Ming (CN), Xie Siming (CN)
 - Checagem: média
 
-Hu Ronghua tem o recorde de 14 títulos nacionais chineses de xiangqi — dez seguidos entre 1960 e 1979 — e é ao mesmo tempo o campeão mais jovem (15 anos) e o mais velho (55). Lü Qin venceu cinco Mundiais individuais e foi nº 1 do mundo. Wang Tianyi, nº 1 de 2014 a 2024, foi banido para sempre em 2024 por manipulação de resultados.
+Hu Ronghua tem o recorde de 14 títulos nacionais chineses de xiangqi, dez deles seguidos entre 1960 e 1979. É ao mesmo tempo o campeão mais jovem (15 anos) e o mais velho (55). Lü Qin venceu cinco Mundiais individuais. Wang Tianyi, nº 1 de 2014 a 2024, foi banido para sempre em 2024 por manipulação de resultados.
 
 Fontes:
 - [Wikipédia (EN): Hu Ronghua](https://en.wikipedia.org/wiki/Hu_Ronghua)
 - [Wikipédia (EN): Lü Qin](https://en.wikipedia.org/wiki/L%C3%BC_Qin)
 - [Xiangqi.com — principais torneios da China](https://www.xiangqi.com/articles/major-xiangqi-chinese-chess-tournaments-in-china-part-1)
+- [Wikipédia (ZH): Campeonato Nacional Individual de Xiangqi](https://zh.wikipedia.org/wiki/%E5%85%A8%E5%9B%BD%E8%B1%A1%E6%A3%8B%E4%B8%AA%E4%BA%BA%E9%94%A6%E6%A0%87%E8%B5%9B)
+- [Wikipédia (EN): Campeonato Mundial de Xiangqi](https://en.wikipedia.org/wiki/World_Xiangqi_Championship)
 
 ### Xadrez feminino
 Página: https://goat.biblioverse.org/#m/xadrez-feminino
 - GOAT: Judit Polgar (HU)
-- Lendas: Hou Yifan (CN), Maia Chiburdanidze (GE), Ju Wenjun (CN)
+- Lendas: Hou Yifan (CN), Maia Chiburdanidze (GE), Ju Wenjun (CN), Vera Menchik (CZ/GB), Nona Gaprindashvili (GE)
+- Estrelas: Tan Zhongyi (CN), Vaishali Rameshbabu (IN)
+- Outros grandes nomes: Xie Jun (CN), Susan Polgar (HU), Elisaveta Bykova (RU)
 - Checagem: média
 
-Judit Polgar é a única mulher a figurar no top 10 do ranking geral e venceu vários campeões mundiais em partidas clássicas, competindo quase sempre contra homens. Hou Yifan foi tetracampeã mundial e a mais jovem campeã da história, aos 16 anos. Ju Wenjun conquistou em 2025 seu quinto título mundial, tornando-se a quarta mulher pentacampeã.
+Judit Polgar é a única mulher a figurar no top 10 do ranking geral e venceu vários campeões mundiais em partidas clássicas, competindo quase sempre contra homens. Hou Yifan foi tetracampeã mundial e a mais jovem campeã da história, aos 16 anos. Ju Wenjun conquistou em 2025 seu quinto título mundial e é a quarta mulher com cinco ou mais. O recorde é de Vera Menchik, com oito.
 
 Fontes:
 - [Chess.com — Ju Wenjun pentacampeã](https://www.chess.com/news/view/ju-wenjun-wins-5th-womens-world-chess-championship)
 - [Wikipédia (EN): Ju Wenjun](https://en.wikipedia.org/wiki/Ju_Wenjun)
+- [Wikipédia (EN): Campeonato Mundial Feminino de Xadrez](https://en.wikipedia.org/wiki/Women%27s_World_Chess_Championship)
 
 ### Xadrez masculino
 Página: https://goat.biblioverse.org/#m/xadrez-masculino
@@ -5008,20 +5273,25 @@ Fontes:
 
 ### Honor of Kings
 Página: https://goat.biblioverse.org/#m/honor-of-kings
-- GOAT: Peng “Fly” Yunfei (CN)
-- Lendas: Xu “YiNuo” Bicheng (CN)
+- GOAT: Peng “Fly” Yunfei (CN), Xu “YiNuo” Bicheng (CN)
+- Estrelas: Li “Xiaopang” Daheng (CN), Chen “Zhongyi” Jiahao (CN), He “JuHao” Weijia (CN), Xie “Changsheng” Chengjun (CN)
+- Outros grandes nomes: Chen “Cat” Zhengzheng (CN), Cao “Jiucheng” Zhishun (CN), Luo “Huahai” Siyuan (CN)
 - Checagem: média
 
-Honor of Kings é o jogo mobile mais popular da China. Fly tem o recorde de seis prêmios de MVP de finais profissionais (Guinness), com títulos na KPL e na Copa dos Campeões Mundiais. YiNuo é o maior premiado da história do jogo e venceu a Copa do Mundo de 2025 e duas finais da KPL, ganhando dois MVPs de final.
+Honor of Kings é o jogo mobile mais popular da China. Fly recebeu seis prêmios de MVP em finais profissionais entre 2017 e 2021, marca registrada pelo Guinness, tem quatro títulos da KPL, a liga chinesa, e voltou a ser o MVP da final na primavera de 2023. YiNuo tem o recorde de seis títulos da KPL, foi o MVP da final anual de 2025 e venceu a Copa do Mundo em 2024 e 2025.
 
 Fontes:
 - [Guinness World Records — Fly e os MVPs de final](https://www.guinnessworldrecords.com/world-records/675915-most-professional-honor-of-kings-finals-mvp-awards)
 - [Liquipedia — estatísticas de Honor of Kings](https://liquipedia.net/honorofkings/Portal:Statistics)
 - [Liquipedia — final da KPL 2025](https://liquipedia.net/honorofkings/King_Pro_League/2025/Finals)
+- [Wikipédia (ZH): King Pro League](https://zh.wikipedia.org/wiki/%E7%8E%8B%E8%80%85%E8%8D%A3%E8%80%80%E8%81%8C%E4%B8%9A%E8%81%94%E8%B5%9B)
+- [Esports World Cup: Kuaishou Gaming campeã de Honor of Kings em 2026](https://esportsworldcup.com/en/press-releases/kuaishou-gaming-defy-odds-to-win-kwc-at-ewc26)
 
 ### League of Legends feminino
 Página: https://goat.biblioverse.org/#m/league-of-legends-feminino
 - Lendas: Maria “Remilia” Creveling (US)
+- Estrelas: Maya “Caltys” Henckel (SE)
+- Outros grandes nomes: Gabriela “Harumi” Gonçalves (BR)
 - GOAT: sem consenso ainda
 - Checagem: média
 
@@ -5030,6 +5300,9 @@ Sem consenso: a cena feminina do League of Legends é pequena e só recentemente
 Fontes:
 - [Guinness World Records — primeira jogadora profissional de LoL](https://www.guinnessworldrecords.com/world-records/392436-first-female-pro-league-of-legends-player)
 - [Wikipédia (EN): Maria Creveling](https://en.wikipedia.org/wiki/Maria_Creveling)
+- [Esports Insider: cinco jogadoras para acompanhar em 2025](https://esportsinsider.com/2025/03/top-5-female-esports-pros-2025)
+- [Win.gg: quem foi Remilia](https://win.gg/news/who-was-remilia-remembering-league-of-legends-first-female-pro/)
+- [Inven Global: Harumi estreia em partida oficial no Brasil](https://www.invenglobal.com/articles/11782/rensga-harumi-becomes-first-woman-to-compete-in-an-official-lol-esports-match-in-brazil)
 
 ### League of Legends masculino
 Página: https://goat.biblioverse.org/#m/league-of-legends-masculino
@@ -5072,13 +5345,17 @@ Fontes:
 Página: https://goat.biblioverse.org/#m/overwatch
 - GOAT: Park “Profit” Joon-yeong (KR)
 - Lendas: Kim “Fleta” Byung-sun (KR)
-- Estrelas: Jay “sinatraa” Won (US), Bang “JJoNak” Sung-hyeon (KR)
+- Estrelas: Kim “Proper” Dong-hyun (KR), Lee “LIP” Jae-won (KR), Ibrahem “Quartz” Alali (SA)
+- Outros grandes nomes: Jay “sinatraa” Won (US), Bang “JJoNak” Sung-hyeon (KR), Ryu “ryujehong” Je-hong (KR), Kwon “Striker” Nam-joo (KR), Lee “Fearless” Eui-seok (KR), Kim “Geguri” Se-yeon (KR)
 - Checagem: média
 
-Profit foi campeão mundial e duas vezes MVP de finais, a primeira grande estrela da Overwatch League. Fleta foi MVP da liga em 2020.
+Profit venceu a primeira temporada da Overwatch League, em 2018, pelo London Spitfire. Foi MVP dessa final e da final do APEX coreano em 2017. Fleta foi MVP da liga em 2020 e campeão em 2021, com o Shanghai Dragons.
 
 Fontes:
 - [Dot Esports](https://dotesports.com/overwatch/news/top-5-overwatch-league-players-of-all-time)
+- [Wikipédia (EN): Profit](https://en.wikipedia.org/wiki/Profit_(gamer))
+- [Guinness World Records: primeiro MVP da final da Overwatch League](https://www.guinnessworldrecords.com/world-records/535258-first-overwatch-league-grand-finals-mvp)
+- [Arab News: Zeta Division vence a Esports World Cup 2026](https://www.arabnews.pk/node/2653200/sport)
 
 ### PUBG Mobile
 Página: https://goat.biblioverse.org/#m/pubg-mobile
@@ -5185,7 +5462,8 @@ Fontes:
 Página: https://goat.biblioverse.org/#m/tekken
 - GOAT: Arslan Ash (PK)
 - Lendas: Jae-min “Knee” Bae (KR)
-- Estrelas: Rangchu (KR)
+- Estrelas: Rangchu (KR), Lim “Ulsan” Soo-hoon (KR), Yoon “LowHigh” Sun-woong (KR), Khawaja “M. Zubair” Muhammad Zubair (PK), Atif Butt (PK)
+- Outros grandes nomes: Qudans (KR), Chikurin (JP)
 - Checagem: média
 
 Arslan Ash, do Paquistão, é apontado como o maior jogador de Tekken: venceu o Tekken 8 no EVO 2026, contra o sul-coreano Rangchu, e chegou a oito títulos do EVO, além de ser o único campeão da tríplice coroa do Tekken 7 (EVO, EVO Japan e finais do Tekken World Tour). Knee, lenda sul-coreana, conquistou o quarto título do EVO em 2025, aos 39 anos, um recorde de longevidade.
@@ -5195,6 +5473,9 @@ Fontes:
 - [Arab News — oitavo título de Arslan Ash no EVO](https://www.arabnews.com/node/2649011/amp)
 - [Red Bull — Arslan Ash e o Tekken 7](https://www.redbull.com/int-en/tekken-7-rewind-with-champion-arslan-ash)
 - [Wikipédia (EN): Knee](https://en.wikipedia.org/wiki/Knee_(gamer))
+- [Wikipédia (EN): Tekken World Tour](https://en.wikipedia.org/wiki/Tekken_World_Tour)
+- [Esports World Cup: M. Zubair campeão de Tekken 8 em 2026](https://esportsworldcup.com/en/press-releases/mzubair-claims-tekken8-at-ewc26-trophy)
+- [Esports World Cup: Ulsan bicampeão em 2025](https://esportsworldcup.com/en/news/tekken8-ewc25-ulsan-does-it-again)
 
 ### Valorant Inclusivo
 Página: https://goat.biblioverse.org/#m/valorant-feminino-inclusivo-game-changers

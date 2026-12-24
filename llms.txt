@@ -161,7 +161,7 @@ Format: sport — GOAT(s). Links open that sport on the site.
 - [Freestyle Wrestling (Freestyle)](https://goat.biblioverse.org/en/#m/luta-livre-olimpica-feminino): Kaori Icho
 - [Freestyle Wrestling (Freestyle)](https://goat.biblioverse.org/en/#m/luta-livre-olimpica-masculino): Buvaisar Saitiev
 - [Men’s Greco-Roman Wrestling](https://goat.biblioverse.org/en/#m/luta-greco-romana-masculino): Aleksandr Karelin, Mijaín López
-- [Women’s Jiu-Jitsu](https://goat.biblioverse.org/en/#m/jiu-jitsu-feminino): Beatriz Mesquita
+- [Women’s Jiu-Jitsu](https://goat.biblioverse.org/en/#m/jiu-jitsu-feminino): Beatriz Mesquita, Gabi Pessanha
 - [Men’s Jiu-Jitsu](https://goat.biblioverse.org/en/#m/jiu-jitsu-masculino): Marcus Almeida
 - [Women’s Judo](https://goat.biblioverse.org/en/#m/judo-feminino): Ryoko Tani
 - [Men’s Judo](https://goat.biblioverse.org/en/#m/judo-masculino): Teddy Riner

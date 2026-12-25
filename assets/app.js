@@ -25,7 +25,7 @@
       count: { sports: ['modalidade', 'modalidades'], athletes: ['atleta', 'atletas'], countries: ['país', 'países'] },
       countryAny: { sports: 'País do GOAT: todos', athletes: 'Todos os países', countries: 'Todos os países' },
       noGoat: 'Sem consenso ainda',
-      try: 'Experimente:',
+      try: 'Experimente:', page: 'Abrir a página desta modalidade',
     },
     en: {
       locale: 'en', srcPage: 'sources.html',
@@ -48,7 +48,7 @@
       count: { sports: ['sport', 'sports'], athletes: ['athlete', 'athletes'], countries: ['country', 'countries'] },
       countryAny: { sports: 'GOAT country: all', athletes: 'All countries', countries: 'All countries' },
       noGoat: 'No consensus yet',
-      try: 'Try:',
+      try: 'Try:', page: 'Open this sport’s page',
     },
   };
   const T = STR[LANG];
@@ -90,6 +90,10 @@
   const TIER_KEYS = ['goats', 'legends', 'stars', 'greats', 'prospects'];
   const TIER_ICON = { goats: 'crown', legends: 'star', stars: 'sparkle', greats: 'users', prospects: 'sprout' };
 
+  // modalidades com página própria (m/<id>.html): a lista pronta no HTML, feita por build_site.py, diz quais são
+  const PAGES = new Set([...document.querySelectorAll('#results .ssr-list a')].map((a) => a.getAttribute('href')).filter((h) => h.startsWith('m/')).map((h) => h.slice(2, -5)));
+  const pageHref = (id) => (PAGES.has(id) ? `m/${id}.html` : `#m/${id}`);
+
   // ---------- dados ----------
   const norm = (s) => (s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -100,12 +104,18 @@
     const t = EN.sports && EN.sports[s.id] || {};
     return { ...s, sport: t.s || (EN.names && EN.names[s.sport]) || s.sport, label: t.l !== undefined ? t.l : (EN.labels && EN.labels[s.label]) || s.label, why: t.w || s.why, whyLang: t.w ? 'en' : 'pt-BR' };
   };
-  const SPORTS = window.GOAT_DATA.sports.map(localize).map((s, i) => {
+  // nome e etiqueta: a mesma regra de goats-tools/nomes.py (mudou lá, mude aqui)
+  const same = {};
+  window.GOAT_DATA.sports.forEach((s) => { const k = s.sport + '|' + s.label; same[k] = (same[k] || 0) + 1; });
+  const inPar = (sport, t) => sport.endsWith(')') ? `${sport.slice(0, -1)}, ${t})` : `${sport} (${t})`;
+  const SPORTS = window.GOAT_DATA.sports.map((raw, i) => {
+    const s = localize(raw);
     const people = TIER_KEYS.flatMap((t) => s[t].map((p) => ({ ...p, tier: t })));
-    const tag = s.label || T.gender[s.gender];
-    const full = s.gender === 'X' ? s.sport + (s.label ? ` (${s.label})` : '')
-      : LANG === 'en' ? (s.label ? `${s.sport} (${s.label})` : `${s.gender === 'M' ? 'Men’s' : 'Women’s'} ${s.sport}`)
-      : `${s.sport} ${s.label ? s.label : T.gender[s.gender].toLowerCase()}`;
+    const g = T.gender[s.gender];
+    const tag = !s.label ? g : same[raw.sport + '|' + raw.label] > 1 ? `${s.label}, ${g.toLowerCase()}` : s.label;
+    const full = s.label && !raw.label.startsWith('Paralímpic') && !s.sport.toLowerCase().includes(s.label.toLowerCase()) ? inPar(s.sport, tag.toLowerCase())
+      : s.gender === 'X' ? s.sport
+      : LANG === 'en' ? `${g}’s ${s.sport}` : inPar(s.sport, g.toLowerCase());
     return {
       ...s, i, people, tag, full,
       size: people.length,
@@ -244,7 +254,7 @@
     if (rest) counts.push(`+${rest}`);
     const hits = (s.hits || []).filter((p) => p.tier !== 'goats').slice(0, 2);
     const match = hits.length ? `<p class="match">${hits.map((p) => `<b>${esc(p.n)}</b> · ${T.tiers[p.tier][0]}`).join('<br>')}</p>` : '';
-    return `<button class="card" style="--fc:${FAM[s.family].color}" data-open="${s.id}">
+    return `<a class="card" href="${pageHref(s.id)}" style="--fc:${FAM[s.family].color}" data-open="${s.id}">
       <span class="card-top">
         <span class="tile">${icon(s.family)}</span>
         <span class="card-title"><h3>${esc(s.sport)}</h3><p>${FAM[s.family].label}</p></span>
@@ -253,7 +263,7 @@
       <span class="goat-label">${icon('crown')} ${s.goats.length > 1 ? 'GOATs' : 'GOAT'}</span>
       ${goats}${match}
       <span class="card-foot"><span class="counts">${counts.join(' · ') || '—'}</span>${meter(s.status)}</span>
-    </button>`;
+    </a>`;
   }
   function athleteRow({ a, entries }) {
     const e = entries[0];
@@ -363,7 +373,7 @@
         <section class="d-sec"><div class="facts">
           <div class="fact"><small>${T.checkLabel}</small><strong>${meter(s.status)} ${T.check[s.status].replace(T.checkPrefix, '')}</strong></div>
           <div class="fact"><small>${T.srcLabel}</small><strong>${src}</strong></div>
-        </div></section>
+        </div>${PAGES.has(s.id) ? `<p class="sport-open"><a class="src-link" href="${pageHref(s.id)}">${T.page} ${icon('arrowR')}</a></p>` : ''}</section>
         <nav class="d-nav" aria-label="${T.navAria}">
           <button data-open="${prev.id}">${icon('arrowL')} ${esc(prev.full)}</button>
           <button data-open="${next.id}">${esc(next.full)} ${icon('arrowR')}</button>
@@ -411,7 +421,11 @@
     if (!t) return;
     if (t.dataset.close !== undefined) return closeDrawer();
     if (t.dataset.reset !== undefined) return set({ ...DEF, view: state.view, sort: state.sort });
-    if (t.dataset.open) return openSport(t.dataset.open, t.dataset.hit);
+    if (t.dataset.open) {
+      if (t.href && (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey)) return; // abre a página em outra aba
+      e.preventDefault();
+      return openSport(t.dataset.open, t.dataset.hit);
+    }
     if (t.dataset.view) return set({ view: t.dataset.view });
     if (t.dataset.g !== undefined) return set({ g: t.dataset.g });
     if (t.dataset.country) { set({ country: t.dataset.country, view: 'athletes', q: '' }); return $('#explorar').scrollIntoView(); }
@@ -484,6 +498,9 @@
 
   mount();
   render();
+  // endereços antigos de modalidades que mudaram de id
+  const OLD_IDS = { 'netbol-feminino': 'netball-feminino' };
   const m = location.hash.match(/^#m\/(.+)$/);
-  if (m && BY_ID[m[1]]) openSport(m[1]);
+  const mid = m && (OLD_IDS[m[1]] || m[1]);
+  if (mid && BY_ID[mid]) openSport(mid);
 })();

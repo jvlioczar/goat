@@ -38,15 +38,23 @@
   const sports = window.GOAT_DATA.sports.map(localize);
   const total = document.getElementById('src-total');
   const q = document.getElementById('sq');
+  // endereço de cada modalidade (página própria ou painel), lido da lista pronta no HTML
+  const HREF = Object.fromEntries([...list.querySelectorAll('.src-card')].map((c) => [c.id, c.querySelector('h3 a').getAttribute('href')]));
 
-  const ltitle = (t) => EN ? t.replace(/^Wikipédia \(EN\): /, 'Wikipedia: ').replace(/^Wikipédia \(PT\): /, 'Wikipedia (Portuguese): ').replace(/Wikipédia/g, 'Wikipedia').replace(' (cópia arquivada)', ' (archived copy)') : t;
+  // títulos das fontes e etiquetas: lidos da lista pronta no HTML (goats-tools/build_site.py)
+  const TITLE = {}, TAG = {};
+  list.querySelectorAll('.src-card').forEach((c) => {
+    TAG[c.id] = c.querySelector('.gtag').textContent;
+    c.querySelectorAll('.links a').forEach((a) => { TITLE[c.id + '|' + a.getAttribute('href')] = a.firstElementChild.textContent; });
+  });
+  const ltitle = (s, l) => TITLE[s.id + '|' + l.u] || l.t;
   const card = (s) => {
-    const tag = s.label || T.gender[s.gender];
+    const tag = TAG[s.id] || s.label || T.gender[s.gender];
     const links = (s.links || []).length
-      ? `<ol class="links">${s.links.map((l) => `<li><a href="${esc(l.u)}" target="_blank" rel="noopener"><span>${esc(ltitle(l.t))}</span><small>${esc(host(l.u))}</small></a></li>`).join('')}</ol>`
+      ? `<ol class="links">${s.links.map((l) => `<li><a href="${esc(l.u)}" target="_blank" rel="noopener"><span>${esc(ltitle(s, l))}</span><small>${esc(host(l.u))}</small></a></li>`).join('')}</ol>`
       : `<p class="muted src-note">${esc(EN ? T.general : (s.sourcesNote || T.general))}</p>`;
     return `<article class="src-card" id="${s.id}" style="--fc:var(--f-${s.family})">
-      <header><span class="dot"></span><h3><a href="${T.home}#m/${s.id}">${esc(s.sport)}</a></h3><span class="gtag">${esc(tag)}</span>
+      <header><span class="dot"></span><h3><a href="${HREF[s.id] || `${T.home}#m/${s.id}`}">${esc(s.sport)}</a></h3><span class="gtag">${esc(tag)}</span>
         <span class="meter" role="img" data-v="${s.status}" title="${T.check[s.status]}" aria-label="${T.check[s.status]}"><i></i><i></i><i></i></span></header>
       ${links}</article>`;
   };
@@ -54,7 +62,7 @@
   function render() {
     const toks = norm(q.value).split(/\s+/).filter(Boolean);
     const match = (s) => {
-      const t = norm([s.sport, s.label, T.gender[s.gender], ...(s.links || []).map((l) => l.t + ' ' + host(l.u))].join(' '));
+      const t = norm([s.sport, s.label, T.gender[s.gender], ...(s.links || []).map((l) => ltitle(s, l) + ' ' + host(l.u))].join(' '));
       return toks.every((k) => t.includes(k));
     };
     let shown = 0, nLinks = 0;
@@ -72,7 +80,7 @@
   if (q.value || !list.firstElementChild) render();
 
   const focusHash = () => {
-    const el = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    const el = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)).replace(/^netbol-feminino$/, 'netball-feminino'));
     if (!el) return;
     el.scrollIntoView({ block: 'center', behavior: 'instant' });
     el.classList.remove('flash'); void el.offsetWidth; el.classList.add('flash');

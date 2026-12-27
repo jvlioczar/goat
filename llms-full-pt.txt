@@ -1,6 +1,6 @@
 # GOATs — os maiores atletas de todos os tempos em cada esporte
 
-> Lista completa das 321 modalidades do site https://goat.biblioverse.org/ com GOAT, Lendas, Estrelas, Outros grandes nomes, Promessas, a explicação de cada escolha, o nível de checagem e as fontes. Atualizado em 2026-12-24. Países entre parênteses (códigos ISO). Esportes que envolvem exploração animal não são incluídos. Licença: CC BY 4.0 — crédito "GOATs, por Julio Cesar Prava (goat.biblioverse.org)".
+> Lista completa das 321 modalidades do site https://goat.biblioverse.org/ com GOAT, Lendas, Estrelas, Outros grandes nomes, Promessas, a explicação de cada escolha, o nível de checagem e as fontes. Atualizado em 2026-12-27. Países entre parênteses (códigos ISO). Esportes que envolvem exploração animal não são incluídos. Licença: CC BY 4.0 — crédito "GOATs, por Julio Cesar Prava (goat.biblioverse.org)".
 
 ## Coletivos
 
@@ -122,7 +122,7 @@ Página: https://goat.biblioverse.org/m/beisebol-masculino.html
 - Outros grandes nomes: Aaron Judge (US), Pete Rose (US), Josh Gibson (US), Ted Williams (US), Willie Mays (US), Robinson Canó (DO), Javier Báez (PR), Marcus Stroman (US), Sam Crawford (US), Randy Johnson (US), Sandy Koufax (US), Robin Yount (US), Cal Ripken Jr. (US), Frank Thomas (US), Juan González (PR), Roger Clemens (US), Johnny Bench (US), Lou Gehrig (US), Mark McGwire (US), Rogers Hornsby (US), Ernie Banks (US), Clayton Kershaw (US)
 - Checagem: alta
 
-Babe Ruth é considerado o maior jogador de beisebol de todos os tempos por sua combinação de habilidades tanto como rebatedor quanto como arremessador. Sua contribuição para o crescimento do esporte nos EUA e seu papel na popularização do home run o tornaram uma figura lendária. Além disso, ele redefiniu o jogo em uma era onde a bola longa ainda não era tão prevalente quanto hoje.
+Babe Ruth é considerado o maior jogador de beisebol de todos os tempos por sua combinação de habilidades tanto como rebatedor quanto como arremessador. Sua contribuição para o crescimento do esporte nos EUA e seu papel na popularização do home run o tornaram uma figura lendária. Além disso, ele redefiniu o jogo em uma era em que a bola longa ainda não era tão prevalente quanto hoje.
 
 Fontes:
 - [Wikipédia (EN): List of Major League Baseball records considered unbreakable](https://en.wikipedia.org/wiki/List_of_Major_League_Baseball_records_considered_unbreakable)
@@ -189,11 +189,12 @@ Página: https://goat.biblioverse.org/m/floorball-masculino.html
 - Estrelas: Alexander Galante Carlström (SE), Emil Johansson (SE)
 - Checagem: média
 
-Mika Kohonen foi eleito o melhor jogador de floorball do mundo cinco vezes (2005 e 2009–2012), recorde do prêmio, e está no Hall da Fama da federação internacional. Niklas Jihde foi pentacampeão mundial pela Suécia.
+Mika Kohonen foi eleito o melhor jogador de floorball do mundo cinco vezes (2005 e 2009–2012), recorde do prêmio, e está no Hall da Fama da federação internacional. Niklas Jihde foi pentacampeão mundial pela Suécia. Em dezembro de 2026, a Tchéquia venceu a Suécia por 2 a 1 na final e ganhou seu primeiro Mundial.
 
 Fontes:
 - [Wikipédia (EN): Mika Kohonen](https://en.wikipedia.org/wiki/Mika_Kohonen)
 - [Wikipédia (EN): Niklas Jihde](https://en.wikipedia.org/wiki/Niklas_Jihde)
+- [Flashscore: final do Mundial de 2026](https://www.flashscore.com/news/czech-republic-stun-sweden-with-late-winner-to-take-maiden-world-floorball-title/r76DeEnJ/)
 
 ### Futebol (feminino)
 Página: https://goat.biblioverse.org/m/futebol-feminino.html
@@ -299,7 +300,7 @@ Página: https://goat.biblioverse.org/m/futebol-australiano-feminino.html
 - Outros grandes nomes: Heather Anderson (AU), Cora Staunton (IE), Brooke Walker (NZ), Chelsea Randall (AU), Darcy Vescio (AU), Brianna Davey (AU)
 - Checagem: alta
 
-Erin Phillips é amplamente considerada a GOAT do futebol australiano feminino por seu impacto tanto dentro quanto fora do campo. Ela foi bicampeã da AFL Women’s (AFLW) e venceu a medalha de melhor jogadora da liga (medalha Best and Fairest), sendo fundamental na promoção e no crescimento do futebol australiano feminino.
+Erin Phillips é amplamente considerada a GOAT do futebol australiano feminino por seu impacto tanto dentro quanto fora do campo. Foi três vezes campeã da AFL Women’s (AFLW) e duas vezes eleita a melhor jogadora da liga (prêmio Best and Fairest), com papel central no crescimento da modalidade.
 
 Fontes:
 - [Wikipédia (EN): AFL Players Association awards](https://en.wikipedia.org/wiki/AFL_Players_Association_awards)
@@ -307,6 +308,7 @@ Fontes:
 - [Wikipédia (EN): AFL Women's goalkicking records](https://en.wikipedia.org/wiki/AFL_Women%27s_goalkicking_records)
 - [Wikipédia (EN): AFL Women's](https://en.wikipedia.org/wiki/AFL_Women%27s)
 - [Top aflw players](https://www.superprof.com.au/blog/top-aflw-players/)
+- [AFL: aposentadoria de Erin Phillips](https://www.afl.com.au/aflw/news/1001854/aflw-trailblazer-erin-phillips-calls-time-on-storied-career)
 
 ### Futebol Australiano (masculino)
 Página: https://goat.biblioverse.org/m/futebol-australiano-masculino.html
@@ -316,7 +318,7 @@ Página: https://goat.biblioverse.org/m/futebol-australiano-masculino.html
 - Outros grandes nomes: Lance Franklin (AU), Robert Harvey (AU), Michael Voss (AU), Kevin Bartlett (AU), Jason Dunstall (AU), Paul Kelly (AU), Greg Williams (AU), Chris Judd (AU), Nat Fyfe (AU)
 - Checagem: alta
 
-Gary Ablett Sr.: Conhecido como “The God”, Ablett Sr. é amplamente considerado o maior jogador de futebol australiano de todos os tempos. Ablett Sr. tem 3 medalhas Coleman e foi incluído no Hall da Fama da AFL, destacando sua extraordinária carreira.
+Conhecido como “God” (Deus), Gary Ablett Sr. é amplamente considerado o maior jogador de futebol australiano de todos os tempos. Ganhou três medalhas Coleman, dadas ao artilheiro da liga, e está no Hall da Fama do futebol australiano.
 
 Fontes:
 - [Aussie rules banter](https://www.topendsports.com/world/lists/greatest-all-time/aussie-rules-banter.htm)
@@ -879,7 +881,7 @@ Página: https://goat.biblioverse.org/m/volei-feminino.html
 - Outros grandes nomes: Fernanda Venturini (BR), Maja Ognjenović (RS), Paula Pequeno (BR), Taismary Aguero (CU), Logan Tom (US), Inna Ryskal (AZ), Ana Moser (BR), Paola Egonu (IT)
 - Checagem: alta
 
-Regla Torres foi eleita a “Melhor Jogadora do Século XX” pela FIVB, sendo três vezes campeã olímpica, sua dominância como central revolucionou o voleibol feminino. Mireya Luis é considerada a melhor atacante da história do vôlei, tendo sido essencial para o domínio cubano na década de 1990.
+Regla Torres foi eleita a “Melhor Jogadora do Século XX” pela FIVB. Três vezes campeã olímpica, revolucionou o voleibol feminino com seu domínio como central. Mireya Luis é considerada a melhor atacante da história do vôlei, tendo sido essencial para o domínio cubano na década de 1990.
 
 Fontes:
 - [Wikipédia (PT): Prêmio aos melhores do voleibol do século XX](https://pt.wikipedia.org/wiki/Pr%C3%AAmio_aos_melhores_do_voleibol_do_s%C3%A9culo_XX)
@@ -1021,12 +1023,13 @@ Página: https://goat.biblioverse.org/m/padel-feminino.html
 - Outros grandes nomes: Marta Marrero (ES)
 - Checagem: média
 
-Carolina Navarro foi nº 1 do mundo por nove anos seguidos e campeã mundial nove vezes, a referência histórica do padel feminino. Em 2025, Delfina Brea e Gemma Triay tomaram o nº 1 de Ariana Sánchez e Paula Josemaría.
+Carolina Navarro foi nº 1 do mundo por nove anos seguidos e campeã mundial nove vezes, o maior nome da história do padel feminino. Em 2025, Delfina Brea e Gemma Triay tomaram o nº 1 de Ariana Sánchez e Paula Josemaría, e seguiam na liderança em agosto de 2026.
 
 Fontes:
 - [LTA Padel](https://www.ltapadel.org.uk/news/2025/july/who-are-the-greatest-padel-players-of-all-time/)
 - [Red Bull](https://www.redbull.com/int-en/best-padel-players-of-all-time)
 - [FIP — números 1 de 2025](https://www.padelfip.com/2025/10/titles-for-the-number-1s-coello-and-tapia-make-it-10-no-one-like-brea-and-triay/)
+- [Excélsior: ranking de 2026](https://www.excelsior.com.mx/deportes/ranking-premier-padel-2026-coello-tapia-triay-brea-lideres)
 
 ### Padel (masculino)
 Página: https://goat.biblioverse.org/m/padel-masculino.html
@@ -1036,12 +1039,14 @@ Página: https://goat.biblioverse.org/m/padel-masculino.html
 - Outros grandes nomes: Sanyo Gutiérrez (AR), Paquito Navarro (ES)
 - Checagem: média
 
-Fernando “Bela” Belasteguín foi nº 1 do mundo por 16 anos seguidos, com seis títulos mundiais e cerca de 230 torneios vencidos antes de se aposentar em 2022. Arturo Coello e Agustín Tapia terminaram 2023, 2024 e 2025 como a dupla nº 1 do mundo.
+Fernando “Bela” Belasteguín foi nº 1 do mundo por 16 anos seguidos, com seis títulos mundiais e cerca de 230 torneios vencidos antes de se aposentar, em dezembro de 2024. Arturo Coello e Agustín Tapia terminaram cada temporada de 2023 a 2026 como a dupla nº 1 do mundo.
 
 Fontes:
 - [LTA Padel](https://www.ltapadel.org.uk/news/2025/july/who-are-the-greatest-padel-players-of-all-time/)
 - [Red Bull](https://www.redbull.com/int-en/best-padel-players-of-all-time)
 - [FIP — números 1 de 2025](https://www.padelfip.com/2025/10/titles-for-the-number-1s-coello-and-tapia-make-it-10-no-one-like-brea-and-triay/)
+- [La Gaceta: aposentadoria de Belasteguín](https://www.lagaceta.com.ar/nota/1062773/deportes/se-retiro-uno-mejores-deportistas-argentinos-historia.html)
+- [VISU News: Premier Padel Finals de 2026](https://visu.network/news/premier-padel-finals-2026-lebron-augsburger/)
 
 ### Pickleball (feminino)
 Página: https://goat.biblioverse.org/m/pickleball-feminino.html
@@ -1159,7 +1164,7 @@ Página: https://goat.biblioverse.org/m/tenis-de-mesa-feminino.html
 - Promessas: Kuai Man (CN), Miwa Harimoto (JP)
 - Checagem: alta
 
-Wang Nan venceu quatro ouros olímpicos (2000, 2004 e 2008) e 15 títulos mundiais — três no simples, cinco nas duplas, seis por equipes e um nas duplas mistas —, dominando o tênis de mesa feminino na virada dos anos 2000. Chen Meng tornou-se em Paris 2024 bicampeã olímpica seguida no simples, feito antes só alcançado por Deng Yaping e Zhang Yining. Sun Yingsha, bicampeã mundial seguida no simples (2023 e 2025), já soma oito títulos mundiais. Entre as revelações, Kuai Man foi campeã mundial de duplas em 2025 e a japonesa Miwa Harimoto venceu o WTT Champions Yokohama em 2026.
+Wang Nan venceu quatro ouros olímpicos (2000, 2004 e 2008) e 15 títulos mundiais — três no simples, cinco nas duplas, seis por equipes e um nas duplas mistas —, dominando o tênis de mesa feminino na virada dos anos 2000. Chen Meng tornou-se em Paris 2024 bicampeã olímpica seguida no simples, feito antes só alcançado por Deng Yaping e Zhang Yining. Sun Yingsha, bicampeã mundial seguida no simples (2023 e 2025), já soma oito títulos mundiais e, em dezembro de 2026, venceu o WTT Finals pela quarta vez, um recorde. Entre as revelações, Kuai Man foi campeã mundial de duplas em 2025 e a japonesa Miwa Harimoto venceu o WTT Champions Yokohama em 2026.
 
 Fontes:
 - [Wikipédia (EN): List of Olympic medalists in table tennis](https://en.wikipedia.org/wiki/List_of_Olympic_medalists_in_table_tennis)
@@ -1179,6 +1184,7 @@ Fontes:
 - [ETTU — Chen Meng ouro e Hina Hayata bronze em Paris](https://ettu.org/?p=12425)
 - [Wikipédia (EN): duplas femininas no Mundial de 2025](https://en.wikipedia.org/wiki/2025_World_Table_Tennis_Championships_%E2%80%93_Women%27s_doubles)
 - [Wikipédia (EN): WTT Champions Yokohama 2026](https://en.wikipedia.org/wiki/WTT_Champions_Yokohama_2026)
+- [South China Morning Post: WTT Finals de 2026](https://www.scmp.com/sport/other-sport/article/3377908/wtt-finals-hong-kong-sun-yingsha-claims-historic-title-hugo-calderano-edges-crown)
 
 ### Tênis de Mesa (masculino)
 Página: https://goat.biblioverse.org/m/tenis-de-mesa-masculino.html
@@ -1188,7 +1194,7 @@ Página: https://goat.biblioverse.org/m/tenis-de-mesa-masculino.html
 - Outros grandes nomes: Ryu Seung-min (KR), Vladimir Samsonov (BY), Dimitrij Ovtcharov (DE), Jun Mizutani (JP), Tomokazu Harimoto (JP), Truls Möregårdh (SE), Félix Lebrun (FR), Lin Shidong (CN)
 - Checagem: alta
 
-Ma Long é o mesa-tenista mais vitorioso da história: tem seis ouros olímpicos — recorde da China em qualquer esporte —, incluindo os títulos individuais de 2016 e 2020, e 14 títulos mundiais, tendo completado o “Grand Slam” da modalidade. Jan-Ove Waldner, o “Mozart do tênis de mesa”, foi o único não chinês a dominar o esporte por décadas. A nova geração encurtou a distância para a China: Wang Chuqin foi campeão mundial em 2025; Lin Shidong virou, aos 19 anos, o nº 1 mais jovem da história; Truls Möregårdh, prata em Paris 2024, foi o primeiro não chinês a vencer um Grand Smash e chegou a nº 2 do mundo; Tomokazu Harimoto venceu o WTT Finals de 2025; Félix Lebrun, bronze olímpico aos 17 anos, foi campeão europeu em 2026; e Hugo Calderano conquistou a Copa do Mundo e a prata no Mundial de 2025.
+Ma Long é o mesa-tenista mais vitorioso da história: tem seis ouros olímpicos — recorde da China em qualquer esporte —, incluindo os títulos individuais de 2016 e 2020, e 14 títulos mundiais, tendo completado o “Grand Slam” da modalidade. Jan-Ove Waldner, o “Mozart do tênis de mesa”, foi o único não chinês a dominar o esporte por décadas. A nova geração encurtou a distância para a China: Wang Chuqin foi campeão mundial em 2025; Lin Shidong virou, aos 19 anos, o nº 1 mais jovem da história; Truls Möregårdh, prata em Paris 2024, foi o primeiro não chinês a vencer um Grand Smash e chegou a nº 2 do mundo; Tomokazu Harimoto venceu o WTT Finals de 2025; Félix Lebrun, bronze olímpico aos 17 anos, foi campeão europeu em 2026; e Hugo Calderano conquistou a Copa do Mundo e a prata no Mundial em 2025 e, em dezembro de 2026, venceu o WTT Finals pela primeira vez.
 
 Fontes:
 - [Wikipédia (EN): List of Olympic medalists in table tennis](https://en.wikipedia.org/wiki/List_of_Olympic_medalists_in_table_tennis)
@@ -1208,6 +1214,7 @@ Fontes:
 - [franceinfo — Félix Lebrun campeão europeu](https://www.franceinfo.fr/sports/tennis-de-table/felix-lebrun-devient-champion-d-europe-de-tennis-de-table-pour-la-premiere-fois-et-succede-a-son-frere-alexis_8242897.html)
 - [Wikipédia (EN): Tomokazu Harimoto](https://en.wikipedia.org/wiki/Tomokazu_Harimoto)
 - [Wikipédia (EN): Hugo Calderano](https://en.wikipedia.org/wiki/Hugo_Calderano)
+- [China Daily: WTT Finals de 2026](https://www.chinadailyhk.com/article/644197)
 
 ## Atletismo
 
@@ -1220,7 +1227,7 @@ Página: https://goat.biblioverse.org/m/3000-m-com-obstaculos-feminino.html
 - GOAT: sem consenso ainda
 - Checagem: média
 
-Sem consenso: a prova feminina só entrou nos Mundiais em 2005 e nos Jogos em 2008. Beatrice Chepkoech detém o recorde mundial (8:44.32, 2018) e foi campeã mundial em 2019. Winfred Yavi, segunda mais rápida da história (8:44.39), foi campeã mundial em 2023, olímpica em Paris 2024 e prata no Mundial de 2025. Faith Cherotich, nascida em 2004, venceu esse Mundial com 8:51.59, recorde do campeonato.
+Sem consenso: a prova feminina só entrou nos Mundiais em 2005 e nos Jogos em 2008. Beatrice Chepkoech detém o recorde mundial (8:44,32, 2018) e foi campeã mundial em 2019. Winfred Yavi, segunda mais rápida da história (8:44,39), foi campeã mundial em 2023, olímpica em Paris 2024 e prata no Mundial de 2025. Faith Cherotich, nascida em 2004, venceu esse Mundial com 8:51,59, recorde do campeonato.
 
 Fontes:
 - [LetsRun — Cherotich campeã mundial em 2025](https://www.letsrun.com/news/2025/09/21-year-old-kenyan-wins-faith-cherotich-wins-steeplechase-world-title-in-championship-record-time-of-851-59/)
@@ -1288,7 +1295,7 @@ Página: https://goat.biblioverse.org/m/barreiras-feminino.html
 - Promessas: Ditaji Kambundji (CH), Jasmine Jones (US)
 - Checagem: média
 
-Sydney McLaughlin-Levrone é bicampeã olímpica dos 400 m com barreiras (2020 e 2024) e quebrou o recorde mundial da prova diversas vezes, superando em vários números a marca histórica de Edwin Moses; em 2025 venceu também os 400 m rasos no Mundial, com recorde do campeonato (47,78 s), e ficou fora de 2026 para ter a primeira filha. Femke Bol foi campeã mundial dos 400 m com barreiras em 2023 e 2025 e, em 2026, mudou para os 800 m, com bronze no Europeu. Nos 100 m com barreiras, Masai Russell, campeã olímpica em 2024, quebrou o recorde mundial em 2026 (12,09 s) e venceu o Ultimate Championship; Gail Devers tem três títulos mundiais, e a suíça Ditaji Kambundji foi campeã mundial em 2025.
+Sydney McLaughlin-Levrone é bicampeã olímpica dos 400 m com barreiras (2020 e 2024) e quebrou seis vezes o recorde mundial da prova, até os 50,37 s de Paris 2024; em 2025 venceu também os 400 m rasos no Mundial, com recorde do campeonato (47,78 s), e ficou fora de 2026 para ter a primeira filha. Femke Bol foi campeã mundial dos 400 m com barreiras em 2023 e 2025 e, em 2026, mudou para os 800 m, com bronze no Europeu. Nos 100 m com barreiras, Masai Russell, campeã olímpica em 2024, quebrou o recorde mundial em 2026 (12,09 s) e venceu o Ultimate Championship; Gail Devers tem três títulos mundiais, e a suíça Ditaji Kambundji foi campeã mundial em 2025.
 
 Fontes:
 - [Sports Illustrated](https://www.si.com/olympics/with-sydney-mclaughlin-levrone-bobby-kersee-s-search-for-greatest-hurdler-ever-is-over)
@@ -1298,6 +1305,7 @@ Fontes:
 - [Canadian Running — gravidez de McLaughlin-Levrone](https://runningmagazine.ca/the-scene/sydney-mclaughlin-levrone-announces-she-is-pregnant/)
 - [European Athletics — Bol nos 800 m](https://www.european-athletics.com/home/news/femke-broeders-bol-far-ahead-of-schedule-as-audacious-800m-switch-pays-off)
 - [NBC Sports — resultados do Ultimate Championship 2026](https://www.nbcsports.com/olympics/news/world-athletics-ultimate-championship-results-2026)
+- [CBS News: recorde mundial em Paris 2024](https://www.cbsnews.com/news/sydney-mclaughlin-levrone-400-meter-hurdles-paris-olympics-final-world-record/)
 
 ### Barreiras (masculino)
 Página: https://goat.biblioverse.org/m/barreiras-masculino.html
@@ -1358,7 +1366,7 @@ Página: https://goat.biblioverse.org/m/corrida-de-fundo-feminino.html
 - Promessas: Agnes Ngetich (KE)
 - Checagem: média
 
-Grete Waitz venceu a Maratona de Nova York nove vezes entre 1978 e 1988, foi campeã mundial da maratona em 1983 e prata olímpica em 1984. Ela bateu o recorde mundial da prova quatro vezes e ganhou cinco títulos mundiais de cross country. Na pista, Tirunesh Dibaba tem três ouros olímpicos e cinco títulos mundiais. Na era atual, Beatrice Chebet detém os recordes dos 5000 m (13:58.06) e dos 10000 m (28:54.14) e venceu as duas provas em Paris 2024 e no Mundial de 2025.
+Grete Waitz venceu a Maratona de Nova York nove vezes entre 1978 e 1988, foi campeã mundial da maratona em 1983 e prata olímpica em 1984. Ela bateu o recorde mundial da prova quatro vezes e ganhou cinco títulos mundiais de cross country. Na pista, Tirunesh Dibaba tem três ouros olímpicos e cinco títulos mundiais. Na era atual, Beatrice Chebet detém os recordes dos 5000 m (13:58,06) e dos 10000 m (28:54,14) e venceu as duas provas em Paris 2024 e no Mundial de 2025.
 
 Fontes:
 - [Wikipédia (EN): Grete Waitz](https://en.wikipedia.org/wiki/Grete_Waitz)
@@ -1391,7 +1399,7 @@ Página: https://goat.biblioverse.org/m/corrida-de-velocidade-feminino.html
 - Outros grandes nomes: Grace Jackson (JM), Carmelita Jeter (US), Fanny Blankers-Koen (NL), Marita Koch (DE), Julien Alfred (LC), Melissa Jefferson-Wooden (US)
 - Checagem: alta
 
-Florence Griffith-Joyner, também conhecida como “Flo Jo”, é considerada a maior corredora de todos os tempos por ostentar os recordes mundiais dos 100 metros (10,49 segundos) e dos 200 metros (21,34 segundos), ambos estabelecidos em 1988 e que permanecem imbatíveis até hoje. Seu desempenho nas Olimpíadas de Seul em 1988, onde conquistou três medalhas de ouro e uma de prata, a consolidou como uma super-atleta.
+Florence Griffith-Joyner, também conhecida como “Flo Jo”, é considerada a maior corredora de todos os tempos por ostentar os recordes mundiais dos 100 metros (10,49 segundos) e dos 200 metros (21,34 segundos), ambos estabelecidos em 1988 e que ninguém superou até hoje. Seu desempenho nas Olimpíadas de Seul, em 1988, com três medalhas de ouro e uma de prata, a consagrou como estrela do atletismo.
 
 Fontes:
 - [Wikipédia (PT): 100 metros rasos](https://pt.wikipedia.org/wiki/100_metros_rasos)
@@ -1603,7 +1611,7 @@ Página: https://goat.biblioverse.org/m/meio-fundo-800-m-e-1500-m-feminino.html
 - Outros grandes nomes: Athing Mu (US), Jarmila Kratochvílová (CZ)
 - Checagem: média
 
-Faith Kipyegon é tricampeã olímpica dos 1500 m (2016, 2020 e 2024), tetracampeã mundial da prova e recordista mundial (3:48.68, 2025), dominando o meio-fundo feminino por quase uma década. Keely Hodgkinson foi campeã olímpica dos 800 m em Paris 2024.
+Faith Kipyegon é tricampeã olímpica dos 1500 m (2016, 2020 e 2024), tetracampeã mundial da prova e recordista mundial (3:48,68, 2025), dominando o meio-fundo feminino por quase uma década. Keely Hodgkinson foi campeã olímpica dos 800 m em Paris 2024.
 
 Fontes:
 - [Wikipédia (EN): Faith Kipyegon](https://en.wikipedia.org/wiki/Faith_Kipyegon)
@@ -1617,7 +1625,7 @@ Página: https://goat.biblioverse.org/m/meio-fundo-800-m-e-1500-m-masculino.html
 - Outros grandes nomes: Wilson Kipketer (DK), Peter Snell (NZ), Said Aouita (MA), Emmanuel Wanyonyi (KE)
 - Checagem: média
 
-Hicham El Guerrouj detém desde 1998–99 os recordes mundiais dos 1500 m (3:26.00) e da milha (3:43.13), foi tetracampeão mundial dos 1500 m e fez a dobradinha olímpica 1500 m/5000 m em Atenas 2004. Emmanuel Wanyonyi é campeão olímpico (2024) e mundial (2025) dos 800 m.
+Hicham El Guerrouj detém desde 1998–99 os recordes mundiais dos 1500 m (3:26,00) e da milha (3:43,13), foi tetracampeão mundial dos 1500 m e fez a dobradinha olímpica 1500 m/5000 m em Atenas 2004. Emmanuel Wanyonyi é campeão olímpico (2024) e mundial (2025) dos 800 m.
 
 Fontes:
 - [Athletics Weekly](https://athleticsweekly.com/interviews/el-guerrouj-ingebrigtsen-can-break-my-records-but-id-rather-he-didnt-1039988990)
@@ -1776,7 +1784,7 @@ Página: https://goat.biblioverse.org/m/apneia-feminino.html
 - Outros grandes nomes: Heike Schwerdtner (DE)
 - Checagem: média
 
-Natalia Molchanova quebrou 42 recordes mundiais e venceu 19 de suas 22 medalhas em Mundiais; foi a primeira mulher a passar dos 100 m em peso constante. Na apneia estática, o recorde de Molchanova (9 min 02 s, de 2013) durou 11 anos, até ser superado por Heike Schwerdtner, que chegou a 9 min 22 s em 2025 e a 9 min 39 s no Mundial de 2026, ainda pendente de homologação.
+Natalia Molchanova quebrou 42 recordes mundiais e ganhou 22 medalhas em Mundiais, 19 delas de ouro; foi a primeira mulher a passar dos 100 m em peso constante. Na apneia estática, o recorde de Molchanova (9 min 02 s, de 2013) durou 11 anos, até ser superado por Heike Schwerdtner, que chegou a 9 min 22 s em 2025 e a 9 min 39 s no Mundial de 2026, ainda pendente de homologação.
 
 Fontes:
 - [SSI](https://www.divessi.com/en/blog/women-freedivers-2743)
@@ -2344,7 +2352,7 @@ Página: https://goat.biblioverse.org/m/mma-feminino.html
 - Outros grandes nomes: Joanna Jędrzejczyk (PL), Natalia Silva (BR)
 - Checagem: alta
 
-Amanda Nunes é a escolha mais comum como maior lutadora da história: foi campeã simultânea em duas categorias do UFC e venceu Ronda Rousey, Cris Cyborg e Valentina Shevchenko (duas vezes). Shevchenko dominou o peso-mosca por anos, recuperou o cinturão em 2024 e venceu Zhang Weili em 2025, mas deixou o título vago por lesão em 2026. Cris Cyborg tornou-se em agosto de 2026 a primeira mulher a chegar a 30 vitórias no MMA, com 19 títulos mundiais. Kayla Harrison, bicampeã olímpica de judô, é a campeã dos galos desde 2025, e a brasileira Natalia Silva conquistou o cinturão dos moscas em outubro de 2026, com 15 vitórias seguidas.
+Amanda Nunes é a escolha mais comum como maior lutadora da história: foi campeã simultânea em duas categorias do UFC e venceu Ronda Rousey, Cris Cyborg e Valentina Shevchenko (duas vezes). Shevchenko dominou o peso-mosca por anos, recuperou o cinturão em 2024 e venceu Zhang Weili em 2025, mas deixou o título vago por lesão em 2026. Cris Cyborg tornou-se em agosto de 2026 a primeira mulher a chegar a 30 vitórias no MMA, com 19 títulos mundiais. Kayla Harrison, bicampeã olímpica de judô, é a campeã dos galos desde 2025 e, em novembro de 2026, finalizou Nunes, que voltava após três anos parada. A brasileira Natalia Silva conquistou o cinturão dos moscas em outubro de 2026, com 15 vitórias seguidas.
 
 Fontes:
 - [CBS Sports — Shevchenko vence Zhang](https://www.cbssports.com/ufc/news/ufc-322-results-highlights-valentina-shevchenko-weili-zhang-womens-flyweight-title)
@@ -2353,6 +2361,7 @@ Fontes:
 - [Tapology — maior lutadora da história (votação)](https://www.tapology.com/rankings/3710-greatest-women-mma-fighter-of-all-time)
 - [ESPN — Cyborg chega a 30 vitórias](https://africa.espn.com/mma/story/_/id/49698065/cyborg-bloodied-outlasts-vieira-decision-likely-pfl-finale)
 - [Yahoo Sports — Natalia Silva campeã no UFC 332](https://sports.yahoo.com/articles/natalia-silva-crowned-women-flyweight-081224191.html)
+- [Al Jazeera: Harrison vence Nunes](https://www.aljazeera.com/sports/2026/11/15/kayla-%E2%81%A0%E2%81%A0harrison-defeats-amanda-nunes-to-retain-ufc-bantamweight-belt)
 
 ### MMA (masculino)
 Página: https://goat.biblioverse.org/m/mma-masculino.html
@@ -2541,11 +2550,11 @@ Sem consenso: a americana Bonica Brown é a mais premiada nos registros da IPF, 
 
 Fontes:
 - [Guinness World Records — mais títulos mundiais femininos](https://www.guinnessworldrecords.com/world-records/63261-world-championships-powerlifting-most-titles-women)
-- [Rogue — Kimberly Walford](https://www.roguefitness.com/be/theindex/athletes/kimberly-walford)
 - [OpenPowerlifting: Bonica Brown](https://www.openpowerlifting.org/u/bonicabrown)
 - [OpenPowerlifting: Kimberly Walford](https://www.openpowerlifting.org/u/kimberlywalford)
 - [OpenPowerlifting: Tiffany Chapon](https://www.openpowerlifting.org/u/tiffanychapon)
 - [OpenIPF: Mundial clássico de 2026](https://www.openpowerlifting.org/dist/openipf/m/ipf/2603)
+- [FitnessVolt: resultados de Kimberly Walford](https://fitnessvolt.com/powerlifting/athletes/kimberly-walford/)
 
 ### Powerlifting (masculino)
 Página: https://goat.biblioverse.org/#m/powerlifting-masculino
@@ -2630,11 +2639,13 @@ Página: https://goat.biblioverse.org/m/crossfit-feminino.html
 - Estrelas: Laura Horvath (HU), Kara Saunders (AU), Sara Sigmundsdóttir (IS)
 - Checagem: média
 
-Tia-Clair Toomey é a maior campeã da história dos CrossFit Games: venceu seis vezes seguidas (2017–2022) e, após um ano afastada, voltou para vencer em 2024 e 2025, chegando a oito títulos — recorde absoluto entre homens e mulheres.
+Tia-Clair Toomey é a maior campeã da história dos CrossFit Games: venceu seis vezes seguidas (2017–2022) e, após um ano afastada, voltou para vencer em 2024 e 2025, chegando a oito títulos — recorde absoluto entre homens e mulheres. Em 2026 ela não competiu, e a campeã foi Aimee Cringle, da Ilha de Man.
 
 Fontes:
 - [beIN Sports — campeões dos CrossFit Games](https://www.beinsports.com/es-us/otros-deportes/articles/todos-los-ganadores-de-los-crossfit-games-con-tia-clair-toomey-como-la-líder-de-todos-los-tiempos-2025-08-03)
 - [Morning Chalk Up](https://morningchalkup.com/2022/08/07/is-tia-clair-toomey-the-greatest-crossfit-athlete-of-all-time/)
+- [FitnessVolt: CrossFit Games de 2026](https://fitnessvolt.com/aimee-cringle-dominates-2026-crossfit-games-fittest-woman-on-earth/)
+- [BOXROX: Aimee Cringle campeã](https://www.boxrox.com/aimee-cringle-wins-the-2026-crossfit-games/)
 
 ### CrossFit (masculino)
 Página: https://goat.biblioverse.org/m/crossfit-masculino.html
@@ -2795,7 +2806,7 @@ Página: https://goat.biblioverse.org/m/ultramaratona-e-trail-masculino.html
 - Outros grandes nomes: Xavier Thévenard (FR), Pau Capell (ES)
 - Checagem: média
 
-Kilian Jornet é o primeiro nome nos debates sobre o maior ultramaratonista: venceu o UTMB três vezes, a Hardrock 100 em série e bateu recordes de subida e descida em montanhas como o Everest. Em 2026, Vincent Bouillard quebrou o recorde de Walmsley na Western States e Ben Dhiman venceu o UTMB no tempo mais rápido da história.
+Kilian Jornet é o primeiro nome nos debates sobre o maior ultramaratonista: venceu o UTMB três vezes, a Hardrock 100 várias vezes e bateu recordes de subida e descida em montanhas como o Everest. Em 2026, Vincent Bouillard quebrou o recorde de Walmsley na Western States e Ben Dhiman venceu o UTMB no tempo mais rápido da história.
 
 Fontes:
 - [Live for the Outdoors — Dhiman vence o UTMB 2026](https://www.livefortheoutdoors.com/trail-running/news/mens-winner-utmb/)
@@ -2857,7 +2868,7 @@ Página: https://goat.biblioverse.org/m/dardos-feminino.html
 - Outros grandes nomes: Janine Gough (GB), Kimberley Lewis (GB), Fallon Sherrock (GB)
 - Checagem: média
 
-Trina Gulliver venceu 10 títulos mundiais femininos e foi a referência do esporte por duas décadas. Beau Greaves, tricampeã mundial feminina, é a grande nome da nova geração e conquistou o cartão do circuito principal da PDC.
+Trina Gulliver venceu 10 títulos mundiais femininos e foi a referência do esporte por duas décadas. Beau Greaves, tricampeã mundial feminina, é o grande nome da nova geração e conquistou o cartão do circuito principal da PDC.
 
 Fontes:
 - [Wikipédia (EN): World Masters (darts)](https://en.wikipedia.org/wiki/World_Masters_(darts))
@@ -3128,7 +3139,7 @@ Página: https://goat.biblioverse.org/#m/ginastica-ritmica-feminino
 - Outros grandes nomes: Anna Bessonova (UA), Linoy Ashram (IL)
 - Checagem: média
 
-Yevgeniya Kanayeva é a única bicampeã olímpica do individual geral e a primeira a ganhar os seis ouros de um Mundial. Dina Averina superou seu total de títulos mundiais (18).
+Yevgeniya Kanayeva é a única bicampeã olímpica do individual geral e a primeira a ganhar os seis ouros de um Mundial. Dina Averina a superou em títulos mundiais, com 18.
 
 Fontes:
 - [Wikipedia](https://en.wikipedia.org/wiki/Evgeniya_Kanaeva)
@@ -3294,7 +3305,7 @@ Tom Kristensen, o “Mr. Le Mans”, venceu as 24 Horas de Le Mans nove vezes, s
 Fontes:
 - [Wikipedia](https://www.wikipedia.com/wiki/Tom_Kristensen)
 - [Wikipédia (EN): vencedores das 24 Horas de Le Mans](https://en.wikipedia.org/wiki/List_of_24_Hours_of_Le_Mans_winners)
-- [Guinness World Records: mais vitórias em Le Mans](https://www.guinnessworldrecords.com/world-records/69193-most-wins-of-the-le-mans-24-hours-individual)
+- [Motor Sport Magazine: as nove vitórias de Kristensen](https://www.motorsportmagazine.com/articles/sports-cars/le-mans/how-tom-kristensen-took-a-record-nine-le-mans-wins-the-making-of-a-legend/)
 
 ### Fórmula 1
 Página: https://goat.biblioverse.org/m/formula-1.html
@@ -3328,7 +3339,7 @@ Jean-Éric Vergne e Pascal Wehrlein são os únicos bicampeões da Fórmula E; W
 
 Fontes:
 - [Wikipédia (EN): campeões da Fórmula E](https://en.wikipedia.org/wiki/List_of_Formula_E_champions)
-- [Fórmula E — todos os campeões](https://www.fiaformulae.com/en/news/culture/history-who-are-all-the-formula-e-champions-from-seasons-1-to-11)
+- [Band: todos os campeões da Fórmula E](https://www.band.com.br/esportes/velocidade/formula-e-veja-todos-os-campeoes-da-historia-da-categoria)
 
 ### IndyCar
 Página: https://goat.biblioverse.org/m/indycar.html
@@ -3353,7 +3364,7 @@ Página: https://goat.biblioverse.org/m/kart.html
 - Outros grandes nomes: Guido Sala (IT), Felice Rovelli (IT), Nyck de Vries (NL), Lorenzo Travisanutto (IT)
 - Checagem: média
 
-Mike Wilson tem o recorde de seis títulos mundiais de kart (1981, 1982, 1983, 1985, 1988 e 1989), ainda imbatível. Ayrton Senna o chamou de o melhor kartista que já viu; depois de parar, fundou a fabricante Rakama e treinou pilotos como Fernando Alonso. Morreu em janeiro de 2026.
+Mike Wilson tem o recorde de seis títulos mundiais de kart (1981, 1982, 1983, 1985, 1988 e 1989), ainda não igualado. Ayrton Senna o chamou de o melhor kartista que já viu; depois de parar, fundou a fabricante Rakama e treinou pilotos como Fernando Alonso. Morreu em janeiro de 2026.
 
 Fontes:
 - [Wikipédia (EN): Karting World Championship](https://en.wikipedia.org/wiki/Karting_World_Championship)
@@ -3382,12 +3393,13 @@ Página: https://goat.biblioverse.org/m/motocross.html
 - Outros grandes nomes: Heikki Mikkola (FI), Torsten Hallman (SE), Harry Everts (BE), Jorge Prado (ES), Broc Glover (US), James Stewart Jr. (US)
 - Checagem: alta
 
-Stefan Everts é amplamente considerado o melhor de todos no motocross. Ele conquistou 10 títulos mundiais em diferentes categorias e venceu um recorde de 101 Grandes Prêmios ao longo de sua carreira. Ele também foi o primeiro piloto a vencer três corridas em três classes diferentes no mesmo dia, um feito incrível. Além disso, é o único piloto a ser campeão mundial pelas quatro grandes marcas japonesas (Suzuki, Kawasaki, Honda e Yamaha).
+Stefan Everts é amplamente considerado o melhor de todos no motocross. Conquistou 10 títulos mundiais em diferentes categorias e venceu 101 Grandes Prêmios, recorde que durou até 2023, quando Jeffrey Herlings chegou a 102. Também foi o primeiro piloto a vencer três corridas em três classes diferentes no mesmo dia e é o único campeão mundial pelas quatro grandes marcas japonesas (Suzuki, Kawasaki, Honda e Yamaha).
 
 Fontes:
 - [Wikipédia (EN): Motocross World Championship](https://en.wikipedia.org/wiki/Motocross_World_Championship)
 - [Wikipédia (EN): Motocross des Nations](https://en.wikipedia.org/wiki/Motocross_des_Nations)
 - [Wikipédia (EN): AMA Motocross Championship](https://en.wikipedia.org/wiki/AMA_Motocross_Championship)
+- [KTM: Herlings e o recorde de vitórias](https://www.ktm.com/en-us/ktm-world/stories/herlings-and-ktm-make-motocross-world-championship-history.html)
 
 ### MotoGP
 Página: https://goat.biblioverse.org/m/motogp.html
@@ -3420,18 +3432,19 @@ Fontes:
 - [NASCAR.com](https://www.nascar.com/news-media/2020/07/31/survey-says-results-from-midseason-nascar-cup-series-driver-survey/amp/)
 
 ### Rali
-Página: https://goat.biblioverse.org/#m/rali
+Página: https://goat.biblioverse.org/m/rali.html
 - GOAT: Sébastien Loeb (FR)
 - Lendas: Sébastien Ogier (FR)
 - Estrelas: Tommi Mäkinen (FI)
 - Outros grandes nomes: Kalle Rovanperä (FI), Marcus Grönholm (FI), Carlos Sainz (ES), Miki Biasion (IT), Juha Kankkunen (FI), Walter Röhrl (DE)
 - Checagem: alta
 
-Sébastien Loeb venceu nove títulos seguidos do Mundial de Rali (2004–2012) e 80 etapas do WRC, recordes que o tornam o maior piloto da história do rali. Em 2025, Sébastien Ogier igualou seus nove títulos.
+Sébastien Loeb venceu nove títulos seguidos do Mundial de Rali (2004–2012) e 80 etapas do WRC, recordes que o tornam o maior piloto da história do rali. Em 2025, Sébastien Ogier igualou seus nove títulos. O campeão de 2026 foi o britânico Elfyn Evans, em seu primeiro título.
 
 Fontes:
 - [Wikipédia (EN): World Rally Championship](https://en.wikipedia.org/wiki/World_Rally_Championship)
 - [DirtFish](https://dirtfish.com/rally/wrc/ogier-equals-loebs-record-of-nine-wrc-titles/)
+- [Crash.net: título de Elfyn Evans](https://www.crash.net/wrc/news/1106521/1/elfyn-evans-breaks-britains-25-year-wait-wrc-title)
 
 ### Rali Dakar
 Página: https://goat.biblioverse.org/m/rali-dakar.html
@@ -3642,7 +3655,7 @@ Página: https://goat.biblioverse.org/m/ciclismo-de-pista-masculino.html
 - Estrelas: Daniel Morelon (FR), Grégory Baugé (FR)
 - Checagem: média
 
-Chris Hoy tem 6 ouros olímpicos e 11 títulos mundiais, sendo o ciclista de pista mais vitorioso em nível global. Jason Kenny superou seu total de ouros olímpicos (7). Harrie Lavreysen chegou a cinco ouros olímpicos, três deles em Paris 2024.
+Chris Hoy tem 6 ouros olímpicos e 11 títulos mundiais, um dos currículos mais vitoriosos do ciclismo de pista. Jason Kenny superou seu total de ouros olímpicos (7). Harrie Lavreysen chegou a cinco ouros olímpicos, três deles em Paris 2024.
 
 Fontes:
 - [NBC Olympics — tripleta de Lavreysen](https://www.nbcolympics.com/news/harrie-lavreysen-completes-hat-trick-mens-track-cycling-wins-gold-mens-keirin)
@@ -3987,7 +4000,7 @@ Página: https://goat.biblioverse.org/#m/esqui-cross-country-feminino
 - Outros grandes nomes: Charlotte Kalla (SE), Justyna Kowalczyk (PL), Marja-Liisa Kirvesniemi (FI), Stefania Belmondo (IT), Bente Skari (NO)
 - Checagem: média
 
-Marit Bjørgen tem 15 medalhas olímpicas (8 de ouro) e 114 vitórias individuais na Copa do Mundo, sendo a maior esquiadora da história.
+Marit Bjørgen tem 15 medalhas olímpicas (8 de ouro) e 114 vitórias individuais na Copa do Mundo. É a maior esquiadora da história da modalidade.
 
 Fontes:
 - [Britannica](https://www.britannica.com/biography/Marit-Bjorgen)
@@ -5129,7 +5142,7 @@ Página: https://goat.biblioverse.org/m/crossfire.html
 - Outros grandes nomes: Willian “wil” Bello (BR), Carlos “vianna1” Vianna (BR), Daniel “DANIMAL” Polidoro (BR), Adriano “adrF” Soares (BR), Leonardo “nottziN” Dias (BR)
 - Checagem: média
 
-Wang “N9” Hao é apontado como o maior jogador da história do CrossFire: compete desde 2015, foi campeão da CrossFire Stars, o mundial do jogo, em 2016, 2017, 2022 e 2023 e, em 2026, venceu com a BaiSha Gaming o único grande título que faltava, a Esports World Cup, sendo eleito MVP. Zheng “Xxiao” Qi, seu companheiro de BaiSha, é outro dos maiores vencedores do cenário chinês, que domina o jogo. O Brasil é a segunda força: em 2018, a Black Dragons de wil, vianna1, DANIMAL, adrF e nottziN venceu a russa ruLegends por 3 a 0 na final e se tornou a primeira equipe não chinesa campeã mundial, levando US$ 500 mil; depois foi vice em 2019 e terceira em 2020, e o Vasco foi vice em 2024. Nas últimas edições da CrossFire Stars, os campeões foram a Evolution Power Gaming (2024) e a All Gamers (2025).
+Wang “N9” Hao é apontado como o maior jogador da história do CrossFire: compete desde 2015, foi campeão da CrossFire Stars, o mundial do jogo, em 2016, 2017, 2022 e 2023 e, em 2026, venceu com a BaiSha Gaming o único grande título que faltava, a Esports World Cup, sendo eleito MVP. Zheng “Xxiao” Qi, seu companheiro de BaiSha, é outro dos maiores vencedores do cenário chinês, que domina o jogo. O Brasil é a segunda força: em 2018, a Black Dragons de wil, vianna1, DANIMAL, adrF e nottziN venceu a russa ruLegends por 3 a 0 na final e se tornou a primeira equipe não chinesa campeã mundial, levando US$ 500 mil; depois foi vice em 2019 e terceira em 2020, e o Vasco foi vice em 2024. Nas últimas edições da CrossFire Stars, os campeões foram a Evolution Power Gaming (2024) e a All Gamers (2025 e 2026).
 
 Fontes:
 - [Arab News — BaiSha campeã da Esports World Cup 2026](https://www.arabnews.com/node/2655587/sport)
@@ -5141,6 +5154,7 @@ Fontes:
 - [Esports Earnings — CrossFire Stars 2018 Grand Finals](https://www.esportsearnings.com/events/6495-crossfire-stars-2018-grand-finals)
 - [Smilegate — equipes da CFS 2021 (histórico da Black Dragons)](https://newsroom.smilegate.com/eng/Smilegate_CFS_2021_Grand_Final_Participating_Team_EN)
 - [NetVasco — Vasco no Mundial de CrossFire](https://www.netvasco.com.br/n/351861/e-sports-ceo-denis-pings-comenta-participacao-do-vasco-no-mundial-de-crossfire)
+- [Inven Global: final da CFS 2026](https://www.invenglobal.com/articles/29653/all-gamers-claim-back-to-back-titles-at-cfs-2026)
 
 ### Dota 2 (feminino)
 Página: https://goat.biblioverse.org/#m/dota-2-feminino
@@ -5306,7 +5320,7 @@ Página: https://goat.biblioverse.org/m/league-of-legends-masculino.html
 - Outros grandes nomes: Luka “Perkz” Perković (HR), Carl Martin Erik “Rekkles” Larsson (SE), Kim “Doinb” Tae-sang (KR), Song “Rookie” Eui-jin (KR), Jo “CoreJJ” Yong-in (KR), Heo “ShowMaker” Su (KR), Kim “Deft” Hyuk-kyu (KR), Kang “Ambition” Chan-yong (KR)
 - Checagem: alta
 
-Lee “Faker” Sang-hyeok é amplamente considerado o maior jogador da história do League of Legends: tem o recorde de seis títulos mundiais (2013, 2015, 2016, 2023, 2024 e 2025) — o primeiro tricampeão seguido —, dez títulos da LCK, dois MSIs, dois MVPs de final do Mundial e o ouro nos Jogos Asiáticos de 2022 e 2026, sempre pela T1, que defende o tetracampeonato no Mundial de 2026, nos EUA. Foi o primeiro nome do Hall of Legends da Riot (2024), seguido por Uzi (2025), o atirador mais celebrado da China, e por Caps, o maior jogador ocidental. Bengi tem três títulos mundiais ao lado de Faker, e Mata, campeão e MVP em 2014, é chamado de maior suporte da história. Da T1 tricampeã, Keria, Gumayusi (MVP da final de 2025) e Oner também somam três títulos mundiais.
+Lee “Faker” Sang-hyeok é amplamente considerado o maior jogador da história do League of Legends: tem o recorde de seis títulos mundiais (2013, 2015, 2016, 2023, 2024 e 2025) — o primeiro tricampeão seguido —, dez títulos da LCK, dois MSIs, dois MVPs de final do Mundial e o ouro nos Jogos Asiáticos de 2022 e 2026, sempre pela T1. No Mundial de 2026, nos EUA, a T1 parou na semifinal e a chinesa Bilibili Gaming foi campeã, com 3 a 1 sobre a Gen.G na final. Foi o primeiro nome do Hall of Legends da Riot (2024), seguido por Uzi (2025), o atirador mais celebrado da China, e por Caps, o maior jogador ocidental. Bengi tem três títulos mundiais ao lado de Faker, e Mata, campeão e MVP em 2014, é chamado de maior suporte da história. Da T1 tricampeã, Keria, Gumayusi (MVP da final de 2025) e Oner também somam três títulos mundiais.
 
 Fontes:
 - [GosuGamers](https://www.gosugamers.net/lol/news/77576-t1-claim-sixth-title-with-third-consecutive-victory-as-the-worlds-2025-champions)
@@ -5316,6 +5330,7 @@ Fontes:
 - [esports.gg — Caps, terceiro do Hall of Legends](https://esports.gg/news/league-of-legends/caps-named-third-hall-of-legends/)
 - [Red Bull — os melhores jogadores da história](https://www.redbull.com/int-en/best-league-of-legends-players-of-all-time)
 - [Liquipedia — Mundial de 2026](https://liquipedia.net/leagueoflegends/World_Championship/2026)
+- [Esports.net: final do Mundial de 2026](https://www.esports.net/news/gaming/bilibili-gaming-beat-gen-g-3-1-to-win-worlds-2026-after-knocking-out-all-four-lck-teams/)
 
 ### Mobile Legends
 Página: https://goat.biblioverse.org/m/mobile-legends.html
@@ -5430,7 +5445,7 @@ Página: https://goat.biblioverse.org/m/street-fighter.html
 - Estrelas: Saul “MenaRD” Segundo (DO), Shinya “Nuki” Onuki (JP), Victor “Punk” Woodley (US)
 - Checagem: média
 
-Daigo Umehara, autor do lendário “Evo Moment 37” (2004), é o maior nome da história do Street Fighter: tem seis títulos do EVO e o recorde do Guinness de jogador mais vitorioso em grandes torneios da série. Justin Wong, seu rival naquela partida, soma oito títulos do EVO em vários jogos. Na era do Street Fighter 6, o dominicano MenaRD é o grande campeão.
+Daigo Umehara, protagonista do lendário “Evo Moment 37” (2004), é o maior nome da história do Street Fighter: tem seis títulos do EVO e o recorde do Guinness de jogador mais vitorioso em grandes torneios da série. Justin Wong, seu rival naquela partida, soma oito títulos do EVO em vários jogos. Na era do Street Fighter 6, o dominicano MenaRD é o grande campeão.
 
 Fontes:
 - [Wikipédia (EN): Daigo Umehara](https://en.wikipedia.org/wiki/Daigo_Umehara)
@@ -5479,7 +5494,7 @@ Página: https://goat.biblioverse.org/m/valorant-feminino-inclusivo-game-changer
 - Outros grandes nomes: Petra “Petra” Stoker (NL), Anastasiya “Glance” Anisimova (RU), Lorrian “Lorri” Elad (PH)
 - Checagem: alta
 
-Ava “florescent” Eugene é considerada a jogadora com a melhor mira no mundo no cenário misto competitivo de Valorant. Florescent é conhecida por sua habilidade excepcional e estilo de jogo agressivo e chamou atenção por sua performance em torneios de destaque, especialmente como duelista. Sua mira precisa e jogadas ousadas com agentes como Jett a tornaram uma das estrelas em ascensão no cenário feminino de Valorant. Em 2023, a atleta liderou a equipe Shopify Rebellion para a conquista do campeonato mundial Game Changers Championship, o mundial do cenário misto de Valorant.
+Ava “florescent” Eugene é apontada como a jogadora de melhor mira do circuito Game Changers, a cena inclusiva do Valorant. Tem estilo agressivo e se destacou nos grandes torneios como duelista, com agentes como Jett. Em 2023, liderou a Shopify Rebellion no título do Game Changers Championship, o mundial dessa cena. Em 2026, a campeã foi a KRÜ Blaze.
 
 Fontes:
 - [Statistics](https://liquipedia.net/valorant/VALORANT_Champions_Tour/Statistics)
@@ -5487,6 +5502,7 @@ Fontes:
 - [Statistics](https://liquipedia.net/valorant/VCT/2023/Game_Changers_Championship/Statistics)
 - [Statistics](https://liquipedia.net/valorant/VCT/2024/Game_Changers_Championship/Statistics)
 - [Liquipedia — Game Changers Championship 2025](https://liquipedia.net/valorant/VCT/2025/Game_Changers_Championship)
+- [Insider Gaming: Game Changers Championship de 2026](https://insider-gaming.com/kru-blaze-wins-valorant-game-changers-championship-2026/)
 
 ### Valorant (misto)
 Página: https://goat.biblioverse.org/m/valorant.html
